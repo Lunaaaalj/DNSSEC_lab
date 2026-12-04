@@ -1,0 +1,93 @@
+zona,nombre,tipo,ttl,ttl_rrsig,observacion
+.,.,DNSKEY,86400,86400,OK
+.,.,SOA,86400,86400,OK
+.,.,NS,86400,86400,OK
+.,.,NSEC3PARAM,0,0,OK
+.,BEKJP7DGPVSJUKLL47BK43I3URMQ4U2F.,NSEC3,86400,86400,OK
+.,J3IHAC4CHHORTL4I66CSKF33TJSPT07S.,NSEC3,86400,86400,OK
+.,5U2I2H5CO0EBB4R9HIPBKU7PEA6GGPSV.,NSEC3,86400,86400,OK
+unsigned,unsigned.,SOA,86400,,OK
+unsigned,unsigned.,NS,86400,,OK
+alpha.unsigned,www.alpha.unsigned.,A,3600,,OK
+alpha.unsigned,alpha.unsigned.,NS,3600,,OK
+alpha.unsigned,alpha.unsigned.,SOA,3600,,OK
+kappa.unsigned,www.kappa.unsigned.,A,3600,,OK
+kappa.unsigned,kappa.unsigned.,NS,3600,,OK
+kappa.unsigned,kappa.unsigned.,SOA,3600,,OK
+lambda.unsigned,www.lambda.unsigned.,A,3600,,OK
+lambda.unsigned,lambda.unsigned.,NS,3600,,OK
+lambda.unsigned,lambda.unsigned.,SOA,3600,,OK
+mu.unsigned,www.mu.unsigned.,A,3600,,OK
+mu.unsigned,mu.unsigned.,NS,3600,,OK
+mu.unsigned,mu.unsigned.,SOA,3600,,OK
+signed,signed.,DNSKEY,86400,86400,OK
+signed,signed.,SOA,3600,3600,OK
+signed,signed.,NS,3600,3600,OK
+signed,signed.,NSEC3PARAM,0,0,OK
+signed,H726TIU1TB2AKC2OJR6MPG89LV1TH5HT.signed.,NSEC3,300,300,OK
+signed,P9TF8F4OF70AUR03QIODEEQE1DJNPJCF.signed.,NSEC3,300,300,OK
+signed,T9D8II8H1ANU8DRQ0PCRSS33EM0CT0FK.signed.,NSEC3,300,300,OK
+signed,signed.,DS (en padre),86400,86400,OK
+beta.signed,www.beta.signed.,A,3600,3600,OK
+beta.signed,beta.signed.,NS,3600,3600,OK
+beta.signed,beta.signed.,DNSKEY,86400,86400,OK
+beta.signed,beta.signed.,SOA,3600,3600,OK
+beta.signed,beta.signed.,NSEC3PARAM,0,0,OK
+beta.signed,BM35LJS4NB2420B8HF5RMBO4QE2QN8TU.beta.signed.,NSEC3,300,300,OK
+beta.signed,GRS40AM80TEVIHGE8NBPM867AN1C8EVU.beta.signed.,NSEC3,300,300,OK
+beta.signed,beta.signed.,DS (en padre),3600,3600,OK
+gamma.signed,www.gamma.signed.,A,3600,,OK
+gamma.signed,gamma.signed.,NS,3600,,OK
+gamma.signed,gamma.signed.,SOA,3600,,OK
+delta.signed,www.delta.signed.,A,300,300,OK
+delta.signed,delta.signed.,NS,3600,3600,OK
+delta.signed,delta.signed.,DNSKEY,3600,3600,OK
+delta.signed,delta.signed.,SOA,3600,3600,OK
+delta.signed,delta.signed.,NSEC3PARAM,0,0,OK
+delta.signed,9VCEOCO7J0SHR0JGLK69B68ATBCCEF7T.delta.signed.,NSEC3,300,300,OK
+delta.signed,QUK7LEOE38DO069O5LTH66LGQMPKALUC.delta.signed.,NSEC3,300,300,OK
+delta.signed,FVM0O19ASQMBDQPGPOQ8G1QJQAUFLF4H.delta.signed.,NSEC3,300,300,OK
+delta.signed,delta.signed.,DS (en padre),3600,3600,OK
+epsilon.signed,www.epsilon.signed.,A,300,300,OK
+epsilon.signed,epsilon.signed.,NS,3600,3600,OK
+epsilon.signed,epsilon.signed.,DNSKEY,3600,3600,OK
+epsilon.signed,epsilon.signed.,SOA,3600,3600,OK
+epsilon.signed,epsilon.signed.,NSEC,300,300,OK
+epsilon.signed,www.epsilon.signed.,NSEC,300,300,OK
+epsilon.signed,epsilon.signed.,DS (en padre),3600,3600,OK
+zeta.signed,www.zeta.signed.,A,3600,,OK
+zeta.signed,zeta.signed.,NS,3600,,OK
+zeta.signed,zeta.signed.,SOA,3600,,OK
+test,test.,DNSKEY,3600,3600,OK
+test,test.,SOA,3600,3600,OK
+test,test.,NS,3600,3600,OK
+test,test.,NSEC,300,300,OK
+test,wrongds.test.,NSEC,300,300,OK
+test,test.,DS (en padre),86400,86400,OK
+expired.test,www.expired.test.,A,3600,3600,el TTL sobrevive a la firma (RFC 4033 §8 / RFC 6781 §4.4)
+expired.test,expired.test.,NS,3600,3600,el TTL sobrevive a la firma (RFC 4033 §8 / RFC 6781 §4.4)
+expired.test,expired.test.,DNSKEY,3600,3600,el TTL sobrevive a la firma (RFC 4033 §8 / RFC 6781 §4.4)
+expired.test,expired.test.,SOA,3600,3600,el TTL sobrevive a la firma (RFC 4033 §8 / RFC 6781 §4.4)
+expired.test,expired.test.,NSEC,300,300,el TTL sobrevive a la firma (RFC 4033 §8 / RFC 6781 §4.4)
+expired.test,www.expired.test.,NSEC,300,300,el TTL sobrevive a la firma (RFC 4033 §8 / RFC 6781 §4.4)
+expired.test,expired.test.,DS (en padre),3600,3600,OK
+nods.test,www.nods.test.,A,3600,3600,OK
+nods.test,nods.test.,NS,3600,3600,OK
+nods.test,nods.test.,DNSKEY,3600,3600,OK
+nods.test,nods.test.,SOA,3600,3600,OK
+nods.test,nods.test.,NSEC,300,300,OK
+nods.test,www.nods.test.,NSEC,300,300,OK
+badalgo.test,www.badalgo.test.,A,3600,3600,OK
+badalgo.test,badalgo.test.,NS,3600,3600,OK
+badalgo.test,badalgo.test.,DNSKEY,3600,3600,OK
+badalgo.test,badalgo.test.,SOA,3600,3600,OK
+badalgo.test,badalgo.test.,NSEC,300,300,OK
+badalgo.test,www.badalgo.test.,NSEC,300,300,OK
+badalgo.test,badalgo.test.,DS (en padre),3600,3600,OK
+wrongds.test,www.wrongds.test.,A,3600,3600,OK
+wrongds.test,wrongds.test.,NS,3600,3600,OK
+wrongds.test,wrongds.test.,DNSKEY,3600,3600,OK
+wrongds.test,wrongds.test.,SOA,3600,3600,OK
+wrongds.test,wrongds.test.,NSEC,300,300,OK
+wrongds.test,www.wrongds.test.,NSEC,300,300,OK
+wrongds.test,wrongds.test.,DS (en padre),3600,3600,OK

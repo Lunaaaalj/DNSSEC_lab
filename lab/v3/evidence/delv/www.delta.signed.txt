@@ -1,0 +1,9 @@
+;; fetch: www.delta.signed/A
+;; fetch: delta.signed/DNSKEY
+;; fetch: delta.signed/DS
+;; fetch: signed/DNSKEY
+;; fetch: signed/DS
+;; fetch: ./DNSKEY
+; fully validated
+www.delta.signed.	111	IN	A	172.30.0.51
+www.delta.signed.	111	IN	RRSIG	A 8 3 300 20270103031831 20261204031831 16624 delta.signed. oiieN/cYAzUEkj5G2BeoyIuDru+Ou6JD86FSf8zWCW2hYF0Xx7TA3Uc9 c7mZDJWlf2vtQqx58pgWKx6kZR4rg/y7FXyPRT3XUyKG9tPYLZ+3gcDD uVMsRaAPFBoh3jxyBlaTuCUbKhZMAM5ouBdfhl1DdkBZKqbOs1tEkXii W72Ql7LTdX+Z8GU31/8+bdX8HV0XUm6iO3WAgC35t0V7p65iUfNvqqhN YsuilYbIqXNhZrJ/K8Di4ha/5LMT21hARFN6Y/Dfl8AI0VIoyITP9V8r 208+aKr6g+aHLR+3mXLKw558zWDhlvo1yNp6Y6SCVhKQfJxS39eBkx4c HhsHMg==

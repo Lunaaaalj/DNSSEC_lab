@@ -1,0 +1,5 @@
+;; fetch: www.alpha.unsigned/A
+;; fetch: unsigned/DS
+;; fetch: ./DNSKEY
+; unsigned answer
+www.alpha.unsigned.	3412	IN	A	172.30.0.30

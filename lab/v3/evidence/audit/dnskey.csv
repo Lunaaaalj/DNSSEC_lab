@@ -1,0 +1,21 @@
+zona,tag,flags,rol,algoritmo,familia,autorizado,bits,ttl,problemas,estado,firma_rrsets
+.,1467,256,ZSK,13 ECDSAP256SHA256,Curva elíptica,True,256,86400,[],VÁLIDA,"['DNSKEY', 'NS', 'NSEC3', 'NSEC3PARAM', 'SOA']"
+.,8232,257,KSK,13 ECDSAP256SHA256,Curva elíptica,True,256,86400,[],VÁLIDA,['DNSKEY']
+signed,23779,257,KSK,13 ECDSAP256SHA256,Curva elíptica,True,256,86400,[],VÁLIDA,['DNSKEY']
+signed,41363,256,ZSK,13 ECDSAP256SHA256,Curva elíptica,True,256,86400,[],VÁLIDA,"['DNSKEY', 'NS', 'NSEC3', 'NSEC3PARAM', 'SOA']"
+beta.signed,4639,257,KSK,13 ECDSAP256SHA256,Curva elíptica,True,256,86400,[],VÁLIDA,['DNSKEY']
+beta.signed,40382,256,ZSK,13 ECDSAP256SHA256,Curva elíptica,True,256,86400,[],VÁLIDA,"['A', 'DNSKEY', 'NS', 'NSEC3', 'NSEC3PARAM', 'SOA']"
+delta.signed,16624,256,ZSK,8 RSASHA256,RSA,True,2048,3600,[],VÁLIDA,"['A', 'DNSKEY', 'NS', 'NSEC3', 'NSEC3PARAM', 'SOA']"
+delta.signed,25289,257,KSK,8 RSASHA256,RSA,True,2048,3600,[],VÁLIDA,['DNSKEY']
+epsilon.signed,16025,257,KSK,15 ED25519,Curva elíptica,True,256,3600,[],VÁLIDA,['DNSKEY']
+epsilon.signed,30668,256,ZSK,15 ED25519,Curva elíptica,True,256,3600,[],VÁLIDA,"['A', 'DNSKEY', 'NS', 'NSEC', 'SOA']"
+test,41980,257,KSK,14 ECDSAP384SHA384,Curva elíptica,True,384,3600,[],VÁLIDA,['DNSKEY']
+test,34381,256,ZSK,14 ECDSAP384SHA384,Curva elíptica,True,384,3600,[],VÁLIDA,"['DNSKEY', 'NS', 'NSEC', 'SOA']"
+expired.test,28950,257,KSK,13 ECDSAP256SHA256,Curva elíptica,True,256,3600,[],EXPIRADA,['DNSKEY']
+expired.test,59236,256,ZSK,13 ECDSAP256SHA256,Curva elíptica,True,256,3600,[],EXPIRADA,"['A', 'DNSKEY', 'NS', 'NSEC', 'SOA']"
+nods.test,25620,257,KSK,13 ECDSAP256SHA256,Curva elíptica,True,256,3600,[],VÁLIDA,['DNSKEY']
+nods.test,34248,256,ZSK,13 ECDSAP256SHA256,Curva elíptica,True,256,3600,[],VÁLIDA,"['A', 'DNSKEY', 'NS', 'NSEC', 'SOA']"
+badalgo.test,36473,257,KSK,5 RSASHA1,RSA,False,1024,3600,"['algoritmo no autorizado RSASHA1: MUST NOT firmar; validar como no soportado (RFC 9905)', 'RSA de 1024 bits < 2048']",INVÁLIDA (política),['DNSKEY']
+badalgo.test,15910,256,ZSK,5 RSASHA1,RSA,False,1024,3600,"['algoritmo no autorizado RSASHA1: MUST NOT firmar; validar como no soportado (RFC 9905)', 'RSA de 1024 bits < 2048']",INVÁLIDA (política),"['A', 'DNSKEY', 'NS', 'NSEC', 'SOA']"
+wrongds.test,25233,257,KSK,13 ECDSAP256SHA256,Curva elíptica,True,256,3600,[],VÁLIDA,['DNSKEY']
+wrongds.test,1635,256,ZSK,13 ECDSAP256SHA256,Curva elíptica,True,256,3600,[],VÁLIDA,"['A', 'DNSKEY', 'NS', 'NSEC', 'SOA']"

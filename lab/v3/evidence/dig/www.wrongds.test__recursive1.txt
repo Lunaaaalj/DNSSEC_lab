@@ -1,0 +1,25 @@
+
+; <<>> DiG 9.20.30-1-Debian <<>> +dnssec +multi +time=3 +tries=1 @172.30.0.100 www.wrongds.test A
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 23413
+;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags: do; udp: 1232
+; COOKIE: fc2ebb8c5178987d010000006b123fd6377c8f892ebdd97f (good)
+;; QUESTION SECTION:
+;www.wrongds.test.	IN A
+
+;; ANSWER SECTION:
+www.wrongds.test.	3412 IN	A 172.30.0.74
+www.wrongds.test.	3412 IN	RRSIG A 13 3 3600 (
+				20270103031830 20261204031830 1635 wrongds.test.
+				rgCWMv+6ozWn5McoXapUdpHXn+nMKFA+R3JybDojHUDu
+				p12NJ/wiHZSwNHbpIcCNG74bS59zZ5sJWpAgJOjKDg== )
+
+;; Query time: 0 msec
+;; SERVER: 172.30.0.100#53(172.30.0.100) (UDP)
+;; WHEN: Thu Dec 03 22:21:42 CST 2026
+;; MSG SIZE  rcvd: 197

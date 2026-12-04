@@ -1,0 +1,9 @@
+;; fetch: www.beta.signed/A
+;; fetch: beta.signed/DNSKEY
+;; fetch: beta.signed/DS
+;; fetch: signed/DNSKEY
+;; fetch: signed/DS
+;; fetch: ./DNSKEY
+; fully validated
+www.beta.signed.	3412	IN	A	172.30.0.50
+www.beta.signed.	3412	IN	RRSIG	A 13 3 3600 20270103031831 20261204031831 40382 beta.signed. rKmVMYO7dzI36NXWrQP7whb31skdoU4vlEENwvlOEtbs4mUiWQ6uSHdu oYgpXo9i9vnZSJrn6Tzh3XJsD+lHug==

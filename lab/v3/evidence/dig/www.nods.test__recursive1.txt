@@ -1,0 +1,25 @@
+
+; <<>> DiG 9.20.30-1-Debian <<>> +dnssec +multi +time=3 +tries=1 @172.30.0.100 www.nods.test A
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 45558
+;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags: do; udp: 1232
+; COOKIE: f9b4c7641bab485b010000006b123fd61e23010d7c38ac9d (good)
+;; QUESTION SECTION:
+;www.nods.test.		IN A
+
+;; ANSWER SECTION:
+www.nods.test.		3412 IN	A 172.30.0.72
+www.nods.test.		3412 IN	RRSIG A 13 3 3600 (
+				20270103031830 20261204031830 34248 nods.test.
+				YwhDgX3bsxXuQQfmGPO1KuaESiEJMDzv5GF1o8Ui99ii
+				K2KCGJE/NvrdN7H5LOqvthnxIMcO3T1M3vOdNrkBOQ== )
+
+;; Query time: 0 msec
+;; SERVER: 172.30.0.100#53(172.30.0.100) (UDP)
+;; WHEN: Thu Dec 03 22:21:42 CST 2026
+;; MSG SIZE  rcvd: 191

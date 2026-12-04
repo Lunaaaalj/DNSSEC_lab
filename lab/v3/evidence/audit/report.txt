@@ -1,0 +1,439 @@
+Auditoría DNSSEC -- 2026-12-04 04:21 UTC   (raíz 172.30.0.10, trust anchor DS 8232)
+
+====================================================================================================
+1. ÁRBOL DNS Y CADENA DE CONFIANZA (raíz -> dominios consultados)
+====================================================================================================
+.                172.30.0.10   🔒 SECURE     ECDSAP256SHA256  NSEC3   DS[8232✓]
+├── signed           172.30.0.40   🔒 SECURE     ECDSAP256SHA256  NSEC3   DS[23779✓]
+│   ├── beta.signed      172.30.0.50   🔒 SECURE     ECDSAP256SHA256  NSEC3   DS[4639✓]
+│   ├── delta.signed     172.30.0.51   🔒 SECURE     RSASHA256        NSEC3   DS[25289✓]
+│   ├── epsilon.signed   172.30.0.52   🔒 SECURE     ED25519          NSEC    DS[16025✓]
+│   ├── gamma.signed     172.30.0.60   🔓 INSECURE   sin firmar       ninguno DS[-]
+│   └── zeta.signed      172.30.0.53   🔓 INSECURE   sin firmar       ninguno DS[-]
+├── test             172.30.0.70   🔒 SECURE     ECDSAP384SHA384  NSEC    DS[41980✓]
+│   ├── badalgo.test     172.30.0.73   🔓 INSECURE   RSASHA1          NSEC    DS[36473✓]
+│   ├── expired.test     172.30.0.71   ❌ BOGUS      ECDSAP256SHA256  NSEC    DS[28950✗]
+│   ├── nods.test        172.30.0.72   🔓 INSECURE   ECDSAP256SHA256  NSEC    DS[-]
+│   └── wrongds.test     172.30.0.74   ❌ BOGUS      ECDSAP256SHA256  NSEC    DS[25233✗]
+└── unsigned         172.30.0.20   🔓 INSECURE   sin firmar       ninguno DS[-]
+    ├── alpha.unsigned   172.30.0.30   🔓 INSECURE   sin firmar       ninguno DS[-]
+    ├── kappa.unsigned   172.30.0.31   🔓 INSECURE   sin firmar       ninguno DS[-]
+    ├── lambda.unsigned  172.30.0.32   🔓 INSECURE   sin firmar       ninguno DS[-]
+    └── mu.unsigned      172.30.0.33   🔓 INSECURE   sin firmar       ninguno DS[-]
+
+====================================================================================================
+2. DNSKEY: algoritmo, tipo, uso y estado
+====================================================================================================
+ZONA            TAG    ROL  FLAGS  ALGORITMO           FAMILIA         BITS  AUTORIZADO  TTL    ESTADO               FIRMA_RRSETS                           PROBLEMAS                                                                                                      
+--------------  -----  ---  -----  ------------------  --------------  ----  ----------  -----  -------------------  -------------------------------------  ---------------------------------------------------------------------------------------------------------------
+.               1467   ZSK  256    13 ECDSAP256SHA256  Curva elíptica  256   sí          86400  VÁLIDA               DNSKEY, NS, NSEC3, NSEC3PARAM, SOA     -                                                                                                              
+.               8232   KSK  257    13 ECDSAP256SHA256  Curva elíptica  256   sí          86400  VÁLIDA               DNSKEY                                 -                                                                                                              
+signed          23779  KSK  257    13 ECDSAP256SHA256  Curva elíptica  256   sí          86400  VÁLIDA               DNSKEY                                 -                                                                                                              
+signed          41363  ZSK  256    13 ECDSAP256SHA256  Curva elíptica  256   sí          86400  VÁLIDA               DNSKEY, NS, NSEC3, NSEC3PARAM, SOA     -                                                                                                              
+test            41980  KSK  257    14 ECDSAP384SHA384  Curva elíptica  384   sí          3600   VÁLIDA               DNSKEY                                 -                                                                                                              
+test            34381  ZSK  256    14 ECDSAP384SHA384  Curva elíptica  384   sí          3600   VÁLIDA               DNSKEY, NS, NSEC, SOA                  -                                                                                                              
+badalgo.test    36473  KSK  257    5 RSASHA1           RSA             1024  no          3600   INVÁLIDA (política)  DNSKEY                                 algoritmo no autorizado RSASHA1: MUST NOT firmar; validar como no soportado (RFC 9905), RSA de 1024 bits < 2048
+badalgo.test    15910  ZSK  256    5 RSASHA1           RSA             1024  no          3600   INVÁLIDA (política)  A, DNSKEY, NS, NSEC, SOA               algoritmo no autorizado RSASHA1: MUST NOT firmar; validar como no soportado (RFC 9905), RSA de 1024 bits < 2048
+beta.signed     4639   KSK  257    13 ECDSAP256SHA256  Curva elíptica  256   sí          86400  VÁLIDA               DNSKEY                                 -                                                                                                              
+beta.signed     40382  ZSK  256    13 ECDSAP256SHA256  Curva elíptica  256   sí          86400  VÁLIDA               A, DNSKEY, NS, NSEC3, NSEC3PARAM, SOA  -                                                                                                              
+delta.signed    16624  ZSK  256    8 RSASHA256         RSA             2048  sí          3600   VÁLIDA               A, DNSKEY, NS, NSEC3, NSEC3PARAM, SOA  -                                                                                                              
+delta.signed    25289  KSK  257    8 RSASHA256         RSA             2048  sí          3600   VÁLIDA               DNSKEY                                 -                                                                                                              
+epsilon.signed  16025  KSK  257    15 ED25519          Curva elíptica  256   sí          3600   VÁLIDA               DNSKEY                                 -                                                                                                              
+epsilon.signed  30668  ZSK  256    15 ED25519          Curva elíptica  256   sí          3600   VÁLIDA               A, DNSKEY, NS, NSEC, SOA               -                                                                                                              
+expired.test    28950  KSK  257    13 ECDSAP256SHA256  Curva elíptica  256   sí          3600   EXPIRADA             DNSKEY                                 -                                                                                                              
+expired.test    59236  ZSK  256    13 ECDSAP256SHA256  Curva elíptica  256   sí          3600   EXPIRADA             A, DNSKEY, NS, NSEC, SOA               -                                                                                                              
+nods.test       25620  KSK  257    13 ECDSAP256SHA256  Curva elíptica  256   sí          3600   VÁLIDA               DNSKEY                                 -                                                                                                              
+nods.test       34248  ZSK  256    13 ECDSAP256SHA256  Curva elíptica  256   sí          3600   VÁLIDA               A, DNSKEY, NS, NSEC, SOA               -                                                                                                              
+wrongds.test    25233  KSK  257    13 ECDSAP256SHA256  Curva elíptica  256   sí          3600   VÁLIDA               DNSKEY                                 -                                                                                                              
+wrongds.test    1635   ZSK  256    13 ECDSAP256SHA256  Curva elíptica  256   sí          3600   VÁLIDA               A, DNSKEY, NS, NSEC, SOA               -                                                                                                              
+
+====================================================================================================
+3. RRSIG: llave firmante, autor y validez
+====================================================================================================
+ZONA            RRSET                                                 TAG    ROL_LLAVE  ALGORITMO        AUTOR            INICIO            EXPIRA            DIAS_RESTANTES  ESTADO  
+--------------  ----------------------------------------------------  -----  ---------  ---------------  ---------------  ----------------  ----------------  --------------  --------
+.               . NS                                                  1467   ZSK        ECDSAP256SHA256  .                2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+.               . SOA                                                 1467   ZSK        ECDSAP256SHA256  .                2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+.               . DNSKEY                                              1467   ZSK        ECDSAP256SHA256  .                2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+.               . DNSKEY                                              8232   KSK        ECDSAP256SHA256  .                2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+.               . NSEC3PARAM                                          1467   ZSK        ECDSAP256SHA256  .                2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+.               5U2I2H5CO0EBB4R9HIPBKU7PEA6GGPSV. NSEC3               1467   ZSK        ECDSAP256SHA256  .                2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+.               BEKJP7DGPVSJUKLL47BK43I3URMQ4U2F. NSEC3               1467   ZSK        ECDSAP256SHA256  .                2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+.               J3IHAC4CHHORTL4I66CSKF33TJSPT07S. NSEC3               1467   ZSK        ECDSAP256SHA256  .                2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+signed          H726TIU1TB2AKC2OJR6MPG89LV1TH5HT.signed. NSEC3        41363  ZSK        ECDSAP256SHA256  signed.          2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+signed          P9TF8F4OF70AUR03QIODEEQE1DJNPJCF.signed. NSEC3        41363  ZSK        ECDSAP256SHA256  signed.          2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+signed          T9D8II8H1ANU8DRQ0PCRSS33EM0CT0FK.signed. NSEC3        41363  ZSK        ECDSAP256SHA256  signed.          2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+signed          signed. NS                                            41363  ZSK        ECDSAP256SHA256  signed.          2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+signed          signed. SOA                                           41363  ZSK        ECDSAP256SHA256  signed.          2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+signed          signed. DNSKEY                                        23779  KSK        ECDSAP256SHA256  signed.          2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+signed          signed. DNSKEY                                        41363  ZSK        ECDSAP256SHA256  signed.          2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+signed          signed. NSEC3PARAM                                    41363  ZSK        ECDSAP256SHA256  signed.          2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+test            test. NS                                              34381  ZSK        ECDSAP384SHA384  test.            2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+test            test. SOA                                             34381  ZSK        ECDSAP384SHA384  test.            2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+test            test. NSEC                                            34381  ZSK        ECDSAP384SHA384  test.            2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+test            test. DNSKEY                                          34381  ZSK        ECDSAP384SHA384  test.            2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+test            test. DNSKEY                                          41980  KSK        ECDSAP384SHA384  test.            2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+test            wrongds.test. NSEC                                    34381  ZSK        ECDSAP384SHA384  test.            2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+badalgo.test    badalgo.test. NS                                      15910  ZSK        RSASHA1          badalgo.test.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+badalgo.test    badalgo.test. SOA                                     15910  ZSK        RSASHA1          badalgo.test.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+badalgo.test    badalgo.test. NSEC                                    15910  ZSK        RSASHA1          badalgo.test.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+badalgo.test    badalgo.test. DNSKEY                                  15910  ZSK        RSASHA1          badalgo.test.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+badalgo.test    badalgo.test. DNSKEY                                  36473  KSK        RSASHA1          badalgo.test.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+badalgo.test    www.badalgo.test. A                                   15910  ZSK        RSASHA1          badalgo.test.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+badalgo.test    www.badalgo.test. NSEC                                15910  ZSK        RSASHA1          badalgo.test.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+beta.signed     BM35LJS4NB2420B8HF5RMBO4QE2QN8TU.beta.signed. NSEC3   40382  ZSK        ECDSAP256SHA256  beta.signed.     2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+beta.signed     GRS40AM80TEVIHGE8NBPM867AN1C8EVU.beta.signed. NSEC3   40382  ZSK        ECDSAP256SHA256  beta.signed.     2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+beta.signed     beta.signed. NS                                       40382  ZSK        ECDSAP256SHA256  beta.signed.     2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+beta.signed     beta.signed. SOA                                      40382  ZSK        ECDSAP256SHA256  beta.signed.     2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+beta.signed     beta.signed. DNSKEY                                   4639   KSK        ECDSAP256SHA256  beta.signed.     2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+beta.signed     beta.signed. DNSKEY                                   40382  ZSK        ECDSAP256SHA256  beta.signed.     2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+beta.signed     beta.signed. NSEC3PARAM                               40382  ZSK        ECDSAP256SHA256  beta.signed.     2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+beta.signed     www.beta.signed. A                                    40382  ZSK        ECDSAP256SHA256  beta.signed.     2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+delta.signed    9VCEOCO7J0SHR0JGLK69B68ATBCCEF7T.delta.signed. NSEC3  16624  ZSK        RSASHA256        delta.signed.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+delta.signed    FVM0O19ASQMBDQPGPOQ8G1QJQAUFLF4H.delta.signed. NSEC3  16624  ZSK        RSASHA256        delta.signed.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+delta.signed    QUK7LEOE38DO069O5LTH66LGQMPKALUC.delta.signed. NSEC3  16624  ZSK        RSASHA256        delta.signed.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+delta.signed    delta.signed. NS                                      16624  ZSK        RSASHA256        delta.signed.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+delta.signed    delta.signed. SOA                                     16624  ZSK        RSASHA256        delta.signed.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+delta.signed    delta.signed. DNSKEY                                  16624  ZSK        RSASHA256        delta.signed.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+delta.signed    delta.signed. DNSKEY                                  25289  KSK        RSASHA256        delta.signed.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+delta.signed    delta.signed. NSEC3PARAM                              16624  ZSK        RSASHA256        delta.signed.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+delta.signed    www.delta.signed. A                                   16624  ZSK        RSASHA256        delta.signed.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+epsilon.signed  epsilon.signed. NS                                    30668  ZSK        ED25519          epsilon.signed.  2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+epsilon.signed  epsilon.signed. SOA                                   30668  ZSK        ED25519          epsilon.signed.  2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+epsilon.signed  epsilon.signed. NSEC                                  30668  ZSK        ED25519          epsilon.signed.  2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+epsilon.signed  epsilon.signed. DNSKEY                                16025  KSK        ED25519          epsilon.signed.  2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+epsilon.signed  epsilon.signed. DNSKEY                                30668  ZSK        ED25519          epsilon.signed.  2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+epsilon.signed  www.epsilon.signed. A                                 30668  ZSK        ED25519          epsilon.signed.  2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+epsilon.signed  www.epsilon.signed. NSEC                              30668  ZSK        ED25519          epsilon.signed.  2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+expired.test    expired.test. NS                                      59236  ZSK        ECDSAP256SHA256  expired.test.    2026-11-01 00:00  2026-11-30 00:00  -4.2            EXPIRADA
+expired.test    expired.test. SOA                                     59236  ZSK        ECDSAP256SHA256  expired.test.    2026-11-01 00:00  2026-11-30 00:00  -4.2            EXPIRADA
+expired.test    expired.test. NSEC                                    59236  ZSK        ECDSAP256SHA256  expired.test.    2026-11-01 00:00  2026-11-30 00:00  -4.2            EXPIRADA
+expired.test    expired.test. DNSKEY                                  28950  KSK        ECDSAP256SHA256  expired.test.    2026-11-01 00:00  2026-11-30 00:00  -4.2            EXPIRADA
+expired.test    expired.test. DNSKEY                                  59236  ZSK        ECDSAP256SHA256  expired.test.    2026-11-01 00:00  2026-11-30 00:00  -4.2            EXPIRADA
+expired.test    www.expired.test. A                                   59236  ZSK        ECDSAP256SHA256  expired.test.    2026-11-01 00:00  2026-11-30 00:00  -4.2            EXPIRADA
+expired.test    www.expired.test. NSEC                                59236  ZSK        ECDSAP256SHA256  expired.test.    2026-11-01 00:00  2026-11-30 00:00  -4.2            EXPIRADA
+nods.test       nods.test. NS                                         34248  ZSK        ECDSAP256SHA256  nods.test.       2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+nods.test       nods.test. SOA                                        34248  ZSK        ECDSAP256SHA256  nods.test.       2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+nods.test       nods.test. NSEC                                       34248  ZSK        ECDSAP256SHA256  nods.test.       2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+nods.test       nods.test. DNSKEY                                     25620  KSK        ECDSAP256SHA256  nods.test.       2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+nods.test       nods.test. DNSKEY                                     34248  ZSK        ECDSAP256SHA256  nods.test.       2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+nods.test       www.nods.test. A                                      34248  ZSK        ECDSAP256SHA256  nods.test.       2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+nods.test       www.nods.test. NSEC                                   34248  ZSK        ECDSAP256SHA256  nods.test.       2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+wrongds.test    wrongds.test. NS                                      1635   ZSK        ECDSAP256SHA256  wrongds.test.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+wrongds.test    wrongds.test. SOA                                     1635   ZSK        ECDSAP256SHA256  wrongds.test.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+wrongds.test    wrongds.test. NSEC                                    1635   ZSK        ECDSAP256SHA256  wrongds.test.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+wrongds.test    wrongds.test. DNSKEY                                  1635   ZSK        ECDSAP256SHA256  wrongds.test.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+wrongds.test    wrongds.test. DNSKEY                                  25233  KSK        ECDSAP256SHA256  wrongds.test.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+wrongds.test    www.wrongds.test. A                                   1635   ZSK        ECDSAP256SHA256  wrongds.test.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+wrongds.test    www.wrongds.test. NSEC                                1635   ZSK        ECDSAP256SHA256  wrongds.test.    2026-12-04 03:18  2027-01-03 03:18  30.0            VÁLIDA  
+
+====================================================================================================
+4. NEGACIÓN DE EXISTENCIA: NSEC / NSEC3 / NSEC3PARAM
+====================================================================================================
+ZONA             TIPO                       NSEC3PARAM  HASH  ITERACIONES  SAL  OPT_OUT  RFC9276  TTL_NEGATIVO  PRUEBA                                       
+---------------  -------------------------  ----------  ----  -----------  ---  -------  -------  ------------  ---------------------------------------------
+.                NSEC3                      sí          1     0            -    no       sí       86400         zz-no-existe-cjftty. NXDOMAIN                
+signed           NSEC3                      sí          1     0            -    no       sí       300           zz-no-existe-gfuxtu.signed. NXDOMAIN         
+test             NSEC                       no                                                    300           zz-no-existe-ktezrd.test. NXDOMAIN           
+unsigned         ninguno (zona sin firmar)                                                        300           zz-no-existe-iirvfz.unsigned. NXDOMAIN       
+alpha.unsigned   ninguno (zona sin firmar)                                                        300           zz-no-existe-imeguv.alpha.unsigned. NXDOMAIN 
+badalgo.test     NSEC                       no                                                    300           zz-no-existe-kgsgsf.badalgo.test. NXDOMAIN   
+beta.signed      NSEC3                      sí          1     0            -    no       sí       300           zz-no-existe-xkzteu.beta.signed. NXDOMAIN    
+delta.signed     NSEC3                      sí          1     0            -    no       sí       300           zz-no-existe-fewfer.delta.signed. NXDOMAIN   
+epsilon.signed   NSEC                       no                                                    300           zz-no-existe-gqwuex.epsilon.signed. NXDOMAIN 
+expired.test     NSEC                       no                                                    300           zz-no-existe-ndhhhz.expired.test. NXDOMAIN   
+gamma.signed     ninguno (zona sin firmar)                                                        300           zz-no-existe-pmwmki.gamma.signed. NXDOMAIN   
+kappa.unsigned   ninguno (zona sin firmar)                                                        300           zz-no-existe-kqadmc.kappa.unsigned. NXDOMAIN 
+lambda.unsigned  ninguno (zona sin firmar)                                                        300           zz-no-existe-okyozt.lambda.unsigned. NXDOMAIN
+mu.unsigned      ninguno (zona sin firmar)                                                        300           zz-no-existe-fqnsae.mu.unsigned. NXDOMAIN    
+nods.test        NSEC                       no                                                    300           zz-no-existe-sxlfbm.nods.test. NXDOMAIN      
+wrongds.test     NSEC                       no                                                    300           zz-no-existe-yxrdut.wrongds.test. NXDOMAIN   
+zeta.signed      ninguno (zona sin firmar)                                                        300           zz-no-existe-ljoqsl.zeta.signed. NXDOMAIN    
+
+====================================================================================================
+5. DS: dependencia criptográfica padre -> hijo
+====================================================================================================
+ZONA             PADRE         DS          DIGEST   TTL    LLAVE  COINCIDE  SEP  FIRMA_DNSKEY  FIRMA_DS_PADRE  FUNCIONAL  DETALLE                                                
+---------------  ------------  ----------  -------  -----  -----  --------  ---  ------------  --------------  ---------  -------------------------------------------------------
+.                trust anchor  8232 13 2   SHA-256         8232   sí        sí   sí            sí              sí         DS funcional (RFC 4034 §5, RFC 4035 §5.2)              
+signed           .             23779 13 2  SHA-256  86400  23779  sí        sí   sí            sí              sí         DS funcional (RFC 4034 §5, RFC 4035 §5.2)              
+test             .             41980 14 2  SHA-256  86400  41980  sí        sí   sí            sí              sí         DS funcional (RFC 4034 §5, RFC 4035 §5.2)              
+unsigned         .             (ninguno)                                                                       no         sin DS; NSEC3 del padre (hash exacto) prueba ausencia  
+alpha.unsigned   unsigned      (ninguno)                                                                       no         sin DS (padre sin firmar)                              
+badalgo.test     test          36473 5 2   SHA-256  3600   36473  sí        sí   sí            sí              sí         DS funcional (RFC 4034 §5, RFC 4035 §5.2)              
+beta.signed      signed        4639 13 2   SHA-256  3600   4639   sí        sí   sí            sí              sí         DS funcional (RFC 4034 §5, RFC 4035 §5.2)              
+delta.signed     signed        25289 8 2   SHA-256  3600   25289  sí        sí   sí            sí              sí         DS funcional (RFC 4034 §5, RFC 4035 §5.2)              
+epsilon.signed   signed        16025 15 2  SHA-256  3600   16025  sí        sí   sí            sí              sí         DS funcional (RFC 4034 §5, RFC 4035 §5.2)              
+expired.test     test          28950 13 2  SHA-256  3600   28950  sí        sí   no            sí              no         la KSK no tiene una firma vigente sobre el DNSKEY RRset
+gamma.signed     signed        (ninguno)                                                                       no         sin DS; NSEC3 del padre (hash exacto) prueba ausencia  
+kappa.unsigned   unsigned      (ninguno)                                                                       no         sin DS (padre sin firmar)                              
+lambda.unsigned  unsigned      (ninguno)                                                                       no         sin DS (padre sin firmar)                              
+mu.unsigned      unsigned      (ninguno)                                                                       no         sin DS (padre sin firmar)                              
+nods.test        test          (ninguno)                                                                       no         sin DS; NSEC del padre prueba ausencia (bitmap sin DS) 
+wrongds.test     test          25233 13 2  SHA-256  3600   25233  no        sí   sí            sí              no         el digest NO coincide con la DNSKEY                    
+zeta.signed      signed        (ninguno)                                                                       no         sin DS; NSEC3 del padre (hash exacto) prueba ausencia  
+
+====================================================================================================
+6. ESTADO DE CADA ZONA Y PROBLEMAS DETECTADOS
+====================================================================================================
+.                🔒 SECURE     DS funcional y todas las firmas válidas
+signed           🔒 SECURE     DS funcional y todas las firmas válidas
+test             🔒 SECURE     DS funcional y todas las firmas válidas
+unsigned         🔓 INSECURE   sin DS; NSEC3 del padre (hash exacto) prueba ausencia
+alpha.unsigned   🔓 INSECURE   hereda estado del padre (INSECURE)
+badalgo.test     🔓 INSECURE   DS solo apunta a algoritmos no autorizados -> se trata como no soportado (RFC 4035 §5.2, RFC 9905)
+                   ⚠ algoritmo no autorizado en la cadena
+                   ⚠ DNSKEY 36473: algoritmo no autorizado RSASHA1: MUST NOT firmar; validar como no soportado (RFC 9905)
+                   ⚠ DNSKEY 36473: RSA de 1024 bits < 2048
+                   ⚠ DNSKEY 15910: algoritmo no autorizado RSASHA1: MUST NOT firmar; validar como no soportado (RFC 9905)
+                   ⚠ DNSKEY 15910: RSA de 1024 bits < 2048
+beta.signed      🔒 SECURE     DS funcional y todas las firmas válidas
+delta.signed     🔒 SECURE     DS funcional y todas las firmas válidas
+epsilon.signed   🔒 SECURE     DS funcional y todas las firmas válidas
+expired.test     ❌ BOGUS      la KSK no tiene una firma vigente sobre el DNSKEY RRset
+                   ⚠ firmas RRSIG expiradas
+                   ⚠ DS 28950 13 2 no funcional: la KSK no tiene una firma vigente sobre el DNSKEY RRset
+gamma.signed     🔓 INSECURE   sin DS; NSEC3 del padre (hash exacto) prueba ausencia
+kappa.unsigned   🔓 INSECURE   hereda estado del padre (INSECURE)
+lambda.unsigned  🔓 INSECURE   hereda estado del padre (INSECURE)
+mu.unsigned      🔓 INSECURE   hereda estado del padre (INSECURE)
+nods.test        🔓 INSECURE   sin DS; NSEC del padre prueba ausencia (bitmap sin DS)
+                   ⚠ CADENA ROTA: zona firmada sin DS en el padre (isla de seguridad)
+wrongds.test     ❌ BOGUS      el digest NO coincide con la DNSKEY
+                   ⚠ DS 25233 13 2 no funcional: el digest NO coincide con la DNSKEY
+zeta.signed      🔓 INSECURE   sin DS; NSEC3 del padre (hash exacto) prueba ausencia
+
+====================================================================================================
+7. TTL de cada registro
+====================================================================================================
+ZONA             NOMBRE                                          TIPO           TTL    TTL_RRSIG  OBSERVACION                                              
+---------------  ----------------------------------------------  -------------  -----  ---------  ---------------------------------------------------------
+.                .                                               DNSKEY         86400  86400      OK                                                       
+.                .                                               SOA            86400  86400      OK                                                       
+.                .                                               NS             86400  86400      OK                                                       
+.                .                                               NSEC3PARAM     0      0          OK                                                       
+.                BEKJP7DGPVSJUKLL47BK43I3URMQ4U2F.               NSEC3          86400  86400      OK                                                       
+.                J3IHAC4CHHORTL4I66CSKF33TJSPT07S.               NSEC3          86400  86400      OK                                                       
+.                5U2I2H5CO0EBB4R9HIPBKU7PEA6GGPSV.               NSEC3          86400  86400      OK                                                       
+signed           signed.                                         DNSKEY         86400  86400      OK                                                       
+signed           signed.                                         SOA            3600   3600       OK                                                       
+signed           signed.                                         NS             3600   3600       OK                                                       
+signed           signed.                                         NSEC3PARAM     0      0          OK                                                       
+signed           H726TIU1TB2AKC2OJR6MPG89LV1TH5HT.signed.        NSEC3          300    300        OK                                                       
+signed           P9TF8F4OF70AUR03QIODEEQE1DJNPJCF.signed.        NSEC3          300    300        OK                                                       
+signed           T9D8II8H1ANU8DRQ0PCRSS33EM0CT0FK.signed.        NSEC3          300    300        OK                                                       
+signed           signed.                                         DS (en padre)  86400  86400      OK                                                       
+test             test.                                           DNSKEY         3600   3600       OK                                                       
+test             test.                                           SOA            3600   3600       OK                                                       
+test             test.                                           NS             3600   3600       OK                                                       
+test             test.                                           NSEC           300    300        OK                                                       
+test             wrongds.test.                                   NSEC           300    300        OK                                                       
+test             test.                                           DS (en padre)  86400  86400      OK                                                       
+unsigned         unsigned.                                       SOA            86400             OK                                                       
+unsigned         unsigned.                                       NS             86400             OK                                                       
+alpha.unsigned   www.alpha.unsigned.                             A              3600              OK                                                       
+alpha.unsigned   alpha.unsigned.                                 NS             3600              OK                                                       
+alpha.unsigned   alpha.unsigned.                                 SOA            3600              OK                                                       
+badalgo.test     www.badalgo.test.                               A              3600   3600       OK                                                       
+badalgo.test     badalgo.test.                                   NS             3600   3600       OK                                                       
+badalgo.test     badalgo.test.                                   DNSKEY         3600   3600       OK                                                       
+badalgo.test     badalgo.test.                                   SOA            3600   3600       OK                                                       
+badalgo.test     badalgo.test.                                   NSEC           300    300        OK                                                       
+badalgo.test     www.badalgo.test.                               NSEC           300    300        OK                                                       
+badalgo.test     badalgo.test.                                   DS (en padre)  3600   3600       OK                                                       
+beta.signed      www.beta.signed.                                A              3600   3600       OK                                                       
+beta.signed      beta.signed.                                    NS             3600   3600       OK                                                       
+beta.signed      beta.signed.                                    DNSKEY         86400  86400      OK                                                       
+beta.signed      beta.signed.                                    SOA            3600   3600       OK                                                       
+beta.signed      beta.signed.                                    NSEC3PARAM     0      0          OK                                                       
+beta.signed      BM35LJS4NB2420B8HF5RMBO4QE2QN8TU.beta.signed.   NSEC3          300    300        OK                                                       
+beta.signed      GRS40AM80TEVIHGE8NBPM867AN1C8EVU.beta.signed.   NSEC3          300    300        OK                                                       
+beta.signed      beta.signed.                                    DS (en padre)  3600   3600       OK                                                       
+delta.signed     www.delta.signed.                               A              300    300        OK                                                       
+delta.signed     delta.signed.                                   NS             3600   3600       OK                                                       
+delta.signed     delta.signed.                                   DNSKEY         3600   3600       OK                                                       
+delta.signed     delta.signed.                                   SOA            3600   3600       OK                                                       
+delta.signed     delta.signed.                                   NSEC3PARAM     0      0          OK                                                       
+delta.signed     9VCEOCO7J0SHR0JGLK69B68ATBCCEF7T.delta.signed.  NSEC3          300    300        OK                                                       
+delta.signed     QUK7LEOE38DO069O5LTH66LGQMPKALUC.delta.signed.  NSEC3          300    300        OK                                                       
+delta.signed     FVM0O19ASQMBDQPGPOQ8G1QJQAUFLF4H.delta.signed.  NSEC3          300    300        OK                                                       
+delta.signed     delta.signed.                                   DS (en padre)  3600   3600       OK                                                       
+epsilon.signed   www.epsilon.signed.                             A              300    300        OK                                                       
+epsilon.signed   epsilon.signed.                                 NS             3600   3600       OK                                                       
+epsilon.signed   epsilon.signed.                                 DNSKEY         3600   3600       OK                                                       
+epsilon.signed   epsilon.signed.                                 SOA            3600   3600       OK                                                       
+epsilon.signed   epsilon.signed.                                 NSEC           300    300        OK                                                       
+epsilon.signed   www.epsilon.signed.                             NSEC           300    300        OK                                                       
+epsilon.signed   epsilon.signed.                                 DS (en padre)  3600   3600       OK                                                       
+expired.test     www.expired.test.                               A              3600   3600       el TTL sobrevive a la firma (RFC 4033 §8 / RFC 6781 §4.4)
+expired.test     expired.test.                                   NS             3600   3600       el TTL sobrevive a la firma (RFC 4033 §8 / RFC 6781 §4.4)
+expired.test     expired.test.                                   DNSKEY         3600   3600       el TTL sobrevive a la firma (RFC 4033 §8 / RFC 6781 §4.4)
+expired.test     expired.test.                                   SOA            3600   3600       el TTL sobrevive a la firma (RFC 4033 §8 / RFC 6781 §4.4)
+expired.test     expired.test.                                   NSEC           300    300        el TTL sobrevive a la firma (RFC 4033 §8 / RFC 6781 §4.4)
+expired.test     www.expired.test.                               NSEC           300    300        el TTL sobrevive a la firma (RFC 4033 §8 / RFC 6781 §4.4)
+expired.test     expired.test.                                   DS (en padre)  3600   3600       OK                                                       
+gamma.signed     www.gamma.signed.                               A              3600              OK                                                       
+gamma.signed     gamma.signed.                                   NS             3600              OK                                                       
+gamma.signed     gamma.signed.                                   SOA            3600              OK                                                       
+kappa.unsigned   www.kappa.unsigned.                             A              3600              OK                                                       
+kappa.unsigned   kappa.unsigned.                                 NS             3600              OK                                                       
+kappa.unsigned   kappa.unsigned.                                 SOA            3600              OK                                                       
+lambda.unsigned  www.lambda.unsigned.                            A              3600              OK                                                       
+lambda.unsigned  lambda.unsigned.                                NS             3600              OK                                                       
+lambda.unsigned  lambda.unsigned.                                SOA            3600              OK                                                       
+mu.unsigned      www.mu.unsigned.                                A              3600              OK                                                       
+mu.unsigned      mu.unsigned.                                    NS             3600              OK                                                       
+mu.unsigned      mu.unsigned.                                    SOA            3600              OK                                                       
+nods.test        www.nods.test.                                  A              3600   3600       OK                                                       
+nods.test        nods.test.                                      NS             3600   3600       OK                                                       
+nods.test        nods.test.                                      DNSKEY         3600   3600       OK                                                       
+nods.test        nods.test.                                      SOA            3600   3600       OK                                                       
+nods.test        nods.test.                                      NSEC           300    300        OK                                                       
+nods.test        www.nods.test.                                  NSEC           300    300        OK                                                       
+wrongds.test     www.wrongds.test.                               A              3600   3600       OK                                                       
+wrongds.test     wrongds.test.                                   NS             3600   3600       OK                                                       
+wrongds.test     wrongds.test.                                   DNSKEY         3600   3600       OK                                                       
+wrongds.test     wrongds.test.                                   SOA            3600   3600       OK                                                       
+wrongds.test     wrongds.test.                                   NSEC           300    300        OK                                                       
+wrongds.test     www.wrongds.test.                               NSEC           300    300        OK                                                       
+wrongds.test     wrongds.test.                                   DS (en padre)  3600   3600       OK                                                       
+zeta.signed      www.zeta.signed.                                A              3600              OK                                                       
+zeta.signed      zeta.signed.                                    NS             3600              OK                                                       
+zeta.signed      zeta.signed.                                    SOA            3600              OK                                                       
+
+====================================================================================================
+8. ZONE WALKING: NSEC vs NSEC3
+====================================================================================================
+[epsilon.signed] método NSEC: zone walking EXITOSO: 14 nombres en claro recorriendo la cadena NSEC
+    epsilon.signed.                      NS SOA MX TXT RRSIG NSEC DNSKEY
+    admin.epsilon.signed.                A RRSIG NSEC
+    api.epsilon.signed.                  A RRSIG NSEC
+    backup.epsilon.signed.               A RRSIG NSEC
+    db.epsilon.signed.                   A RRSIG NSEC
+    dev.epsilon.signed.                  A RRSIG NSEC
+    ftp.epsilon.signed.                  A RRSIG NSEC
+    intranet.epsilon.signed.             A RRSIG NSEC
+    mail.epsilon.signed.                 A RRSIG NSEC
+    nomina-2026q4.epsilon.signed.        A RRSIG NSEC
+    ns.epsilon.signed.                   A RRSIG NSEC
+    srv-x7k9.epsilon.signed.             A RRSIG NSEC
+    vpn.epsilon.signed.                  A RRSIG NSEC
+    www.epsilon.signed.                  A RRSIG NSEC
+[delta.signed] método NSEC3: zone walking BLOQUEADO: solo 14 hashes NSEC3; un diccionario de 71 palabras recupera 12/14 -> NSEC3 mitiga, pero los nombres predecibles siguen expuestos a ataques offline
+    parámetros: iteraciones=0 sal=-  consultas=400
+    0P7V4M67D9TTNIOIA9M1RBDEGH8U4L1Q  ->  dev.delta.signed.
+    45K5P14PTC8QL4PS7SCKGKQU2ASUCJR2  ->  ftp.delta.signed.
+    4P78M54VPEP4EIJU2CCN8GA15J9HRU6I  ->  backup.delta.signed.
+    5G8MLPBVVQE4PCAHI7VG36RCKMIBD5JS  ->  mail.delta.signed.
+    8B0JKAD0NP8TNERS3TB6G93C24BFJGGU  ->  ?? (no está en el diccionario)
+    9A6B4FG1ISUVQAA8QDM3QPUFDHH4BNIF  ->  admin.delta.signed.
+    9TD98F6AFCIMC8M90OUGDKU2T74EGH7T  ->  ?? (no está en el diccionario)
+    9VCEOCO7J0SHR0JGLK69B68ATBCCEF7T  ->  delta.signed.
+    CEKEVSCOL7ASGH91LF1G6R4C0V0F7VKQ  ->  ns.delta.signed.
+    CGAETJCLMB4ONF6228M7UAFGL4KL76G7  ->  intranet.delta.signed.
+    FVM0O19ASQMBDQPGPOQ8G1QJQAUFLF4H  ->  api.delta.signed.
+    OOQDI8HCAAF5UFG2IQ6TIM4I183LESLS  ->  db.delta.signed.
+    QUK7LEOE38DO069O5LTH66LGQMPKALUC  ->  www.delta.signed.
+    V5K54U0OHHCBKRNA3RB5P2LJSH9UDSMA  ->  vpn.delta.signed.
+[test] método NSEC: zone walking EXITOSO: 6 nombres en claro recorriendo la cadena NSEC
+    test.                                NS SOA RRSIG NSEC DNSKEY
+    badalgo.test.                        NS DS RRSIG NSEC
+    expired.test.                        NS DS RRSIG NSEC
+    nods.test.                           NS RRSIG NSEC
+    ns.test.                             A RRSIG NSEC
+    wrongds.test.                        NS DS RRSIG NSEC
+
+====================================================================================================
+9. CONSULTAS CON LOS DOS RECURSIVOS
+====================================================================================================
+NOMBRE               RECURSIVO                    RCODE     AD  RESPUESTA    TTL 
+-------------------  ---------------------------  --------  --  -----------  ----
+www.alpha.unsigned   recursive1 (sin validación)  NOERROR   no  172.30.0.30  3409
+www.alpha.unsigned   recursive2 (valida DNSSEC)   NOERROR   no  172.30.0.30  3409
+www.kappa.unsigned   recursive1 (sin validación)  NOERROR   no  172.30.0.31  3409
+www.kappa.unsigned   recursive2 (valida DNSSEC)   NOERROR   no  172.30.0.31  3409
+www.lambda.unsigned  recursive1 (sin validación)  NOERROR   no  172.30.0.32  3409
+www.lambda.unsigned  recursive2 (valida DNSSEC)   NOERROR   no  172.30.0.32  3409
+www.mu.unsigned      recursive1 (sin validación)  NOERROR   no  172.30.0.33  3409
+www.mu.unsigned      recursive2 (valida DNSSEC)   NOERROR   no  172.30.0.33  3409
+www.beta.signed      recursive1 (sin validación)  NOERROR   no  172.30.0.50  3409
+www.beta.signed      recursive2 (valida DNSSEC)   NOERROR   sí  172.30.0.50  3409
+www.gamma.signed     recursive1 (sin validación)  NOERROR   no  172.30.0.60  3409
+www.gamma.signed     recursive2 (valida DNSSEC)   NOERROR   no  172.30.0.60  3409
+www.delta.signed     recursive1 (sin validación)  NOERROR   no  172.30.0.51  109 
+www.delta.signed     recursive2 (valida DNSSEC)   NOERROR   sí  172.30.0.51  109 
+www.epsilon.signed   recursive1 (sin validación)  NOERROR   no  172.30.0.52  109 
+www.epsilon.signed   recursive2 (valida DNSSEC)   NOERROR   sí  172.30.0.52  109 
+www.zeta.signed      recursive1 (sin validación)  NOERROR   no  172.30.0.53  3409
+www.zeta.signed      recursive2 (valida DNSSEC)   NOERROR   no  172.30.0.53  3409
+www.expired.test     recursive1 (sin validación)  NOERROR   no  172.30.0.71  3409
+www.expired.test     recursive2 (valida DNSSEC)   SERVFAIL  no                   
+www.nods.test        recursive1 (sin validación)  NOERROR   no  172.30.0.72  3409
+www.nods.test        recursive2 (valida DNSSEC)   NOERROR   no  172.30.0.72  3409
+www.badalgo.test     recursive1 (sin validación)  NOERROR   no  172.30.0.73  3409
+www.badalgo.test     recursive2 (valida DNSSEC)   NOERROR   no  172.30.0.73  3409
+www.wrongds.test     recursive1 (sin validación)  NOERROR   no  172.30.0.74  3409
+www.wrongds.test     recursive2 (valida DNSSEC)   SERVFAIL  no                   
+
+====================================================================================================
+10. DISEÑO TEÓRICO vs RESULTADO MEDIDO: 111/111 coincidencias (100.0 %)
+====================================================================================================
+Todas las predicciones del diseño coinciden con lo medido.
+
+====================================================================================================
+11. MÉTRICAS
+====================================================================================================
+{
+  "zonas": 17,
+  "zonas_por_estado": {
+    "BOGUS": 2,
+    "INSECURE": 9,
+    "SECURE": 6
+  },
+  "zonas_firmadas": 10,
+  "zonas_con_problemas": 4,
+  "negacion": {
+    "NSEC": 6,
+    "NSEC3": 4,
+    "ninguno": 7
+  },
+  "dnskey_total": 20,
+  "dnskey_por_rol": {
+    "KSK": 10,
+    "ZSK": 10
+  },
+  "dnskey_por_algoritmo": {
+    "13 ECDSAP256SHA256": 12,
+    "14 ECDSAP384SHA384": 2,
+    "15 ED25519": 2,
+    "5 RSASHA1": 2,
+    "8 RSASHA256": 2
+  },
+  "dnskey_por_estado": {
+    "EXPIRADA": 2,
+    "INVÁLIDA (política)": 2,
+    "VÁLIDA": 16
+  },
+  "rrsig_total": 74,
+  "rrsig_por_estado": {
+    "EXPIRADA": 7,
+    "VÁLIDA": 67
+  },
+  "ds_total": 9,
+  "ds_funcionales": 7,
+  "delegaciones_sin_ds": 8,
+  "ttl_registros": 92,
+  "ttl_observaciones": 6,
+  "zone_walking": {
+    "epsilon.signed": 14,
+    "delta.signed": "12/14 hashes descifrados",
+    "test": 6
+  },
+  "recursivos": {
+    "recursive1:NOERROR": 13,
+    "recursive2:NOERROR": 8,
+    "recursive2:NOERROR+AD": 3,
+    "recursive2:SERVFAIL": 2
+  },
+  "consistencia_diseno": "111/111"
+}

@@ -1,0 +1,14 @@
+; test  -- TLD firmado (ECDSAP384SHA384 + NSEC) para pruebas de mala configuración
+$TTL 3600
+@               IN SOA ns.test. admin.test. ( 2026120301 3600 900 604800 300 )
+@               IN NS  ns.test.
+ns              IN A   172.30.0.70
+; expired/badalgo/wrongds: con DS   |   nods: sin DS (cadena rota)
+expired.test.	IN NS  ns.expired.test.
+ns.expired.test.	IN A   172.30.0.71
+nods.test.	IN NS  ns.nods.test.
+ns.nods.test.	IN A   172.30.0.72
+badalgo.test.	IN NS  ns.badalgo.test.
+ns.badalgo.test.	IN A   172.30.0.73
+wrongds.test.	IN NS  ns.wrongds.test.
+ns.wrongds.test.	IN A   172.30.0.74

@@ -1,0 +1,31 @@
+
+; <<>> DiG 9.20.30-1-Debian <<>> +dnssec +multi +time=3 +tries=1 @172.30.0.200 www.delta.signed A
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 42861
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags: do; udp: 1232
+; COOKIE: cd05e64442f22c23010000006b123fd6f6645143d6a91b1d (good)
+;; QUESTION SECTION:
+;www.delta.signed.	IN A
+
+;; ANSWER SECTION:
+www.delta.signed.	112 IN A 172.30.0.51
+www.delta.signed.	112 IN RRSIG A 8 3 300 (
+				20270103031831 20261204031831 16624 delta.signed.
+				oiieN/cYAzUEkj5G2BeoyIuDru+Ou6JD86FSf8zWCW2h
+				YF0Xx7TA3Uc9c7mZDJWlf2vtQqx58pgWKx6kZR4rg/y7
+				FXyPRT3XUyKG9tPYLZ+3gcDDuVMsRaAPFBoh3jxyBlaT
+				uCUbKhZMAM5ouBdfhl1DdkBZKqbOs1tEkXiiW72Ql7LT
+				dX+Z8GU31/8+bdX8HV0XUm6iO3WAgC35t0V7p65iUfNv
+				qqhNYsuilYbIqXNhZrJ/K8Di4ha/5LMT21hARFN6Y/Df
+				l8AI0VIoyITP9V8r208+aKr6g+aHLR+3mXLKw558zWDh
+				lvo1yNp6Y6SCVhKQfJxS39eBkx4cHhsHMg== )
+
+;; Query time: 0 msec
+;; SERVER: 172.30.0.200#53(172.30.0.200) (UDP)
+;; WHEN: Thu Dec 03 22:21:42 CST 2026
+;; MSG SIZE  rcvd: 389

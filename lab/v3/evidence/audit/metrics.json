@@ -1,0 +1,329 @@
+{
+  "metricas": {
+    "zonas": 17,
+    "zonas_por_estado": {
+      "BOGUS": 2,
+      "INSECURE": 9,
+      "SECURE": 6
+    },
+    "zonas_firmadas": 10,
+    "zonas_con_problemas": 4,
+    "negacion": {
+      "NSEC": 6,
+      "NSEC3": 4,
+      "ninguno": 7
+    },
+    "dnskey_total": 20,
+    "dnskey_por_rol": {
+      "KSK": 10,
+      "ZSK": 10
+    },
+    "dnskey_por_algoritmo": {
+      "13 ECDSAP256SHA256": 12,
+      "14 ECDSAP384SHA384": 2,
+      "15 ED25519": 2,
+      "5 RSASHA1": 2,
+      "8 RSASHA256": 2
+    },
+    "dnskey_por_estado": {
+      "EXPIRADA": 2,
+      "INVÁLIDA (política)": 2,
+      "VÁLIDA": 16
+    },
+    "rrsig_total": 74,
+    "rrsig_por_estado": {
+      "EXPIRADA": 7,
+      "VÁLIDA": 67
+    },
+    "ds_total": 9,
+    "ds_funcionales": 7,
+    "delegaciones_sin_ds": 8,
+    "ttl_registros": 92,
+    "ttl_observaciones": 6,
+    "zone_walking": {
+      "epsilon.signed": 14,
+      "delta.signed": "12/14 hashes descifrados",
+      "test": 6
+    },
+    "recursivos": {
+      "recursive1:NOERROR": 13,
+      "recursive2:NOERROR": 8,
+      "recursive2:NOERROR+AD": 3,
+      "recursive2:SERVFAIL": 2
+    },
+    "consistencia_diseno": "111/111"
+  },
+  "zonas": {
+    ".": {
+      "estado": "SECURE",
+      "razones": [
+        "DS funcional y todas las firmas válidas"
+      ],
+      "problemas": []
+    },
+    "unsigned": {
+      "estado": "INSECURE",
+      "razones": [
+        "sin DS; NSEC3 del padre (hash exacto) prueba ausencia"
+      ],
+      "problemas": []
+    },
+    "alpha.unsigned": {
+      "estado": "INSECURE",
+      "razones": [
+        "hereda estado del padre (INSECURE)"
+      ],
+      "problemas": []
+    },
+    "kappa.unsigned": {
+      "estado": "INSECURE",
+      "razones": [
+        "hereda estado del padre (INSECURE)"
+      ],
+      "problemas": []
+    },
+    "lambda.unsigned": {
+      "estado": "INSECURE",
+      "razones": [
+        "hereda estado del padre (INSECURE)"
+      ],
+      "problemas": []
+    },
+    "mu.unsigned": {
+      "estado": "INSECURE",
+      "razones": [
+        "hereda estado del padre (INSECURE)"
+      ],
+      "problemas": []
+    },
+    "signed": {
+      "estado": "SECURE",
+      "razones": [
+        "DS funcional y todas las firmas válidas"
+      ],
+      "problemas": []
+    },
+    "beta.signed": {
+      "estado": "SECURE",
+      "razones": [
+        "DS funcional y todas las firmas válidas"
+      ],
+      "problemas": []
+    },
+    "gamma.signed": {
+      "estado": "INSECURE",
+      "razones": [
+        "sin DS; NSEC3 del padre (hash exacto) prueba ausencia"
+      ],
+      "problemas": []
+    },
+    "delta.signed": {
+      "estado": "SECURE",
+      "razones": [
+        "DS funcional y todas las firmas válidas"
+      ],
+      "problemas": []
+    },
+    "epsilon.signed": {
+      "estado": "SECURE",
+      "razones": [
+        "DS funcional y todas las firmas válidas"
+      ],
+      "problemas": []
+    },
+    "zeta.signed": {
+      "estado": "INSECURE",
+      "razones": [
+        "sin DS; NSEC3 del padre (hash exacto) prueba ausencia"
+      ],
+      "problemas": []
+    },
+    "test": {
+      "estado": "SECURE",
+      "razones": [
+        "DS funcional y todas las firmas válidas"
+      ],
+      "problemas": []
+    },
+    "expired.test": {
+      "estado": "BOGUS",
+      "razones": [
+        "la KSK no tiene una firma vigente sobre el DNSKEY RRset"
+      ],
+      "problemas": [
+        "firmas RRSIG expiradas",
+        "DS 28950 13 2 no funcional: la KSK no tiene una firma vigente sobre el DNSKEY RRset"
+      ]
+    },
+    "nods.test": {
+      "estado": "INSECURE",
+      "razones": [
+        "sin DS; NSEC del padre prueba ausencia (bitmap sin DS)"
+      ],
+      "problemas": [
+        "CADENA ROTA: zona firmada sin DS en el padre (isla de seguridad)"
+      ]
+    },
+    "badalgo.test": {
+      "estado": "INSECURE",
+      "razones": [
+        "DS solo apunta a algoritmos no autorizados -> se trata como no soportado (RFC 4035 §5.2, RFC 9905)"
+      ],
+      "problemas": [
+        "algoritmo no autorizado en la cadena",
+        "DNSKEY 36473: algoritmo no autorizado RSASHA1: MUST NOT firmar; validar como no soportado (RFC 9905)",
+        "DNSKEY 36473: RSA de 1024 bits < 2048",
+        "DNSKEY 15910: algoritmo no autorizado RSASHA1: MUST NOT firmar; validar como no soportado (RFC 9905)",
+        "DNSKEY 15910: RSA de 1024 bits < 2048"
+      ]
+    },
+    "wrongds.test": {
+      "estado": "BOGUS",
+      "razones": [
+        "el digest NO coincide con la DNSKEY"
+      ],
+      "problemas": [
+        "DS 25233 13 2 no funcional: el digest NO coincide con la DNSKEY"
+      ]
+    }
+  },
+  "zone_walking": [
+    {
+      "zona": "epsilon.signed",
+      "servidor": "172.30.0.52",
+      "metodo": "NSEC",
+      "enumerados": [
+        [
+          "epsilon.signed.",
+          "NS SOA MX TXT RRSIG NSEC DNSKEY"
+        ],
+        [
+          "admin.epsilon.signed.",
+          "A RRSIG NSEC"
+        ],
+        [
+          "api.epsilon.signed.",
+          "A RRSIG NSEC"
+        ],
+        [
+          "backup.epsilon.signed.",
+          "A RRSIG NSEC"
+        ],
+        [
+          "db.epsilon.signed.",
+          "A RRSIG NSEC"
+        ],
+        [
+          "dev.epsilon.signed.",
+          "A RRSIG NSEC"
+        ],
+        [
+          "ftp.epsilon.signed.",
+          "A RRSIG NSEC"
+        ],
+        [
+          "intranet.epsilon.signed.",
+          "A RRSIG NSEC"
+        ],
+        [
+          "mail.epsilon.signed.",
+          "A RRSIG NSEC"
+        ],
+        [
+          "nomina-2026q4.epsilon.signed.",
+          "A RRSIG NSEC"
+        ],
+        [
+          "ns.epsilon.signed.",
+          "A RRSIG NSEC"
+        ],
+        [
+          "srv-x7k9.epsilon.signed.",
+          "A RRSIG NSEC"
+        ],
+        [
+          "vpn.epsilon.signed.",
+          "A RRSIG NSEC"
+        ],
+        [
+          "www.epsilon.signed.",
+          "A RRSIG NSEC"
+        ]
+      ],
+      "completo": true,
+      "conclusion": "zone walking EXITOSO: 14 nombres en claro recorriendo la cadena NSEC"
+    },
+    {
+      "zona": "delta.signed",
+      "servidor": "172.30.0.51",
+      "metodo": "NSEC3",
+      "consultas": 400,
+      "hashes": [
+        "0P7V4M67D9TTNIOIA9M1RBDEGH8U4L1Q",
+        "45K5P14PTC8QL4PS7SCKGKQU2ASUCJR2",
+        "4P78M54VPEP4EIJU2CCN8GA15J9HRU6I",
+        "5G8MLPBVVQE4PCAHI7VG36RCKMIBD5JS",
+        "8B0JKAD0NP8TNERS3TB6G93C24BFJGGU",
+        "9A6B4FG1ISUVQAA8QDM3QPUFDHH4BNIF",
+        "9TD98F6AFCIMC8M90OUGDKU2T74EGH7T",
+        "9VCEOCO7J0SHR0JGLK69B68ATBCCEF7T",
+        "CEKEVSCOL7ASGH91LF1G6R4C0V0F7VKQ",
+        "CGAETJCLMB4ONF6228M7UAFGL4KL76G7",
+        "FVM0O19ASQMBDQPGPOQ8G1QJQAUFLF4H",
+        "OOQDI8HCAAF5UFG2IQ6TIM4I183LESLS",
+        "QUK7LEOE38DO069O5LTH66LGQMPKALUC",
+        "V5K54U0OHHCBKRNA3RB5P2LJSH9UDSMA"
+      ],
+      "descifrados": {
+        "9VCEOCO7J0SHR0JGLK69B68ATBCCEF7T": "delta.signed.",
+        "QUK7LEOE38DO069O5LTH66LGQMPKALUC": "www.delta.signed.",
+        "5G8MLPBVVQE4PCAHI7VG36RCKMIBD5JS": "mail.delta.signed.",
+        "45K5P14PTC8QL4PS7SCKGKQU2ASUCJR2": "ftp.delta.signed.",
+        "V5K54U0OHHCBKRNA3RB5P2LJSH9UDSMA": "vpn.delta.signed.",
+        "CGAETJCLMB4ONF6228M7UAFGL4KL76G7": "intranet.delta.signed.",
+        "9A6B4FG1ISUVQAA8QDM3QPUFDHH4BNIF": "admin.delta.signed.",
+        "4P78M54VPEP4EIJU2CCN8GA15J9HRU6I": "backup.delta.signed.",
+        "0P7V4M67D9TTNIOIA9M1RBDEGH8U4L1Q": "dev.delta.signed.",
+        "FVM0O19ASQMBDQPGPOQ8G1QJQAUFLF4H": "api.delta.signed.",
+        "OOQDI8HCAAF5UFG2IQ6TIM4I183LESLS": "db.delta.signed.",
+        "CEKEVSCOL7ASGH91LF1G6R4C0V0F7VKQ": "ns.delta.signed."
+      },
+      "iteraciones": 0,
+      "sal": "-",
+      "conclusion": "zone walking BLOQUEADO: solo 14 hashes NSEC3; un diccionario de 71 palabras recupera 12/14 -> NSEC3 mitiga, pero los nombres predecibles siguen expuestos a ataques offline"
+    },
+    {
+      "zona": "test",
+      "servidor": "172.30.0.70",
+      "metodo": "NSEC",
+      "enumerados": [
+        [
+          "test.",
+          "NS SOA RRSIG NSEC DNSKEY"
+        ],
+        [
+          "badalgo.test.",
+          "NS DS RRSIG NSEC"
+        ],
+        [
+          "expired.test.",
+          "NS DS RRSIG NSEC"
+        ],
+        [
+          "nods.test.",
+          "NS RRSIG NSEC"
+        ],
+        [
+          "ns.test.",
+          "A RRSIG NSEC"
+        ],
+        [
+          "wrongds.test.",
+          "NS DS RRSIG NSEC"
+        ]
+      ],
+      "completo": true,
+      "conclusion": "zone walking EXITOSO: 6 nombres en claro recorriendo la cadena NSEC"
+    }
+  ]
+}

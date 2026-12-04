@@ -1,0 +1,2 @@
+;; fetch: www.wrongds.test/A
+;; resolution failed: failure

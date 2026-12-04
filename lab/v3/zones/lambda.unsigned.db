@@ -1,0 +1,6 @@
+; lambda.unsigned  -- zona sin firmar
+$TTL 3600
+@               IN SOA ns.lambda.unsigned. admin.lambda.unsigned. ( 2026120301 3600 900 604800 300 )
+@               IN NS  ns.lambda.unsigned.
+ns              IN A   172.30.0.32
+www             IN A   172.30.0.32

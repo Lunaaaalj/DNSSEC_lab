@@ -1,0 +1,36 @@
+digraph dnssec {
+  rankdir=TB; node [shape=box, style="rounded,filled", fontname="monospace", fillcolor=white];
+  "." [label=".\nSECURE\nECDSAP256SHA256\nNSEC3", color="#2e7d32", penwidth=2];
+  "unsigned" [label="unsigned\nINSECURE\nsin firmar\nninguno", color="#9e9e9e", penwidth=2];
+  "." -> "unsigned" [style=dashed, label="sin DS"];
+  "alpha.unsigned" [label="alpha.unsigned\nINSECURE\nsin firmar\nninguno", color="#9e9e9e", penwidth=2];
+  "unsigned" -> "alpha.unsigned" [style=dashed, label="sin DS"];
+  "kappa.unsigned" [label="kappa.unsigned\nINSECURE\nsin firmar\nninguno", color="#9e9e9e", penwidth=2];
+  "unsigned" -> "kappa.unsigned" [style=dashed, label="sin DS"];
+  "lambda.unsigned" [label="lambda.unsigned\nINSECURE\nsin firmar\nninguno", color="#9e9e9e", penwidth=2];
+  "unsigned" -> "lambda.unsigned" [style=dashed, label="sin DS"];
+  "mu.unsigned" [label="mu.unsigned\nINSECURE\nsin firmar\nninguno", color="#9e9e9e", penwidth=2];
+  "unsigned" -> "mu.unsigned" [style=dashed, label="sin DS"];
+  "signed" [label="signed\nSECURE\nECDSAP256SHA256\nNSEC3", color="#2e7d32", penwidth=2];
+  "." -> "signed" [color="#2e7d32", label="DS ✓"];
+  "beta.signed" [label="beta.signed\nSECURE\nECDSAP256SHA256\nNSEC3", color="#2e7d32", penwidth=2];
+  "signed" -> "beta.signed" [color="#2e7d32", label="DS ✓"];
+  "gamma.signed" [label="gamma.signed\nINSECURE\nsin firmar\nninguno", color="#9e9e9e", penwidth=2];
+  "signed" -> "gamma.signed" [style=dashed, label="sin DS"];
+  "delta.signed" [label="delta.signed\nSECURE\nRSASHA256\nNSEC3", color="#2e7d32", penwidth=2];
+  "signed" -> "delta.signed" [color="#2e7d32", label="DS ✓"];
+  "epsilon.signed" [label="epsilon.signed\nSECURE\nED25519\nNSEC", color="#2e7d32", penwidth=2];
+  "signed" -> "epsilon.signed" [color="#2e7d32", label="DS ✓"];
+  "zeta.signed" [label="zeta.signed\nINSECURE\nsin firmar\nninguno", color="#9e9e9e", penwidth=2];
+  "signed" -> "zeta.signed" [style=dashed, label="sin DS"];
+  "test" [label="test\nSECURE\nECDSAP384SHA384\nNSEC", color="#2e7d32", penwidth=2];
+  "." -> "test" [color="#2e7d32", label="DS ✓"];
+  "expired.test" [label="expired.test\nBOGUS\nECDSAP256SHA256\nNSEC", color="#c62828", penwidth=2];
+  "test" -> "expired.test" [color="#c62828", label="DS ✗"];
+  "nods.test" [label="nods.test\nINSECURE\nECDSAP256SHA256\nNSEC", color="#9e9e9e", penwidth=2];
+  "test" -> "nods.test" [style=dashed, label="sin DS"];
+  "badalgo.test" [label="badalgo.test\nINSECURE\nRSASHA1\nNSEC", color="#9e9e9e", penwidth=2];
+  "test" -> "badalgo.test" [color="#2e7d32", label="DS ✓"];
+  "wrongds.test" [label="wrongds.test\nBOGUS\nECDSAP256SHA256\nNSEC", color="#c62828", penwidth=2];
+  "test" -> "wrongds.test" [color="#c62828", label="DS ✗"];
+}

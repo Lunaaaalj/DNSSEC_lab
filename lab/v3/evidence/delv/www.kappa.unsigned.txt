@@ -1,0 +1,5 @@
+;; fetch: www.kappa.unsigned/A
+;; fetch: unsigned/DS
+;; fetch: ./DNSKEY
+; unsigned answer
+www.kappa.unsigned.	3412	IN	A	172.30.0.31

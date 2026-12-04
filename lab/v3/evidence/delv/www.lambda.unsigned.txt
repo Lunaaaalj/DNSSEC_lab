@@ -1,0 +1,5 @@
+;; fetch: www.lambda.unsigned/A
+;; fetch: unsigned/DS
+;; fetch: ./DNSKEY
+; unsigned answer
+www.lambda.unsigned.	3412	IN	A	172.30.0.32

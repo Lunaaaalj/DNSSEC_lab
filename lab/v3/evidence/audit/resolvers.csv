@@ -1,0 +1,27 @@
+nombre,recursivo,rcode,ad,respuesta,ttl
+www.alpha.unsigned,recursive1 (sin validación),NOERROR,False,172.30.0.30,3409
+www.alpha.unsigned,recursive2 (valida DNSSEC),NOERROR,False,172.30.0.30,3409
+www.kappa.unsigned,recursive1 (sin validación),NOERROR,False,172.30.0.31,3409
+www.kappa.unsigned,recursive2 (valida DNSSEC),NOERROR,False,172.30.0.31,3409
+www.lambda.unsigned,recursive1 (sin validación),NOERROR,False,172.30.0.32,3409
+www.lambda.unsigned,recursive2 (valida DNSSEC),NOERROR,False,172.30.0.32,3409
+www.mu.unsigned,recursive1 (sin validación),NOERROR,False,172.30.0.33,3409
+www.mu.unsigned,recursive2 (valida DNSSEC),NOERROR,False,172.30.0.33,3409
+www.beta.signed,recursive1 (sin validación),NOERROR,False,172.30.0.50,3409
+www.beta.signed,recursive2 (valida DNSSEC),NOERROR,True,172.30.0.50,3409
+www.gamma.signed,recursive1 (sin validación),NOERROR,False,172.30.0.60,3409
+www.gamma.signed,recursive2 (valida DNSSEC),NOERROR,False,172.30.0.60,3409
+www.delta.signed,recursive1 (sin validación),NOERROR,False,172.30.0.51,109
+www.delta.signed,recursive2 (valida DNSSEC),NOERROR,True,172.30.0.51,109
+www.epsilon.signed,recursive1 (sin validación),NOERROR,False,172.30.0.52,109
+www.epsilon.signed,recursive2 (valida DNSSEC),NOERROR,True,172.30.0.52,109
+www.zeta.signed,recursive1 (sin validación),NOERROR,False,172.30.0.53,3409
+www.zeta.signed,recursive2 (valida DNSSEC),NOERROR,False,172.30.0.53,3409
+www.expired.test,recursive1 (sin validación),NOERROR,False,172.30.0.71,3409
+www.expired.test,recursive2 (valida DNSSEC),SERVFAIL,False,,
+www.nods.test,recursive1 (sin validación),NOERROR,False,172.30.0.72,3409
+www.nods.test,recursive2 (valida DNSSEC),NOERROR,False,172.30.0.72,3409
+www.badalgo.test,recursive1 (sin validación),NOERROR,False,172.30.0.73,3409
+www.badalgo.test,recursive2 (valida DNSSEC),NOERROR,False,172.30.0.73,3409
+www.wrongds.test,recursive1 (sin validación),NOERROR,False,172.30.0.74,3409
+www.wrongds.test,recursive2 (valida DNSSEC),SERVFAIL,False,,

@@ -1,0 +1,6 @@
+NOMBRE            RECURSIVO                    RCODE    AD  RESPUESTA    TTL 
+----------------  ---------------------------  -------  --  -----------  ----
+www.badalgo.test  recursive1 (sin validación)  NOERROR  no  172.30.0.73  3600
+www.badalgo.test  recursive2 (valida DNSSEC)   NOERROR  sí  172.30.0.73  3600
+www.beta.signed   recursive1 (sin validación)  NOERROR  no  172.30.0.50  3600
+www.beta.signed   recursive2 (valida DNSSEC)   NOERROR  sí  172.30.0.50  3600

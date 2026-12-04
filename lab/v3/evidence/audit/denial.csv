@@ -1,0 +1,18 @@
+zona,ttl_negativo,tipo,hash,iteraciones,sal,opt_out,nsec3param,rfc9276
+.,86400,NSEC3,1,0,-,False,True,True
+unsigned,300,ninguno (zona sin firmar),,,,,,
+alpha.unsigned,300,ninguno (zona sin firmar),,,,,,
+kappa.unsigned,300,ninguno (zona sin firmar),,,,,,
+lambda.unsigned,300,ninguno (zona sin firmar),,,,,,
+mu.unsigned,300,ninguno (zona sin firmar),,,,,,
+signed,300,NSEC3,1,0,-,False,True,True
+beta.signed,300,NSEC3,1,0,-,False,True,True
+gamma.signed,300,ninguno (zona sin firmar),,,,,,
+delta.signed,300,NSEC3,1,0,-,False,True,True
+epsilon.signed,300,NSEC,,,,,False,
+zeta.signed,300,ninguno (zona sin firmar),,,,,,
+test,300,NSEC,,,,,False,
+expired.test,300,NSEC,,,,,False,
+nods.test,300,NSEC,,,,,False,
+badalgo.test,300,NSEC,,,,,False,
+wrongds.test,300,NSEC,,,,,False,

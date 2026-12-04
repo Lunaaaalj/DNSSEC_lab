@@ -1,0 +1,10 @@
+;; fetch: www.nods.test/A
+;; fetch: nods.test/DNSKEY
+;; fetch: nods.test/DS
+;; fetch: test/DNSKEY
+;; fetch: test/DS
+;; fetch: ./DNSKEY
+;; validating www.nods.test/A: no valid signature found
+; unsigned answer
+www.nods.test.		3411	IN	A	172.30.0.72
+www.nods.test.		3411	IN	RRSIG	A 13 3 3600 20270103031830 20261204031830 34248 nods.test. YwhDgX3bsxXuQQfmGPO1KuaESiEJMDzv5GF1o8Ui99iiK2KCGJE/Nvrd N7H5LOqvthnxIMcO3T1M3vOdNrkBOQ==

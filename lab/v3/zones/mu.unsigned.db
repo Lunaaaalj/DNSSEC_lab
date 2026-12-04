@@ -1,0 +1,6 @@
+; mu.unsigned  -- zona sin firmar
+$TTL 3600
+@               IN SOA ns.mu.unsigned. admin.mu.unsigned. ( 2026120301 3600 900 604800 300 )
+@               IN NS  ns.mu.unsigned.
+ns              IN A   172.30.0.33
+www             IN A   172.30.0.33

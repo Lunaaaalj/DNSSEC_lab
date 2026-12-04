@@ -1,0 +1,28 @@
+
+; <<>> DiG 9.20.30-1-Debian <<>> +dnssec +multi www.badalgo.test A @172.30.0.200
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 20908
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags: do; udp: 1232
+; COOKIE: f1404e15ae2a2d60010000006b123f060bb10f7b6de6344b (good)
+;; QUESTION SECTION:
+;www.badalgo.test.	IN A
+
+;; ANSWER SECTION:
+www.badalgo.test.	3600 IN	A 172.30.0.73
+www.badalgo.test.	3600 IN	RRSIG A 5 3 3600 (
+				20270103031811 20261204031811 15910 badalgo.test.
+				bpD455ZqaEPNAeQ9qYYhBBDFbtHxpwIZyiyGgt4EgFb4
+				82cBu1pXMt4uyz2r4Iqz1iOo4vBNlWSEY1WGsjDiB21s
+				j7o7Qy9KQcJg9gnHYxuRBTSm9VXHEgCu9udD0xY04Srk
+				BnZGWEj8Q1XoH2JZN206BO4ekM93JNpKElAfKfk= )
+
+;; Query time: 0 msec
+;; SERVER: 172.30.0.200#53(172.30.0.200) (UDP)
+;; WHEN: Thu Dec 03 22:18:14 CST 2026
+;; MSG SIZE  rcvd: 261
+

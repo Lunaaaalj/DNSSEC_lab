@@ -1,0 +1,18 @@
+zona,padre,ds,digest,digest_autorizado,ttl,firma_ds_padre,llave,coincide,sep,firma_dnskey,funcional,detalle
+.,trust anchor,8232 13 2,SHA-256,True,,True,8232,True,True,True,True,"DS funcional (RFC 4034 §5, RFC 4035 §5.2)"
+unsigned,.,(ninguno),,,,,,,,,False,sin DS; NSEC3 del padre (hash exacto) prueba ausencia
+alpha.unsigned,unsigned,(ninguno),,,,,,,,,False,sin DS (padre sin firmar)
+kappa.unsigned,unsigned,(ninguno),,,,,,,,,False,sin DS (padre sin firmar)
+lambda.unsigned,unsigned,(ninguno),,,,,,,,,False,sin DS (padre sin firmar)
+mu.unsigned,unsigned,(ninguno),,,,,,,,,False,sin DS (padre sin firmar)
+signed,.,23779 13 2,SHA-256,True,86400,True,23779,True,True,True,True,"DS funcional (RFC 4034 §5, RFC 4035 §5.2)"
+beta.signed,signed,4639 13 2,SHA-256,True,3600,True,4639,True,True,True,True,"DS funcional (RFC 4034 §5, RFC 4035 §5.2)"
+gamma.signed,signed,(ninguno),,,,,,,,,False,sin DS; NSEC3 del padre (hash exacto) prueba ausencia
+delta.signed,signed,25289 8 2,SHA-256,True,3600,True,25289,True,True,True,True,"DS funcional (RFC 4034 §5, RFC 4035 §5.2)"
+epsilon.signed,signed,16025 15 2,SHA-256,True,3600,True,16025,True,True,True,True,"DS funcional (RFC 4034 §5, RFC 4035 §5.2)"
+zeta.signed,signed,(ninguno),,,,,,,,,False,sin DS; NSEC3 del padre (hash exacto) prueba ausencia
+test,.,41980 14 2,SHA-256,True,86400,True,41980,True,True,True,True,"DS funcional (RFC 4034 §5, RFC 4035 §5.2)"
+expired.test,test,28950 13 2,SHA-256,True,3600,True,28950,True,True,False,False,la KSK no tiene una firma vigente sobre el DNSKEY RRset
+nods.test,test,(ninguno),,,,,,,,,False,sin DS; NSEC del padre prueba ausencia (bitmap sin DS)
+badalgo.test,test,36473 5 2,SHA-256,True,3600,True,36473,True,True,True,True,"DS funcional (RFC 4034 §5, RFC 4035 §5.2)"
+wrongds.test,test,25233 13 2,SHA-256,True,3600,True,25233,False,True,True,False,el digest NO coincide con la DNSKEY

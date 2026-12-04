@@ -1,0 +1,6 @@
+; badalgo.test  -- MAL CONFIGURADA: algoritmo no autorizado RSASHA1 (alg 5) con RSA-1024
+$TTL 3600
+@               IN SOA ns.badalgo.test. admin.badalgo.test. ( 2026120301 3600 900 604800 300 )
+@               IN NS  ns.badalgo.test.
+ns              IN A   172.30.0.73
+www             IN A   172.30.0.73

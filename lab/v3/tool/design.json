@@ -1,0 +1,43 @@
+{
+  "_descripcion": "Diseño teórico de la Actividad 4: lo que DEBE medir la herramienta si el árbol se construyó como se planeó. estado según RFC 4035 §4.3 / RFC 9905.",
+  "objetivos": [
+    "www.alpha.unsigned", "www.kappa.unsigned", "www.lambda.unsigned", "www.mu.unsigned",
+    "www.beta.signed", "www.gamma.signed", "www.delta.signed", "www.epsilon.signed", "www.zeta.signed",
+    "www.expired.test", "www.nods.test", "www.badalgo.test", "www.wrongds.test"
+  ],
+  "zone_walking": ["epsilon.signed", "delta.signed", "test"],
+  "zonas": {
+    ".":               {"estado": "SECURE",   "algoritmo": "ECDSAP256SHA256", "negacion": "NSEC3", "ds": "funcional",    "problemas": false},
+    "unsigned":        {"estado": "INSECURE", "algoritmo": "-",               "negacion": "-",     "ds": "ausente",      "problemas": false},
+    "alpha.unsigned":  {"estado": "INSECURE", "algoritmo": "-",               "negacion": "-",     "ds": "ausente",      "problemas": false},
+    "kappa.unsigned":  {"estado": "INSECURE", "algoritmo": "-",               "negacion": "-",     "ds": "ausente",      "problemas": false},
+    "lambda.unsigned": {"estado": "INSECURE", "algoritmo": "-",               "negacion": "-",     "ds": "ausente",      "problemas": false},
+    "mu.unsigned":     {"estado": "INSECURE", "algoritmo": "-",               "negacion": "-",     "ds": "ausente",      "problemas": false},
+    "signed":          {"estado": "SECURE",   "algoritmo": "ECDSAP256SHA256", "negacion": "NSEC3", "ds": "funcional",    "problemas": false},
+    "beta.signed":     {"estado": "SECURE",   "algoritmo": "ECDSAP256SHA256", "negacion": "NSEC3", "ds": "funcional",    "problemas": false},
+    "gamma.signed":    {"estado": "INSECURE", "algoritmo": "-",               "negacion": "-",     "ds": "ausente",      "problemas": false},
+    "delta.signed":    {"estado": "SECURE",   "algoritmo": "RSASHA256",       "negacion": "NSEC3", "ds": "funcional",    "problemas": false},
+    "epsilon.signed":  {"estado": "SECURE",   "algoritmo": "ED25519",         "negacion": "NSEC",  "ds": "funcional",    "problemas": false},
+    "zeta.signed":     {"estado": "INSECURE", "algoritmo": "-",               "negacion": "-",     "ds": "ausente",      "problemas": false},
+    "test":            {"estado": "SECURE",   "algoritmo": "ECDSAP384SHA384", "negacion": "NSEC",  "ds": "funcional",    "problemas": false},
+    "expired.test":    {"estado": "BOGUS",    "algoritmo": "ECDSAP256SHA256", "negacion": "NSEC",  "ds": "no funcional", "problemas": true},
+    "nods.test":       {"estado": "INSECURE", "algoritmo": "ECDSAP256SHA256", "negacion": "NSEC",  "ds": "ausente",      "problemas": true},
+    "badalgo.test":    {"estado": "INSECURE", "algoritmo": "RSASHA1",         "negacion": "NSEC",  "ds": "funcional",    "problemas": true},
+    "wrongds.test":    {"estado": "BOGUS",    "algoritmo": "ECDSAP256SHA256", "negacion": "NSEC",  "ds": "no funcional", "problemas": true}
+  },
+  "recursivos": {
+    "www.alpha.unsigned":  {"rec1": "NOERROR", "rec2": "NOERROR"},
+    "www.kappa.unsigned":  {"rec1": "NOERROR", "rec2": "NOERROR"},
+    "www.lambda.unsigned": {"rec1": "NOERROR", "rec2": "NOERROR"},
+    "www.mu.unsigned":     {"rec1": "NOERROR", "rec2": "NOERROR"},
+    "www.beta.signed":     {"rec1": "NOERROR", "rec2": "NOERROR+AD"},
+    "www.gamma.signed":    {"rec1": "NOERROR", "rec2": "NOERROR"},
+    "www.delta.signed":    {"rec1": "NOERROR", "rec2": "NOERROR+AD"},
+    "www.epsilon.signed":  {"rec1": "NOERROR", "rec2": "NOERROR+AD"},
+    "www.zeta.signed":     {"rec1": "NOERROR", "rec2": "NOERROR"},
+    "www.expired.test":    {"rec1": "NOERROR", "rec2": "SERVFAIL"},
+    "www.nods.test":       {"rec1": "NOERROR", "rec2": "NOERROR"},
+    "www.badalgo.test":    {"rec1": "NOERROR", "rec2": "NOERROR"},
+    "www.wrongds.test":    {"rec1": "NOERROR", "rec2": "SERVFAIL"}
+  }
+}

@@ -1,0 +1,19 @@
+; epsilon.signed  -- ED25519 + NSEC (expuesta a zone walking)
+$TTL 3600
+@               IN SOA ns.epsilon.signed. admin.epsilon.signed. ( 2026120301 3600 900 604800 300 )
+@               IN NS  ns.epsilon.signed.
+ns              IN A   172.30.0.52
+www      300    IN A   172.30.0.52
+mail            IN A   172.30.0.52
+@               IN MX  10 mail
+ftp             IN A   172.30.0.52
+vpn             IN A   172.30.0.52
+intranet        IN A   172.30.0.52
+admin           IN A   172.30.0.52
+backup          IN A   172.30.0.52
+dev             IN A   172.30.0.52
+api             IN A   172.30.0.52
+db              IN A   172.30.0.52
+nomina-2026q4   IN A   172.30.0.52
+srv-x7k9        IN A   172.30.0.52
+@               IN TXT "zona epsilon.signed - Actividad 4"

@@ -1,0 +1,9 @@
+;; fetch: www.badalgo.test/A
+;; fetch: badalgo.test/DNSKEY
+;; fetch: badalgo.test/DS
+;; fetch: test/DNSKEY
+;; fetch: test/DS
+;; fetch: ./DNSKEY
+; fully validated
+www.badalgo.test.	3411	IN	A	172.30.0.73
+www.badalgo.test.	3411	IN	RRSIG	A 5 3 3600 20270103031831 20261204031831 15910 badalgo.test. mmGOLJGn3SlZqlV+gvWpwrH1A3PNDM2TXRERdJzC92klC3ms0wMa8fUF MJss7XBYKJutb2gdAQTb6EM4iExjSeOrmcx28QtlWgydoHLxTEtH3C0t QT3VbJEKk3hHtfpJgOHeNZH0TWyWZ5bo/RnMH9fVowMlf/CTR93jsQaY VEE=

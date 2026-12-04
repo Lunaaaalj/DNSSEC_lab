@@ -1,0 +1,25 @@
+
+; <<>> DiG 9.20.30-1-Debian <<>> +dnssec +multi +time=3 +tries=1 @172.30.0.100 www.expired.test A
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 48731
+;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags: do; udp: 1232
+; COOKIE: 4c9f82ffeef6767b010000006b123fd61e6e74e26dfe9c95 (good)
+;; QUESTION SECTION:
+;www.expired.test.	IN A
+
+;; ANSWER SECTION:
+www.expired.test.	3412 IN	A 172.30.0.71
+www.expired.test.	3412 IN	RRSIG A 13 3 3600 (
+				20261130000000 20261101000000 59236 expired.test.
+				lLuOrgFbwb98x2xP7LoBNZ4nJRWQVmSLkmOTjibj+KjB
+				7YjBl2UKtR8bgzxVNZlMv0ztfTXRsdql/a5xrRDZxw== )
+
+;; Query time: 0 msec
+;; SERVER: 172.30.0.100#53(172.30.0.100) (UDP)
+;; WHEN: Thu Dec 03 22:21:42 CST 2026
+;; MSG SIZE  rcvd: 197

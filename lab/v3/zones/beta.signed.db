@@ -1,0 +1,6 @@
+; beta.signed  -- firmada (ECDSAP256SHA256 + NSEC3), llaves de la Actividad 3
+$TTL 3600
+@               IN SOA ns.beta.signed. admin.beta.signed. ( 2026120301 3600 900 604800 300 )
+@               IN NS  ns.beta.signed.
+ns              IN A   172.30.0.50
+www             IN A   172.30.0.50

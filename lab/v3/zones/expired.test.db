@@ -1,0 +1,6 @@
+; expired.test  -- MAL CONFIGURADA: firmas RRSIG caducadas
+$TTL 3600
+@               IN SOA ns.expired.test. admin.expired.test. ( 2026120301 3600 900 604800 300 )
+@               IN NS  ns.expired.test.
+ns              IN A   172.30.0.71
+www             IN A   172.30.0.71

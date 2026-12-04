@@ -1,0 +1,9 @@
+;; fetch: www.epsilon.signed/A
+;; fetch: epsilon.signed/DNSKEY
+;; fetch: epsilon.signed/DS
+;; fetch: signed/DNSKEY
+;; fetch: signed/DS
+;; fetch: ./DNSKEY
+; fully validated
+www.epsilon.signed.	111	IN	A	172.30.0.52
+www.epsilon.signed.	111	IN	RRSIG	A 15 3 300 20270103031830 20261204031830 30668 epsilon.signed. eWJHLZEbHZg2KnzzViFAsXSjRPHmFhtIA15JxCdcWMtosqeUcrw5IMzG 3NyoKTNOeF/6GY3j9ET8O0YPsAOCDg==

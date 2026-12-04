@@ -1,0 +1,75 @@
+zona,rrset,ttl,ttl_original,algoritmo,tag,rol_llave,autor,inicio,expira,dias_restantes,cripto,vigente,estado,detalle,autor_ok
+.,. NS,86400,86400,ECDSAP256SHA256,1467,ZSK,.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+.,. SOA,86400,86400,ECDSAP256SHA256,1467,ZSK,.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+.,. DNSKEY,86400,86400,ECDSAP256SHA256,1467,ZSK,.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+.,. DNSKEY,86400,86400,ECDSAP256SHA256,8232,KSK,.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+.,. NSEC3PARAM,0,0,ECDSAP256SHA256,1467,ZSK,.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+.,5U2I2H5CO0EBB4R9HIPBKU7PEA6GGPSV. NSEC3,86400,86400,ECDSAP256SHA256,1467,ZSK,.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+.,BEKJP7DGPVSJUKLL47BK43I3URMQ4U2F. NSEC3,86400,86400,ECDSAP256SHA256,1467,ZSK,.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+.,J3IHAC4CHHORTL4I66CSKF33TJSPT07S. NSEC3,86400,86400,ECDSAP256SHA256,1467,ZSK,.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+signed,H726TIU1TB2AKC2OJR6MPG89LV1TH5HT.signed. NSEC3,300,300,ECDSAP256SHA256,41363,ZSK,signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+signed,P9TF8F4OF70AUR03QIODEEQE1DJNPJCF.signed. NSEC3,300,300,ECDSAP256SHA256,41363,ZSK,signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+signed,T9D8II8H1ANU8DRQ0PCRSS33EM0CT0FK.signed. NSEC3,300,300,ECDSAP256SHA256,41363,ZSK,signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+signed,signed. NS,3600,3600,ECDSAP256SHA256,41363,ZSK,signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+signed,signed. SOA,3600,3600,ECDSAP256SHA256,41363,ZSK,signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+signed,signed. DNSKEY,86400,86400,ECDSAP256SHA256,23779,KSK,signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+signed,signed. DNSKEY,86400,86400,ECDSAP256SHA256,41363,ZSK,signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+signed,signed. NSEC3PARAM,0,0,ECDSAP256SHA256,41363,ZSK,signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+beta.signed,BM35LJS4NB2420B8HF5RMBO4QE2QN8TU.beta.signed. NSEC3,300,300,ECDSAP256SHA256,40382,ZSK,beta.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+beta.signed,GRS40AM80TEVIHGE8NBPM867AN1C8EVU.beta.signed. NSEC3,300,300,ECDSAP256SHA256,40382,ZSK,beta.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+beta.signed,beta.signed. NS,3600,3600,ECDSAP256SHA256,40382,ZSK,beta.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+beta.signed,beta.signed. SOA,3600,3600,ECDSAP256SHA256,40382,ZSK,beta.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+beta.signed,beta.signed. DNSKEY,86400,86400,ECDSAP256SHA256,4639,KSK,beta.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+beta.signed,beta.signed. DNSKEY,86400,86400,ECDSAP256SHA256,40382,ZSK,beta.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+beta.signed,beta.signed. NSEC3PARAM,0,0,ECDSAP256SHA256,40382,ZSK,beta.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+beta.signed,www.beta.signed. A,3600,3600,ECDSAP256SHA256,40382,ZSK,beta.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+delta.signed,9VCEOCO7J0SHR0JGLK69B68ATBCCEF7T.delta.signed. NSEC3,300,300,RSASHA256,16624,ZSK,delta.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+delta.signed,FVM0O19ASQMBDQPGPOQ8G1QJQAUFLF4H.delta.signed. NSEC3,300,300,RSASHA256,16624,ZSK,delta.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+delta.signed,QUK7LEOE38DO069O5LTH66LGQMPKALUC.delta.signed. NSEC3,300,300,RSASHA256,16624,ZSK,delta.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+delta.signed,delta.signed. NS,3600,3600,RSASHA256,16624,ZSK,delta.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+delta.signed,delta.signed. SOA,3600,3600,RSASHA256,16624,ZSK,delta.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+delta.signed,delta.signed. DNSKEY,3600,3600,RSASHA256,16624,ZSK,delta.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+delta.signed,delta.signed. DNSKEY,3600,3600,RSASHA256,25289,KSK,delta.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+delta.signed,delta.signed. NSEC3PARAM,0,0,RSASHA256,16624,ZSK,delta.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+delta.signed,www.delta.signed. A,300,300,RSASHA256,16624,ZSK,delta.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+epsilon.signed,epsilon.signed. NS,3600,3600,ED25519,30668,ZSK,epsilon.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+epsilon.signed,epsilon.signed. SOA,3600,3600,ED25519,30668,ZSK,epsilon.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+epsilon.signed,epsilon.signed. NSEC,300,300,ED25519,30668,ZSK,epsilon.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+epsilon.signed,epsilon.signed. DNSKEY,3600,3600,ED25519,16025,KSK,epsilon.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+epsilon.signed,epsilon.signed. DNSKEY,3600,3600,ED25519,30668,ZSK,epsilon.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+epsilon.signed,www.epsilon.signed. A,300,300,ED25519,30668,ZSK,epsilon.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+epsilon.signed,www.epsilon.signed. NSEC,300,300,ED25519,30668,ZSK,epsilon.signed.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+test,test. NS,3600,3600,ECDSAP384SHA384,34381,ZSK,test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+test,test. SOA,3600,3600,ECDSAP384SHA384,34381,ZSK,test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+test,test. NSEC,300,300,ECDSAP384SHA384,34381,ZSK,test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+test,test. DNSKEY,3600,3600,ECDSAP384SHA384,34381,ZSK,test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+test,test. DNSKEY,3600,3600,ECDSAP384SHA384,41980,KSK,test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+test,wrongds.test. NSEC,300,300,ECDSAP384SHA384,34381,ZSK,test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+expired.test,expired.test. NS,3600,3600,ECDSAP256SHA256,59236,ZSK,expired.test.,2026-11-01 00:00,2026-11-30 00:00,-4.2,True,False,EXPIRADA,EXPIRADA,True
+expired.test,expired.test. SOA,3600,3600,ECDSAP256SHA256,59236,ZSK,expired.test.,2026-11-01 00:00,2026-11-30 00:00,-4.2,True,False,EXPIRADA,EXPIRADA,True
+expired.test,expired.test. NSEC,300,300,ECDSAP256SHA256,59236,ZSK,expired.test.,2026-11-01 00:00,2026-11-30 00:00,-4.2,True,False,EXPIRADA,EXPIRADA,True
+expired.test,expired.test. DNSKEY,3600,3600,ECDSAP256SHA256,28950,KSK,expired.test.,2026-11-01 00:00,2026-11-30 00:00,-4.2,True,False,EXPIRADA,EXPIRADA,True
+expired.test,expired.test. DNSKEY,3600,3600,ECDSAP256SHA256,59236,ZSK,expired.test.,2026-11-01 00:00,2026-11-30 00:00,-4.2,True,False,EXPIRADA,EXPIRADA,True
+expired.test,www.expired.test. A,3600,3600,ECDSAP256SHA256,59236,ZSK,expired.test.,2026-11-01 00:00,2026-11-30 00:00,-4.2,True,False,EXPIRADA,EXPIRADA,True
+expired.test,www.expired.test. NSEC,300,300,ECDSAP256SHA256,59236,ZSK,expired.test.,2026-11-01 00:00,2026-11-30 00:00,-4.2,True,False,EXPIRADA,EXPIRADA,True
+nods.test,nods.test. NS,3600,3600,ECDSAP256SHA256,34248,ZSK,nods.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+nods.test,nods.test. SOA,3600,3600,ECDSAP256SHA256,34248,ZSK,nods.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+nods.test,nods.test. NSEC,300,300,ECDSAP256SHA256,34248,ZSK,nods.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+nods.test,nods.test. DNSKEY,3600,3600,ECDSAP256SHA256,25620,KSK,nods.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+nods.test,nods.test. DNSKEY,3600,3600,ECDSAP256SHA256,34248,ZSK,nods.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+nods.test,www.nods.test. A,3600,3600,ECDSAP256SHA256,34248,ZSK,nods.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+nods.test,www.nods.test. NSEC,300,300,ECDSAP256SHA256,34248,ZSK,nods.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+badalgo.test,badalgo.test. NS,3600,3600,RSASHA1,15910,ZSK,badalgo.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+badalgo.test,badalgo.test. SOA,3600,3600,RSASHA1,15910,ZSK,badalgo.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+badalgo.test,badalgo.test. NSEC,300,300,RSASHA1,15910,ZSK,badalgo.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+badalgo.test,badalgo.test. DNSKEY,3600,3600,RSASHA1,15910,ZSK,badalgo.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+badalgo.test,badalgo.test. DNSKEY,3600,3600,RSASHA1,36473,KSK,badalgo.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+badalgo.test,www.badalgo.test. A,3600,3600,RSASHA1,15910,ZSK,badalgo.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+badalgo.test,www.badalgo.test. NSEC,300,300,RSASHA1,15910,ZSK,badalgo.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+wrongds.test,wrongds.test. NS,3600,3600,ECDSAP256SHA256,1635,ZSK,wrongds.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+wrongds.test,wrongds.test. SOA,3600,3600,ECDSAP256SHA256,1635,ZSK,wrongds.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+wrongds.test,wrongds.test. NSEC,300,300,ECDSAP256SHA256,1635,ZSK,wrongds.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+wrongds.test,wrongds.test. DNSKEY,3600,3600,ECDSAP256SHA256,1635,ZSK,wrongds.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+wrongds.test,wrongds.test. DNSKEY,3600,3600,ECDSAP256SHA256,25233,KSK,wrongds.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+wrongds.test,www.wrongds.test. A,3600,3600,ECDSAP256SHA256,1635,ZSK,wrongds.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True
+wrongds.test,www.wrongds.test. NSEC,300,300,ECDSAP256SHA256,1635,ZSK,wrongds.test.,2026-12-04 03:18,2027-01-03 03:18,30.0,True,True,VÁLIDA,firma correcta,True

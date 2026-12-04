@@ -1,0 +1,21 @@
+
+; <<>> DiG 9.20.30-1-Debian <<>> +dnssec +multi +time=3 +tries=1 @172.30.0.100 www.kappa.unsigned A
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 56601
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags: do; udp: 1232
+; COOKIE: b8dc54f2abe74aaa010000006b123fd6fd953b2936bb28c3 (good)
+;; QUESTION SECTION:
+;www.kappa.unsigned.	IN A
+
+;; ANSWER SECTION:
+www.kappa.unsigned.	3412 IN	A 172.30.0.31
+
+;; Query time: 0 msec
+;; SERVER: 172.30.0.100#53(172.30.0.100) (UDP)
+;; WHEN: Thu Dec 03 22:21:42 CST 2026
+;; MSG SIZE  rcvd: 91

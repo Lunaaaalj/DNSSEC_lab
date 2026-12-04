@@ -1,0 +1,7 @@
+;; fetch: www.zeta.signed/A
+;; fetch: signed/DS
+;; fetch: ./DNSKEY
+;; fetch: zeta.signed/DS
+;; fetch: signed/DNSKEY
+; unsigned answer
+www.zeta.signed.	3411	IN	A	172.30.0.53

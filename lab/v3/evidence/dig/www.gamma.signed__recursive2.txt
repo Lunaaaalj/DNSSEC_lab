@@ -1,0 +1,21 @@
+
+; <<>> DiG 9.20.30-1-Debian <<>> +dnssec +multi +time=3 +tries=1 @172.30.0.200 www.gamma.signed A
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 3211
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags: do; udp: 1232
+; COOKIE: 679c62d6a60ad83e010000006b123fd6f43e00a82827f5b6 (good)
+;; QUESTION SECTION:
+;www.gamma.signed.	IN A
+
+;; ANSWER SECTION:
+www.gamma.signed.	3412 IN	A 172.30.0.60
+
+;; Query time: 0 msec
+;; SERVER: 172.30.0.200#53(172.30.0.200) (UDP)
+;; WHEN: Thu Dec 03 22:21:42 CST 2026
+;; MSG SIZE  rcvd: 89

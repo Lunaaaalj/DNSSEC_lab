@@ -1,0 +1,19 @@
+
+; <<>> DiG 9.20.30-1-Debian <<>> +dnssec +multi +time=3 +tries=1 @172.30.0.200 www.expired.test A
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: SERVFAIL, id: 598
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags: do; udp: 1232
+; COOKIE: 9ccac9faa9f4a0ed010000006b123fd6f4a680d11ed3ce90 (good)
+; EDE: 7 (Signature Expired): (expired.test/DNSKEY)
+;; QUESTION SECTION:
+;www.expired.test.	IN A
+
+;; Query time: 0 msec
+;; SERVER: 172.30.0.200#53(172.30.0.200) (UDP)
+;; WHEN: Thu Dec 03 22:21:42 CST 2026
+;; MSG SIZE  rcvd: 98

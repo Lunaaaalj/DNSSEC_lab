@@ -1,0 +1,5 @@
+;; fetch: www.mu.unsigned/A
+;; fetch: unsigned/DS
+;; fetch: ./DNSKEY
+; unsigned answer
+www.mu.unsigned.	3412	IN	A	172.30.0.33

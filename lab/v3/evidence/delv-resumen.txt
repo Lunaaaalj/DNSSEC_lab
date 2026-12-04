@@ -1,0 +1,13 @@
+www.alpha.unsigned     ; unsigned answer
+www.kappa.unsigned     ; unsigned answer
+www.lambda.unsigned    ; unsigned answer
+www.mu.unsigned        ; unsigned answer
+www.beta.signed        ; fully validated
+www.gamma.signed       ; unsigned answer
+www.delta.signed       ; fully validated
+www.epsilon.signed     ; fully validated
+www.zeta.signed        ; unsigned answer
+www.expired.test       ; resolution failed: failure
+www.nods.test          ; unsigned answer
+www.badalgo.test       ; fully validated
+www.wrongds.test       ; resolution failed: failure

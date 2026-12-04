@@ -1,0 +1,19 @@
+; delta.signed  -- RSASHA256 + NSEC3 (resistente a zone walking)
+$TTL 3600
+@               IN SOA ns.delta.signed. admin.delta.signed. ( 2026120301 3600 900 604800 300 )
+@               IN NS  ns.delta.signed.
+ns              IN A   172.30.0.51
+www      300    IN A   172.30.0.51
+mail            IN A   172.30.0.51
+@               IN MX  10 mail
+ftp             IN A   172.30.0.51
+vpn             IN A   172.30.0.51
+intranet        IN A   172.30.0.51
+admin           IN A   172.30.0.51
+backup          IN A   172.30.0.51
+dev             IN A   172.30.0.51
+api             IN A   172.30.0.51
+db              IN A   172.30.0.51
+nomina-2026q4   IN A   172.30.0.51
+srv-x7k9        IN A   172.30.0.51
+@               IN TXT "zona delta.signed - Actividad 4"

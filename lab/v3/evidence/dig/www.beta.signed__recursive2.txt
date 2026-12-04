@@ -1,0 +1,25 @@
+
+; <<>> DiG 9.20.30-1-Debian <<>> +dnssec +multi +time=3 +tries=1 @172.30.0.200 www.beta.signed A
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 57669
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags: do; udp: 1232
+; COOKIE: 4bb4e2c5a006c774010000006b123fd6f319e4f837d5fe1b (good)
+;; QUESTION SECTION:
+;www.beta.signed.	IN A
+
+;; ANSWER SECTION:
+www.beta.signed.	3412 IN	A 172.30.0.50
+www.beta.signed.	3412 IN	RRSIG A 13 3 3600 (
+				20270103031831 20261204031831 40382 beta.signed.
+				rKmVMYO7dzI36NXWrQP7whb31skdoU4vlEENwvlOEtbs
+				4mUiWQ6uSHduoYgpXo9i9vnZSJrn6Tzh3XJsD+lHug== )
+
+;; Query time: 0 msec
+;; SERVER: 172.30.0.200#53(172.30.0.200) (UDP)
+;; WHEN: Thu Dec 03 22:21:42 CST 2026
+;; MSG SIZE  rcvd: 195

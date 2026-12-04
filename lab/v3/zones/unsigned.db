@@ -1,0 +1,14 @@
+; unsigned  -- TLD sin firmar (Actividad 2)
+$TTL 86400
+@               IN SOA ns.unsigned. admin.unsigned. ( 2026120301 3600 900 604800 300 )
+@               IN NS  ns.unsigned.
+ns              IN A   172.30.0.20
+; delegaciones (todas inseguras)
+alpha.unsigned.	IN NS  ns.alpha.unsigned.
+ns.alpha.unsigned.	IN A   172.30.0.30
+kappa.unsigned.	IN NS  ns.kappa.unsigned.
+ns.kappa.unsigned.	IN A   172.30.0.31
+lambda.unsigned.	IN NS  ns.lambda.unsigned.
+ns.lambda.unsigned.	IN A   172.30.0.32
+mu.unsigned.	IN NS  ns.mu.unsigned.
+ns.mu.unsigned.	IN A   172.30.0.33
