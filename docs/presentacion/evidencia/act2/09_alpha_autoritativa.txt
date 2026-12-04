@@ -1,0 +1,30 @@
+# fuente: docs/actividad2/09_Alpha_respuesta_A_autoritativa.png
+# transcrito el 2026-12-03, texto exacto de la captura de pantalla
+# la captura termina antes de la línea MSG SIZE
+$ dig @172.30.0.30 www.alpha.unsigned. A +norecurse
+
+; <<>> DiG 9.20.30-1-Debian <<>> @172.30.0.30 www.alpha.unsigned. A +norecurse
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 3922
+;; flags: qr aa; QUERY: 1, ANSWER: 1, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 1c3ec47c06b6823c010000006afb478ff977ca759f9305e4 (good)
+;; QUESTION SECTION:
+;www.alpha.unsigned.		IN	A
+
+;; ANSWER SECTION:
+www.alpha.unsigned.	86400	IN	A	172.30.0.30
+
+;; AUTHORITY SECTION:
+alpha.unsigned.	86400	IN	NS	ns.alpha.unsigned.
+
+;; ADDITIONAL SECTION:
+ns.alpha.unsigned.	86400	IN	A	172.30.0.30
+
+;; Query time: 4 msec
+;; SERVER: 172.30.0.30#53(172.30.0.30) (UDP)
+;; WHEN: Mon Nov 16 12:12:31 CST 2026

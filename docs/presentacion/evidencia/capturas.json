@@ -1,0 +1,2103 @@
+{
+ "tshark": "TShark (Wireshark) 4.6.9 (v4.6.9-0-g2d548b197c75).",
+ "dnssec": {
+  "archivo": "lab/evidence/captura_recursivo_dnssec.pcapng",
+  "resolver": "172.30.0.200",
+  "filas": [
+   [
+    1,
+    "0.000000",
+    "172.30.0.200",
+    "172.30.0.200",
+    "DNS",
+    98,
+    "Standard query 0x9a22 A www.beta.signed OPT"
+   ],
+   [
+    2,
+    "0.001467",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    82,
+    "Standard query 0xd0aa NS <Root> OPT"
+   ],
+   [
+    3,
+    "0.001521",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    89,
+    "Standard query 0x9960 NS signed OPT"
+   ],
+   [
+    4,
+    "0.001715",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    306,
+    "Standard query response 0xd0aa NS <Root> NS ns.root RRSIG RRSIG OPT"
+   ],
+   [
+    5,
+    "0.001948",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    98,
+    "Standard query 0xb398 DNSKEY <Root> OPT"
+   ],
+   [
+    6,
+    "0.002038",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    281,
+    "Standard query response 0x9960 NS signed NS ns.signed DS RRSIG A 172.30.0.40 OPT"
+   ],
+   [
+    7,
+    "0.002254",
+    "172.30.0.40",
+    "172.30.0.40",
+    "DNS",
+    94,
+    "Standard query 0xfa5e NS beta.signed OPT"
+   ],
+   [
+    8,
+    "0.002460",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    98,
+    "Standard query response 0xb398 RRset exists DNSKEY <Root> OPT"
+   ],
+   [
+    9,
+    "0.002582",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    98,
+    "Standard query 0x3188 DNSKEY <Root> OPT"
+   ],
+   [
+    10,
+    "0.002777",
+    "172.30.0.40",
+    "172.30.0.40",
+    "DNS",
+    293,
+    "Standard query response 0xfa5e NS beta.signed NS ns.beta.signed DS RRSIG A 172.30.0.50 OPT"
+   ],
+   [
+    11,
+    "0.002914",
+    "172.30.0.50",
+    "172.30.0.50",
+    "DNS",
+    98,
+    "Standard query 0x33a0 A www.beta.signed OPT"
+   ],
+   [
+    12,
+    "0.002970",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    444,
+    "Standard query response 0x3188 DNSKEY <Root> DNSKEY DNSKEY RRSIG RRSIG OPT"
+   ],
+   [
+    13,
+    "0.003411",
+    "172.30.0.50",
+    "172.30.0.50",
+    "DNS",
+    484,
+    "Standard query response 0x33a0 A www.beta.signed A 172.30.0.50 RRSIG NS ns.beta.signed RRSIG A 172.30.0.50 RRSIG OPT"
+   ],
+   [
+    14,
+    "0.003556",
+    "172.30.0.50",
+    "172.30.0.50",
+    "DNS",
+    110,
+    "Standard query 0x51ab DNSKEY beta.signed OPT"
+   ],
+   [
+    15,
+    "0.004139",
+    "172.30.0.50",
+    "172.30.0.50",
+    "DNS",
+    484,
+    "Standard query response 0x51ab DNSKEY beta.signed DNSKEY DNSKEY RRSIG RRSIG OPT"
+   ],
+   [
+    16,
+    "0.004287",
+    "172.30.0.40",
+    "172.30.0.40",
+    "DNS",
+    105,
+    "Standard query 0x76ce DNSKEY signed OPT"
+   ],
+   [
+    17,
+    "0.004770",
+    "172.30.0.40",
+    "172.30.0.40",
+    "DNS",
+    469,
+    "Standard query response 0x76ce DNSKEY signed DNSKEY DNSKEY RRSIG RRSIG OPT"
+   ],
+   [
+    18,
+    "0.006184",
+    "172.30.0.200",
+    "172.30.0.200",
+    "DNS",
+    237,
+    "Standard query response 0x9a22 A www.beta.signed A 172.30.0.50 RRSIG OPT"
+   ],
+   [
+    19,
+    "0.019355",
+    "172.30.0.200",
+    "172.30.0.200",
+    "DNS",
+    99,
+    "Standard query 0xbb6a A www.gamma.signed OPT"
+   ],
+   [
+    20,
+    "0.020036",
+    "172.30.0.40",
+    "172.30.0.40",
+    "DNS",
+    111,
+    "Standard query 0xd978 NS gamma.signed OPT"
+   ],
+   [
+    21,
+    "0.020170",
+    "172.30.0.40",
+    "172.30.0.40",
+    "DNS",
+    320,
+    "Standard query response 0xd978 NS gamma.signed NS ns.gamma.signed NSEC3 RRSIG A 172.30.0.60 OPT"
+   ],
+   [
+    22,
+    "0.020336",
+    "172.30.0.60",
+    "172.30.0.60",
+    "DNS",
+    99,
+    "Standard query 0x723b A www.gamma.signed OPT"
+   ],
+   [
+    23,
+    "0.020707",
+    "172.30.0.60",
+    "172.30.0.60",
+    "DNS",
+    164,
+    "Standard query response 0x723b A www.gamma.signed A 172.30.0.60 NS ns.gamma.signed A 172.30.0.60 OPT"
+   ],
+   [
+    24,
+    "0.020812",
+    "172.30.0.40",
+    "172.30.0.40",
+    "DNS",
+    111,
+    "Standard query 0x5bb9 DS gamma.signed OPT"
+   ],
+   [
+    25,
+    "0.020876",
+    "172.30.0.40",
+    "172.30.0.40",
+    "DNS",
+    434,
+    "Standard query response 0x5bb9 DS gamma.signed SOA ns.signed RRSIG NSEC3 RRSIG OPT"
+   ],
+   [
+    26,
+    "0.021591",
+    "172.30.0.200",
+    "172.30.0.200",
+    "DNS",
+    131,
+    "Standard query response 0xbb6a A www.gamma.signed A 172.30.0.60 OPT"
+   ],
+   [
+    27,
+    "0.030064",
+    "172.30.0.200",
+    "172.30.0.200",
+    "DNS",
+    101,
+    "Standard query 0x4f30 A www.alpha.unsigned OPT"
+   ],
+   [
+    28,
+    "0.030206",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    98,
+    "Standard query 0x70ef NS <Root> OPT"
+   ],
+   [
+    29,
+    "0.030225",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    107,
+    "Standard query 0x1168 NS unsigned OPT"
+   ],
+   [
+    30,
+    "0.030279",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    98,
+    "Standard query response 0x70ef RRset exists NS <Root> OPT"
+   ],
+   [
+    31,
+    "0.030317",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    308,
+    "Standard query response 0x1168 NS unsigned NS ns.unsigned NSEC3 RRSIG A 172.30.0.20 OPT"
+   ],
+   [
+    32,
+    "0.030340",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    98,
+    "Standard query 0xcb06 NS <Root> OPT"
+   ],
+   [
+    33,
+    "0.030406",
+    "172.30.0.20",
+    "172.30.0.20",
+    "DNS",
+    97,
+    "Standard query 0x5178 NS alpha.unsigned OPT"
+   ],
+   [
+    34,
+    "0.030416",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    98,
+    "Standard query response 0xcb06 RRset exists NS <Root> OPT"
+   ],
+   [
+    35,
+    "0.030483",
+    "172.30.0.10",
+    "172.30.0.10",
+    "TCP",
+    74,
+    "46498 → 53 [SYN] Seq=0 Win=64660 Len=0 MSS=1220 SACK_PERM TSval=72625947 TSecr=0 WS=512"
+   ],
+   [
+    36,
+    "0.030502",
+    "172.30.0.10",
+    "172.30.0.10",
+    "TCP",
+    74,
+    "53 → 46498 [SYN, ACK] Seq=0 Ack=1 Win=65232 Len=0 MSS=1220 SACK_PERM TSval=822933325 TSecr=72625947 WS=512"
+   ],
+   [
+    37,
+    "0.030518",
+    "172.30.0.10",
+    "172.30.0.10",
+    "TCP",
+    66,
+    "46498 → 53 [ACK] Seq=1 Ack=1 Win=65024 Len=0 TSval=72625947 TSecr=822933325"
+   ],
+   [
+    38,
+    "0.030616",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    124,
+    "Standard query 0xf327 NS <Root> OPT"
+   ],
+   [
+    39,
+    "0.030635",
+    "172.30.0.10",
+    "172.30.0.10",
+    "TCP",
+    66,
+    "53 → 46498 [ACK] Seq=1 Ack=59 Win=65536 Len=0 TSval=822933325 TSecr=72625947"
+   ],
+   [
+    40,
+    "0.030709",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    238,
+    "Standard query response 0xf327 NS <Root> NS ns.root RRSIG OPT"
+   ],
+   [
+    41,
+    "0.030723",
+    "172.30.0.10",
+    "172.30.0.10",
+    "TCP",
+    66,
+    "46498 → 53 [ACK] Seq=59 Ack=173 Win=65024 Len=0 TSval=72625947 TSecr=822933325"
+   ],
+   [
+    42,
+    "0.030748",
+    "172.30.0.20",
+    "172.30.0.20",
+    "DNS",
+    146,
+    "Standard query response 0x5178 NS alpha.unsigned NS ns.alpha.unsigned A 172.30.0.30 OPT"
+   ],
+   [
+    43,
+    "0.030798",
+    "172.30.0.30",
+    "172.30.0.30",
+    "DNS",
+    101,
+    "Standard query 0xa5c3 A www.alpha.unsigned OPT"
+   ],
+   [
+    44,
+    "0.031024",
+    "172.30.0.30",
+    "172.30.0.30",
+    "DNS",
+    166,
+    "Standard query response 0xa5c3 A www.alpha.unsigned A 172.30.0.30 NS ns.alpha.unsigned A 172.30.0.30 OPT"
+   ],
+   [
+    45,
+    "0.031100",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    107,
+    "Standard query 0x74e8 DS unsigned OPT"
+   ],
+   [
+    46,
+    "0.031123",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    98,
+    "Standard query 0xe648 NS <Root> OPT"
+   ],
+   [
+    47,
+    "0.031154",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    417,
+    "Standard query response 0x74e8 DS unsigned SOA ns.root RRSIG NSEC3 RRSIG OPT"
+   ],
+   [
+    48,
+    "0.031165",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    98,
+    "Standard query response 0xe648 RRset exists NS <Root> OPT"
+   ],
+   [
+    49,
+    "0.031214",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    98,
+    "Standard query 0xb5ed NS <Root> OPT"
+   ],
+   [
+    50,
+    "0.031252",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    98,
+    "Standard query response 0xb5ed RRset exists NS <Root> OPT"
+   ],
+   [
+    51,
+    "0.031298",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    124,
+    "Standard query 0xf328 NS <Root> OPT"
+   ],
+   [
+    52,
+    "0.031351",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    238,
+    "Standard query response 0xf328 NS <Root> NS ns.root RRSIG OPT"
+   ],
+   [
+    53,
+    "0.031680",
+    "172.30.0.200",
+    "172.30.0.200",
+    "DNS",
+    133,
+    "Standard query response 0x4f30 A www.alpha.unsigned A 172.30.0.30 OPT"
+   ],
+   [
+    54,
+    "0.039801",
+    "172.30.0.200",
+    "172.30.0.200",
+    "DNS",
+    89,
+    "Standard query 0x5d72 DNSKEY signed OPT"
+   ],
+   [
+    55,
+    "0.039954",
+    "172.30.0.200",
+    "172.30.0.200",
+    "DNS",
+    469,
+    "Standard query response 0x5d72 DNSKEY signed DNSKEY DNSKEY RRSIG RRSIG OPT"
+   ],
+   [
+    56,
+    "0.046720",
+    "172.30.0.200",
+    "172.30.0.200",
+    "DNS",
+    94,
+    "Standard query 0x58ff DS beta.signed OPT"
+   ],
+   [
+    57,
+    "0.046929",
+    "172.30.0.200",
+    "172.30.0.200",
+    "DNS",
+    260,
+    "Standard query response 0x58ff DS beta.signed DS RRSIG OPT"
+   ],
+   [
+    58,
+    "0.054317",
+    "172.30.0.200",
+    "172.30.0.200",
+    "DNS",
+    97,
+    "Standard query 0x0e25 A nx.beta.signed OPT"
+   ],
+   [
+    59,
+    "0.054804",
+    "172.30.0.50",
+    "172.30.0.50",
+    "DNS",
+    113,
+    "Standard query 0xafe7 A nx.beta.signed OPT"
+   ],
+   [
+    60,
+    "0.054885",
+    "172.30.0.50",
+    "172.30.0.50",
+    "DNS",
+    638,
+    "Standard query response 0xafe7 No such name A nx.beta.signed SOA ns.beta.signed RRSIG NSEC3 RRSIG NSEC3 RRSIG OPT"
+   ],
+   [
+    61,
+    "0.055557",
+    "172.30.0.200",
+    "172.30.0.200",
+    "DNS",
+    638,
+    "Standard query response 0x0e25 No such name A nx.beta.signed SOA ns.beta.signed RRSIG RRSIG NSEC3 RRSIG NSEC3 OPT"
+   ],
+   [
+    62,
+    "0.062119",
+    "172.30.0.200",
+    "172.30.0.200",
+    "DNS",
+    95,
+    "Standard query 0x6e99 DS gamma.signed OPT"
+   ],
+   [
+    63,
+    "0.062181",
+    "172.30.0.200",
+    "172.30.0.200",
+    "DNS",
+    434,
+    "Standard query response 0x6e99 DS gamma.signed SOA ns.signed RRSIG RRSIG NSEC3 OPT"
+   ],
+   [
+    64,
+    "0.072695",
+    "172.30.0.10",
+    "172.30.0.10",
+    "TCP",
+    66,
+    "46498 → 53 [ACK] Seq=117 Ack=345 Win=65024 Len=0 TSval=72625989 TSecr=822933326"
+   ]
+  ],
+  "paquetes": 64,
+  "bytes": 11967,
+  "filtros": {
+   "ad": {
+    "texto": "dns.flags.authenticated == 1",
+    "marcos": [
+     18,
+     55,
+     57,
+     61,
+     63
+    ]
+   },
+   "dnskey": {
+    "texto": "dns.qry.type == 48 && dns.flags.response == 0 && ip.dst != 172.30.0.200",
+    "marcos": [
+     5,
+     9,
+     14,
+     16
+    ]
+   }
+  },
+  "respuesta": {
+   "marco": 18,
+   "filtro": "dns.flags.response == 1 && dns.qry.name == \"www.beta.signed\" && dns.qry.type == 1 && ip.src == 172.30.0.200",
+   "arbol": [
+    [
+     0,
+     "Frame 18: Packet, 237 bytes on wire (1896 bits), 237 bytes captured (1896 bits) on interface lo, id 0"
+    ],
+    [
+     0,
+     "Ethernet II, Src: 00:00:00_00:00:00 (00:00:00:00:00:00), Dst: 00:00:00_00:00:00 (00:00:00:00:00:00)"
+    ],
+    [
+     0,
+     "Internet Protocol Version 4, Src: 172.30.0.200, Dst: 172.30.0.200"
+    ],
+    [
+     0,
+     "User Datagram Protocol, Src Port: 53, Dst Port: 36365"
+    ],
+    [
+     0,
+     "Domain Name System (response)"
+    ],
+    [
+     1,
+     "Transaction ID: 0x9a22"
+    ],
+    [
+     1,
+     "Flags: 0x81a0 Standard query response, No error"
+    ],
+    [
+     2,
+     "1... .... .... .... = Response: Message is a response"
+    ],
+    [
+     2,
+     ".000 0... .... .... = Opcode: Standard query (0)"
+    ],
+    [
+     2,
+     ".... .0.. .... .... = Authoritative: Server is not an authority for domain"
+    ],
+    [
+     2,
+     ".... ..0. .... .... = Truncated: Message is not truncated"
+    ],
+    [
+     2,
+     ".... ...1 .... .... = Recursion desired: Do query recursively"
+    ],
+    [
+     2,
+     ".... .... 1... .... = Recursion available: Server can do recursive queries"
+    ],
+    [
+     2,
+     ".... .... .0.. .... = Z: reserved (0)"
+    ],
+    [
+     2,
+     ".... .... ..1. .... = Answer authenticated: Answer/authority portion was authenticated by the server"
+    ],
+    [
+     2,
+     ".... .... ...0 .... = Non-authenticated data: Unacceptable"
+    ],
+    [
+     2,
+     ".... .... .... 0000 = Reply code: No error (0)"
+    ],
+    [
+     1,
+     "Questions: 1"
+    ],
+    [
+     1,
+     "Answer RRs: 2"
+    ],
+    [
+     1,
+     "Authority RRs: 0"
+    ],
+    [
+     1,
+     "Additional RRs: 1"
+    ],
+    [
+     1,
+     "Queries"
+    ],
+    [
+     2,
+     "www.beta.signed: type A, class IN"
+    ],
+    [
+     3,
+     "Name: www.beta.signed"
+    ],
+    [
+     3,
+     "[Name Length: 15]"
+    ],
+    [
+     3,
+     "[Label Count: 3]"
+    ],
+    [
+     3,
+     "Type: A (1) (Host Address)"
+    ],
+    [
+     3,
+     "Class: IN (0x0001)"
+    ],
+    [
+     1,
+     "Answers"
+    ],
+    [
+     2,
+     "www.beta.signed: type A, class IN, addr 172.30.0.50"
+    ],
+    [
+     3,
+     "Name: www.beta.signed"
+    ],
+    [
+     3,
+     "Type: A (1) (Host Address)"
+    ],
+    [
+     3,
+     "Class: IN (0x0001)"
+    ],
+    [
+     3,
+     "Time to live: 86400 (1 day)"
+    ],
+    [
+     3,
+     "Data length: 4"
+    ],
+    [
+     3,
+     "Address: 172.30.0.50"
+    ],
+    [
+     2,
+     "www.beta.signed: type RRSIG, class IN"
+    ],
+    [
+     3,
+     "Name: www.beta.signed"
+    ],
+    [
+     3,
+     "Type: RRSIG (46) (Resource Record Signature)"
+    ],
+    [
+     3,
+     "Class: IN (0x0001)"
+    ],
+    [
+     3,
+     "Time to live: 86400 (1 day)"
+    ],
+    [
+     3,
+     "Data length: 95"
+    ],
+    [
+     3,
+     "Type Covered: A (1) (Host Address)"
+    ],
+    [
+     3,
+     "Algorithm: ECDSA Curve P-256 with SHA-256 (13)"
+    ],
+    [
+     3,
+     "Labels: 3"
+    ],
+    [
+     3,
+     "Original TTL: 86400 (1 day)"
+    ],
+    [
+     3,
+     "Signature Expiration: Dec 22, 2026 12:22:50.000000000 CST"
+    ],
+    [
+     3,
+     "Signature Inception: Nov 22, 2026 12:22:50.000000000 CST"
+    ],
+    [
+     3,
+     "Key Tag: 40382"
+    ],
+    [
+     3,
+     "Signer's name: beta.signed"
+    ],
+    [
+     3,
+     "Signature: 7a170441a6a2e61591319257c7e176170557de7cc89a6a4c0a0c9fcfef79c9608ea550a8ba9e65b60d677b189a1b2f5b0194ff13e708ade82476dd59494ba80e"
+    ],
+    [
+     1,
+     "Additional records"
+    ],
+    [
+     2,
+     "<Root>: type OPT"
+    ],
+    [
+     3,
+     "Name: <Root>"
+    ],
+    [
+     3,
+     "Type: OPT (41)"
+    ],
+    [
+     3,
+     "UDP payload size: 1232"
+    ],
+    [
+     3,
+     "Higher bits in extended RCODE: 0x00"
+    ],
+    [
+     3,
+     "EDNS0 version: 0"
+    ],
+    [
+     3,
+     "Z: 0x8000"
+    ],
+    [
+     4,
+     "1... .... .... .... = DO bit: Accepts DNSSEC security RRs"
+    ],
+    [
+     4,
+     ".000 0000 0000 0000 = Reserved: 0x0000"
+    ],
+    [
+     3,
+     "Data length: 28"
+    ],
+    [
+     3,
+     "Option: COOKIE"
+    ],
+    [
+     4,
+     "Option Code: COOKIE (10)"
+    ],
+    [
+     4,
+     "Option Length: 24"
+    ],
+    [
+     4,
+     "Option Data: 35bea6ec8d09323b010000006b03414f3d3aae0eb46f4003"
+    ],
+    [
+     4,
+     "Client Cookie: 35bea6ec8d09323b"
+    ],
+    [
+     4,
+     "Server Cookie: 010000006b03414f3d3aae0eb46f4003"
+    ],
+    [
+     1,
+     "[Request In: 1]"
+    ],
+    [
+     1,
+     "[Time: 6.184460 milliseconds]"
+    ]
+   ],
+   "bytes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    0,
+    69,
+    0,
+    0,
+    223,
+    223,
+    18,
+    0,
+    0,
+    64,
+    17,
+    65,
+    47,
+    172,
+    30,
+    0,
+    200,
+    172,
+    30,
+    0,
+    200,
+    0,
+    53,
+    142,
+    13,
+    0,
+    203,
+    90,
+    169,
+    154,
+    34,
+    129,
+    160,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    3,
+    119,
+    119,
+    119,
+    4,
+    98,
+    101,
+    116,
+    97,
+    6,
+    115,
+    105,
+    103,
+    110,
+    101,
+    100,
+    0,
+    0,
+    1,
+    0,
+    1,
+    192,
+    12,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    81,
+    128,
+    0,
+    4,
+    172,
+    30,
+    0,
+    50,
+    192,
+    12,
+    0,
+    46,
+    0,
+    1,
+    0,
+    1,
+    81,
+    128,
+    0,
+    95,
+    0,
+    1,
+    13,
+    3,
+    0,
+    1,
+    81,
+    128,
+    107,
+    42,
+    191,
+    250,
+    107,
+    3,
+    50,
+    250,
+    157,
+    190,
+    4,
+    98,
+    101,
+    116,
+    97,
+    6,
+    115,
+    105,
+    103,
+    110,
+    101,
+    100,
+    0,
+    122,
+    23,
+    4,
+    65,
+    166,
+    162,
+    230,
+    21,
+    145,
+    49,
+    146,
+    87,
+    199,
+    225,
+    118,
+    23,
+    5,
+    87,
+    222,
+    124,
+    200,
+    154,
+    106,
+    76,
+    10,
+    12,
+    159,
+    207,
+    239,
+    121,
+    201,
+    96,
+    142,
+    165,
+    80,
+    168,
+    186,
+    158,
+    101,
+    182,
+    13,
+    103,
+    123,
+    24,
+    154,
+    27,
+    47,
+    91,
+    1,
+    148,
+    255,
+    19,
+    231,
+    8,
+    173,
+    232,
+    36,
+    118,
+    221,
+    89,
+    73,
+    75,
+    168,
+    14,
+    0,
+    0,
+    41,
+    4,
+    208,
+    0,
+    0,
+    128,
+    0,
+    0,
+    28,
+    0,
+    10,
+    0,
+    24,
+    53,
+    190,
+    166,
+    236,
+    141,
+    9,
+    50,
+    59,
+    1,
+    0,
+    0,
+    0,
+    107,
+    3,
+    65,
+    79,
+    61,
+    58,
+    174,
+    14,
+    180,
+    111,
+    64,
+    3
+   ],
+   "flags_off": 44
+  }
+ },
+ "sin": {
+  "archivo": "lab/evidence/captura_recursivo_sin_dnssec.pcapng",
+  "resolver": "172.30.0.100",
+  "filas": [
+   [
+    1,
+    "0.000000",
+    "172.30.0.10",
+    "172.30.0.10",
+    "TCP",
+    66,
+    "46498 → 53 [FIN, ACK] Seq=1 Ack=1 Win=127 Len=0 TSval=72630954 TSecr=822933326"
+   ],
+   [
+    2,
+    "0.000220",
+    "172.30.0.10",
+    "172.30.0.10",
+    "TCP",
+    66,
+    "53 → 46498 [FIN, ACK] Seq=1 Ack=2 Win=128 Len=0 TSval=822938332 TSecr=72630954"
+   ],
+   [
+    3,
+    "0.000247",
+    "172.30.0.10",
+    "172.30.0.10",
+    "TCP",
+    66,
+    "46498 → 53 [ACK] Seq=2 Ack=2 Win=127 Len=0 TSval=72630954 TSecr=822938332"
+   ],
+   [
+    4,
+    "1.222792",
+    "172.30.0.100",
+    "172.30.0.100",
+    "DNS",
+    98,
+    "Standard query 0xdc3d A www.beta.signed OPT"
+   ],
+   [
+    5,
+    "1.224238",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    82,
+    "Standard query 0x90ab NS <Root> OPT"
+   ],
+   [
+    6,
+    "1.224283",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    89,
+    "Standard query 0x4dee NS signed OPT"
+   ],
+   [
+    7,
+    "1.224426",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    306,
+    "Standard query response 0x90ab NS <Root> NS ns.root RRSIG RRSIG OPT"
+   ],
+   [
+    8,
+    "1.224484",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    376,
+    "Standard query response 0x4dee NS signed NS ns.signed DS RRSIG RRSIG A 172.30.0.40 OPT"
+   ],
+   [
+    9,
+    "1.224724",
+    "172.30.0.40",
+    "172.30.0.40",
+    "DNS",
+    94,
+    "Standard query 0x498f NS beta.signed OPT"
+   ],
+   [
+    10,
+    "1.224888",
+    "172.30.0.40",
+    "172.30.0.40",
+    "DNS",
+    293,
+    "Standard query response 0x498f NS beta.signed NS ns.beta.signed DS RRSIG A 172.30.0.50 OPT"
+   ],
+   [
+    11,
+    "1.225040",
+    "172.30.0.50",
+    "172.30.0.50",
+    "DNS",
+    98,
+    "Standard query 0x6aaa A www.beta.signed OPT"
+   ],
+   [
+    12,
+    "1.225723",
+    "172.30.0.50",
+    "172.30.0.50",
+    "DNS",
+    484,
+    "Standard query response 0x6aaa A www.beta.signed A 172.30.0.50 RRSIG NS ns.beta.signed RRSIG A 172.30.0.50 RRSIG OPT"
+   ],
+   [
+    13,
+    "1.225872",
+    "172.30.0.100",
+    "172.30.0.100",
+    "DNS",
+    237,
+    "Standard query response 0xdc3d A www.beta.signed A 172.30.0.50 RRSIG OPT"
+   ],
+   [
+    14,
+    "1.240446",
+    "172.30.0.100",
+    "172.30.0.100",
+    "DNS",
+    99,
+    "Standard query 0x6a7f A www.gamma.signed OPT"
+   ],
+   [
+    15,
+    "1.241252",
+    "172.30.0.40",
+    "172.30.0.40",
+    "DNS",
+    111,
+    "Standard query 0xd48a NS gamma.signed OPT"
+   ],
+   [
+    16,
+    "1.241374",
+    "172.30.0.40",
+    "172.30.0.40",
+    "DNS",
+    320,
+    "Standard query response 0xd48a NS gamma.signed NS ns.gamma.signed NSEC3 RRSIG A 172.30.0.60 OPT"
+   ],
+   [
+    17,
+    "1.241519",
+    "172.30.0.60",
+    "172.30.0.60",
+    "DNS",
+    99,
+    "Standard query 0x28bc A www.gamma.signed OPT"
+   ],
+   [
+    18,
+    "1.241980",
+    "172.30.0.60",
+    "172.30.0.60",
+    "DNS",
+    164,
+    "Standard query response 0x28bc A www.gamma.signed A 172.30.0.60 NS ns.gamma.signed A 172.30.0.60 OPT"
+   ],
+   [
+    19,
+    "1.242074",
+    "172.30.0.100",
+    "172.30.0.100",
+    "DNS",
+    131,
+    "Standard query response 0x6a7f A www.gamma.signed A 172.30.0.60 OPT"
+   ],
+   [
+    20,
+    "1.252010",
+    "172.30.0.100",
+    "172.30.0.100",
+    "DNS",
+    101,
+    "Standard query 0x93f7 A www.alpha.unsigned OPT"
+   ],
+   [
+    21,
+    "1.252171",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    98,
+    "Standard query 0x3b36 NS <Root> OPT"
+   ],
+   [
+    22,
+    "1.252189",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    107,
+    "Standard query 0x3214 NS unsigned OPT"
+   ],
+   [
+    23,
+    "1.252289",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    306,
+    "Standard query response 0x3b36 NS <Root> NS ns.root RRSIG RRSIG OPT"
+   ],
+   [
+    24,
+    "1.252559",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    107,
+    "Standard query response 0x3214 RRset exists NS unsigned OPT"
+   ],
+   [
+    25,
+    "1.252619",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    107,
+    "Standard query 0xa2c0 NS unsigned OPT"
+   ],
+   [
+    26,
+    "1.252697",
+    "172.30.0.10",
+    "172.30.0.10",
+    "DNS",
+    308,
+    "Standard query response 0xa2c0 NS unsigned NS ns.unsigned NSEC3 RRSIG A 172.30.0.20 OPT"
+   ],
+   [
+    27,
+    "1.252800",
+    "172.30.0.20",
+    "172.30.0.20",
+    "DNS",
+    97,
+    "Standard query 0x13e7 NS alpha.unsigned OPT"
+   ],
+   [
+    28,
+    "1.252899",
+    "172.30.0.20",
+    "172.30.0.20",
+    "DNS",
+    146,
+    "Standard query response 0x13e7 NS alpha.unsigned NS ns.alpha.unsigned A 172.30.0.30 OPT"
+   ],
+   [
+    29,
+    "1.252975",
+    "172.30.0.30",
+    "172.30.0.30",
+    "DNS",
+    101,
+    "Standard query 0x7a7f A www.alpha.unsigned OPT"
+   ],
+   [
+    30,
+    "1.253320",
+    "172.30.0.30",
+    "172.30.0.30",
+    "DNS",
+    166,
+    "Standard query response 0x7a7f A www.alpha.unsigned A 172.30.0.30 NS ns.alpha.unsigned A 172.30.0.30 OPT"
+   ],
+   [
+    31,
+    "1.253387",
+    "172.30.0.100",
+    "172.30.0.100",
+    "DNS",
+    133,
+    "Standard query response 0x93f7 A www.alpha.unsigned A 172.30.0.30 OPT"
+   ],
+   [
+    32,
+    "1.261630",
+    "172.30.0.100",
+    "172.30.0.100",
+    "DNS",
+    89,
+    "Standard query 0x7a18 DNSKEY signed OPT"
+   ],
+   [
+    33,
+    "1.262144",
+    "172.30.0.40",
+    "172.30.0.40",
+    "DNS",
+    105,
+    "Standard query 0x2935 DNSKEY signed OPT"
+   ],
+   [
+    34,
+    "1.262352",
+    "172.30.0.40",
+    "172.30.0.40",
+    "DNS",
+    469,
+    "Standard query response 0x2935 DNSKEY signed DNSKEY DNSKEY RRSIG RRSIG OPT"
+   ],
+   [
+    35,
+    "1.262422",
+    "172.30.0.100",
+    "172.30.0.100",
+    "DNS",
+    469,
+    "Standard query response 0x7a18 DNSKEY signed DNSKEY DNSKEY RRSIG RRSIG OPT"
+   ],
+   [
+    36,
+    "1.270820",
+    "172.30.0.100",
+    "172.30.0.100",
+    "DNS",
+    94,
+    "Standard query 0x4cef DS beta.signed OPT"
+   ],
+   [
+    37,
+    "1.271023",
+    "172.30.0.40",
+    "172.30.0.40",
+    "DNS",
+    110,
+    "Standard query 0x4ace DS beta.signed OPT"
+   ],
+   [
+    38,
+    "1.271091",
+    "172.30.0.40",
+    "172.30.0.40",
+    "DNS",
+    260,
+    "Standard query response 0x4ace DS beta.signed DS RRSIG OPT"
+   ],
+   [
+    39,
+    "1.271160",
+    "172.30.0.100",
+    "172.30.0.100",
+    "DNS",
+    260,
+    "Standard query response 0x4cef DS beta.signed DS RRSIG OPT"
+   ],
+   [
+    40,
+    "1.279478",
+    "172.30.0.100",
+    "172.30.0.100",
+    "DNS",
+    97,
+    "Standard query 0xb752 A nx.beta.signed OPT"
+   ],
+   [
+    41,
+    "1.279595",
+    "172.30.0.50",
+    "172.30.0.50",
+    "DNS",
+    113,
+    "Standard query 0x9b50 A nx.beta.signed OPT"
+   ],
+   [
+    42,
+    "1.279677",
+    "172.30.0.50",
+    "172.30.0.50",
+    "DNS",
+    638,
+    "Standard query response 0x9b50 No such name A nx.beta.signed SOA ns.beta.signed RRSIG NSEC3 RRSIG NSEC3 RRSIG OPT"
+   ],
+   [
+    43,
+    "1.279745",
+    "172.30.0.100",
+    "172.30.0.100",
+    "DNS",
+    638,
+    "Standard query response 0xb752 No such name A nx.beta.signed SOA ns.beta.signed RRSIG RRSIG NSEC3 RRSIG NSEC3 OPT"
+   ],
+   [
+    44,
+    "1.287268",
+    "172.30.0.100",
+    "172.30.0.100",
+    "DNS",
+    95,
+    "Standard query 0x412f DS gamma.signed OPT"
+   ],
+   [
+    45,
+    "1.287361",
+    "172.30.0.40",
+    "172.30.0.40",
+    "DNS",
+    111,
+    "Standard query 0x015a DS gamma.signed OPT"
+   ],
+   [
+    46,
+    "1.287432",
+    "172.30.0.40",
+    "172.30.0.40",
+    "DNS",
+    434,
+    "Standard query response 0x015a DS gamma.signed SOA ns.signed RRSIG NSEC3 RRSIG OPT"
+   ],
+   [
+    47,
+    "1.287490",
+    "172.30.0.100",
+    "172.30.0.100",
+    "DNS",
+    434,
+    "Standard query response 0x412f DS gamma.signed SOA ns.signed RRSIG RRSIG NSEC3 OPT"
+   ]
+  ],
+  "paquetes": 47,
+  "bytes": 9472,
+  "filtros": {
+   "ad": {
+    "texto": "dns.flags.authenticated == 1",
+    "marcos": []
+   },
+   "dnskey": {
+    "texto": "dns.qry.type == 48 && dns.flags.response == 0 && ip.dst != 172.30.0.100",
+    "marcos": [
+     33
+    ]
+   }
+  },
+  "respuesta": {
+   "marco": 13,
+   "filtro": "dns.flags.response == 1 && dns.qry.name == \"www.beta.signed\" && dns.qry.type == 1 && ip.src == 172.30.0.100",
+   "arbol": [
+    [
+     0,
+     "Frame 13: Packet, 237 bytes on wire (1896 bits), 237 bytes captured (1896 bits) on interface lo, id 0"
+    ],
+    [
+     0,
+     "Ethernet II, Src: 00:00:00_00:00:00 (00:00:00:00:00:00), Dst: 00:00:00_00:00:00 (00:00:00:00:00:00)"
+    ],
+    [
+     0,
+     "Internet Protocol Version 4, Src: 172.30.0.100, Dst: 172.30.0.100"
+    ],
+    [
+     0,
+     "User Datagram Protocol, Src Port: 53, Dst Port: 52461"
+    ],
+    [
+     0,
+     "Domain Name System (response)"
+    ],
+    [
+     1,
+     "Transaction ID: 0xdc3d"
+    ],
+    [
+     1,
+     "Flags: 0x8180 Standard query response, No error"
+    ],
+    [
+     2,
+     "1... .... .... .... = Response: Message is a response"
+    ],
+    [
+     2,
+     ".000 0... .... .... = Opcode: Standard query (0)"
+    ],
+    [
+     2,
+     ".... .0.. .... .... = Authoritative: Server is not an authority for domain"
+    ],
+    [
+     2,
+     ".... ..0. .... .... = Truncated: Message is not truncated"
+    ],
+    [
+     2,
+     ".... ...1 .... .... = Recursion desired: Do query recursively"
+    ],
+    [
+     2,
+     ".... .... 1... .... = Recursion available: Server can do recursive queries"
+    ],
+    [
+     2,
+     ".... .... .0.. .... = Z: reserved (0)"
+    ],
+    [
+     2,
+     ".... .... ..0. .... = Answer authenticated: Answer/authority portion was not authenticated by the server"
+    ],
+    [
+     2,
+     ".... .... ...0 .... = Non-authenticated data: Unacceptable"
+    ],
+    [
+     2,
+     ".... .... .... 0000 = Reply code: No error (0)"
+    ],
+    [
+     1,
+     "Questions: 1"
+    ],
+    [
+     1,
+     "Answer RRs: 2"
+    ],
+    [
+     1,
+     "Authority RRs: 0"
+    ],
+    [
+     1,
+     "Additional RRs: 1"
+    ],
+    [
+     1,
+     "Queries"
+    ],
+    [
+     2,
+     "www.beta.signed: type A, class IN"
+    ],
+    [
+     3,
+     "Name: www.beta.signed"
+    ],
+    [
+     3,
+     "[Name Length: 15]"
+    ],
+    [
+     3,
+     "[Label Count: 3]"
+    ],
+    [
+     3,
+     "Type: A (1) (Host Address)"
+    ],
+    [
+     3,
+     "Class: IN (0x0001)"
+    ],
+    [
+     1,
+     "Answers"
+    ],
+    [
+     2,
+     "www.beta.signed: type A, class IN, addr 172.30.0.50"
+    ],
+    [
+     3,
+     "Name: www.beta.signed"
+    ],
+    [
+     3,
+     "Type: A (1) (Host Address)"
+    ],
+    [
+     3,
+     "Class: IN (0x0001)"
+    ],
+    [
+     3,
+     "Time to live: 86400 (1 day)"
+    ],
+    [
+     3,
+     "Data length: 4"
+    ],
+    [
+     3,
+     "Address: 172.30.0.50"
+    ],
+    [
+     2,
+     "www.beta.signed: type RRSIG, class IN"
+    ],
+    [
+     3,
+     "Name: www.beta.signed"
+    ],
+    [
+     3,
+     "Type: RRSIG (46) (Resource Record Signature)"
+    ],
+    [
+     3,
+     "Class: IN (0x0001)"
+    ],
+    [
+     3,
+     "Time to live: 86400 (1 day)"
+    ],
+    [
+     3,
+     "Data length: 95"
+    ],
+    [
+     3,
+     "Type Covered: A (1) (Host Address)"
+    ],
+    [
+     3,
+     "Algorithm: ECDSA Curve P-256 with SHA-256 (13)"
+    ],
+    [
+     3,
+     "Labels: 3"
+    ],
+    [
+     3,
+     "Original TTL: 86400 (1 day)"
+    ],
+    [
+     3,
+     "Signature Expiration: Dec 22, 2026 12:22:50.000000000 CST"
+    ],
+    [
+     3,
+     "Signature Inception: Nov 22, 2026 12:22:50.000000000 CST"
+    ],
+    [
+     3,
+     "Key Tag: 40382"
+    ],
+    [
+     3,
+     "Signer's name: beta.signed"
+    ],
+    [
+     3,
+     "Signature: 7a170441a6a2e61591319257c7e176170557de7cc89a6a4c0a0c9fcfef79c9608ea550a8ba9e65b60d677b189a1b2f5b0194ff13e708ade82476dd59494ba80e"
+    ],
+    [
+     1,
+     "Additional records"
+    ],
+    [
+     2,
+     "<Root>: type OPT"
+    ],
+    [
+     3,
+     "Name: <Root>"
+    ],
+    [
+     3,
+     "Type: OPT (41)"
+    ],
+    [
+     3,
+     "UDP payload size: 1232"
+    ],
+    [
+     3,
+     "Higher bits in extended RCODE: 0x00"
+    ],
+    [
+     3,
+     "EDNS0 version: 0"
+    ],
+    [
+     3,
+     "Z: 0x8000"
+    ],
+    [
+     4,
+     "1... .... .... .... = DO bit: Accepts DNSSEC security RRs"
+    ],
+    [
+     4,
+     ".000 0000 0000 0000 = Reserved: 0x0000"
+    ],
+    [
+     3,
+     "Data length: 28"
+    ],
+    [
+     3,
+     "Option: COOKIE"
+    ],
+    [
+     4,
+     "Option Code: COOKIE (10)"
+    ],
+    [
+     4,
+     "Option Length: 24"
+    ],
+    [
+     4,
+     "Option Data: ed4ff293294453f5010000006b034155fe62df65166a09cb"
+    ],
+    [
+     4,
+     "Client Cookie: ed4ff293294453f5"
+    ],
+    [
+     4,
+     "Server Cookie: 010000006b034155fe62df65166a09cb"
+    ],
+    [
+     1,
+     "[Request In: 4]"
+    ],
+    [
+     1,
+     "[Time: 3.080522 milliseconds]"
+    ]
+   ],
+   "bytes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    8,
+    0,
+    69,
+    0,
+    0,
+    223,
+    108,
+    15,
+    0,
+    0,
+    64,
+    17,
+    180,
+    250,
+    172,
+    30,
+    0,
+    100,
+    172,
+    30,
+    0,
+    100,
+    0,
+    53,
+    204,
+    237,
+    0,
+    203,
+    89,
+    225,
+    220,
+    61,
+    129,
+    128,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    3,
+    119,
+    119,
+    119,
+    4,
+    98,
+    101,
+    116,
+    97,
+    6,
+    115,
+    105,
+    103,
+    110,
+    101,
+    100,
+    0,
+    0,
+    1,
+    0,
+    1,
+    192,
+    12,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    81,
+    128,
+    0,
+    4,
+    172,
+    30,
+    0,
+    50,
+    192,
+    12,
+    0,
+    46,
+    0,
+    1,
+    0,
+    1,
+    81,
+    128,
+    0,
+    95,
+    0,
+    1,
+    13,
+    3,
+    0,
+    1,
+    81,
+    128,
+    107,
+    42,
+    191,
+    250,
+    107,
+    3,
+    50,
+    250,
+    157,
+    190,
+    4,
+    98,
+    101,
+    116,
+    97,
+    6,
+    115,
+    105,
+    103,
+    110,
+    101,
+    100,
+    0,
+    122,
+    23,
+    4,
+    65,
+    166,
+    162,
+    230,
+    21,
+    145,
+    49,
+    146,
+    87,
+    199,
+    225,
+    118,
+    23,
+    5,
+    87,
+    222,
+    124,
+    200,
+    154,
+    106,
+    76,
+    10,
+    12,
+    159,
+    207,
+    239,
+    121,
+    201,
+    96,
+    142,
+    165,
+    80,
+    168,
+    186,
+    158,
+    101,
+    182,
+    13,
+    103,
+    123,
+    24,
+    154,
+    27,
+    47,
+    91,
+    1,
+    148,
+    255,
+    19,
+    231,
+    8,
+    173,
+    232,
+    36,
+    118,
+    221,
+    89,
+    73,
+    75,
+    168,
+    14,
+    0,
+    0,
+    41,
+    4,
+    208,
+    0,
+    0,
+    128,
+    0,
+    0,
+    28,
+    0,
+    10,
+    0,
+    24,
+    237,
+    79,
+    242,
+    147,
+    41,
+    68,
+    83,
+    245,
+    1,
+    0,
+    0,
+    0,
+    107,
+    3,
+    65,
+    85,
+    254,
+    98,
+    223,
+    101,
+    22,
+    106,
+    9,
+    203
+   ],
+   "flags_off": 44
+  }
+ }
+}

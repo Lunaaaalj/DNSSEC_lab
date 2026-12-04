@@ -138,13 +138,13 @@ Formato: hash de URL · qué hay en pantalla · pasos (cada → avanza uno) · f
 
 ### 11 · El bit AD en el cable · `#s11` · 1:15 · DEMO
 - **Pantalla:** Wireshark con dos pestañas: `captura_recursivo_dnssec` y `captura_recursivo_sin_dnssec`.
-- **Pasos:** 1) filtro `dns.flags.authenticated == 1` → 5 paquetes en el validante, 0 en el otro · 2) se abre el paquete 18: árbol de detalle con `Flags: 0x81a0` y el bit **AD = 1** resaltado, y sus bytes reales en el panel inferior · 3) filtro de consultas DNSKEY → 4 contra 1 · 4) resumen: 64 paquetes / 11 967 B contra 47 / 9 472 B (**+26 %**).
+- **Pasos:** 1) filtro `dns.flags.authenticated == 1` → 5 paquetes en el validante, 0 en el otro · 2) se abre el paquete 18: árbol de detalle con `Flags: 0x81a0` y el bit **AD = 1** resaltado; una **lente** amplía esa línea a 20 px y muestra el segundo byte de las banderas en binario (`a0 → 1010 0000` contra `80 → 1000 0000` del otro resolver): un solo bit distinto · 3) filtro de consultas DNSKEY → 4 contra 1 · 4) Estadísticas › Propiedades de la captura, como tabla: 64 paquetes / 11 967 B contra 47 / 9 472 B (**+17**, **+26 %**).
 - **Fuente:** `lab/evidence/captura_recursivo_*.pcapng`, `fig_ad.txt`, `fig_dnskey.txt`, `docs/actividad3/img/01…06_Wireshark_*.png`.
 - **Tesis:** «Validar cuesta tráfico y se nota en un solo bit».
 
 ### 12 · ★ Alteramos la zona · `#s12` · 1:30 · DEMO estrella
-- **Pantalla:** Editor arriba; abajo, dos terminales lado a lado (.200 y .100); la app Cadena al costado.
-- **Pasos:** 1) en el Editor, `www A 172.30.0.50` se cambia a `.66` **sin volver a firmar** · 2) terminal .200: `dig … +dnssec` → **`status: SERVFAIL`** (id 11474) · 3) terminal .100: misma consulta → `NOERROR`, `A 172.30.0.66`: acepta el dato falso · 4) `.200` con `+cd` (sin validar) → `NOERROR .66`, lo que prueba que fue la validación la que lo detuvo · 5) en la Cadena, el eslabón de beta se rompe en carmín (BOGUS); único uso del rojo en el deck.
+- **Pantalla:** a la izquierda, el Editor arriba y debajo las terminales de .200 y .100; a la derecha, el árbol del fondo con la rama raíz → signed. → beta.signed. / gamma.signed.
+- **Pasos:** 1) en el Editor, `www A 172.30.0.50` se cambia a `.66` **sin volver a firmar** · 2) terminal .200: `dig … +dnssec` → **`status: SERVFAIL`** (id 11474); en el árbol, la arista signed. → beta.signed. se rompe en carmín y beta.signed. pasa a **bogus** · 3) terminal .100: misma consulta → `NOERROR`, `A 172.30.0.66`: acepta el dato falso · 4) `.200` con `+cd` (sin validar) → `NOERROR .66`, lo que prueba que fue la validación la que lo detuvo · 5) la tarjeta de beta.signed. muestra la causa: «RRSIG 40382 ≠ A .66».
 - **Fuente:** `lab/evidence/dig_bogus.txt`, `captura_bogus.pcapng`, `lab/scripts/50-bogus.sh`.
 - **Tesis:** «El validante prefiere no responder a responder algo falso».
 

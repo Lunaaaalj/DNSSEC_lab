@@ -1,0 +1,14 @@
+# fuente: docs/actividad2/19_delv_fully_validated.png
+# transcrito el 2026-12-03, texto exacto de la captura de pantalla
+# red 2 (máquina de Jannette); las firmas RRSIG vienen de una imagen y el deck las muestra recortadas
+$ delv @8.8.8.8 starcke.mx A
+; fully validated
+starcke.mx.		7200	IN	A	212.8.207.35
+starcke.mx.		7200	IN	RRSIG	A 13 2 7200 20261201013241 20261115013241 17096 starcke.mx. TPbg+9iqcv8KjqhJ0bTHnMn+ef2TjcqY2HJMZwwSsgiFsYuIv7WBl6Jn VMQ2K/10X7Ve1elAlh2WF2lYifVfDQ==
+
+$ delv @8.8.8.8 starcke.mx DNSKEY
+; fully validated
+starcke.mx.		4665	IN	DNSKEY	256 3 13 c/xIvJaNERYQ9cmMF+3siqO0f7P0HTPzPcvETMyvtenONaYkjRn3pRR5 vf3xQbAPIsNxJSOZZsoK0wJuK5lnMQ==  ; ZSK; alg = ECDSAP256SHA256 ; key id = 17096
+starcke.mx.		4665	IN	DNSKEY	257 3 13 25Em8OSC7tay/BSVN5U2JGRuyl/5zN0rJOsf5XpcEqlSCWg6ftXagbj7 fZ6AoFz0Rlo9VX1NRtL9rldyoF8YHQ==  ; KSK; alg = ECDSAP256SHA256 ; key id = 25609
+starcke.mx.		4665	IN	RRSIG	DNSKEY 13 2 7200 20261201013241 20261115013241 17096 starcke.mx. 1AmVatHsnDJ8sgBBKyk0TL3RqpcA2dISowxIVnZUPTf7aXO+Y8tzsLk5 CC48KpBkJGQD8YKoigVh0QdSsxr5Og==
+starcke.mx.		4665	IN	RRSIG	DNSKEY 13 2 7200 20261201013241 20261115013241 25609 starcke.mx. 7YdF793mwwDJCbUJxNsig8+do5PSLPssG+w6L/YTxmgDlG51215Z6QZU ayfzMHwaHRsisy7L24i4YemE9gTiQ==

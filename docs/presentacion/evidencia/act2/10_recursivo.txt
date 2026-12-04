@@ -1,0 +1,24 @@
+# fuente: docs/actividad2/10_Recursivo_resuelve_www_alpha.png
+# transcrito el 2026-12-03, texto exacto de la captura de pantalla
+$ dig @172.30.0.100 www.alpha.unsigned. A
+
+; <<>> DiG 9.20.30-1-Debian <<>> @172.30.0.100 www.alpha.unsigned. A
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 49624
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 5da1b2140c3c4c3f010000006afb4797aa00a4be18143fa3 (good)
+;; QUESTION SECTION:
+;www.alpha.unsigned.		IN	A
+
+;; ANSWER SECTION:
+www.alpha.unsigned.	86400	IN	A	172.30.0.30
+
+;; Query time: 8 msec
+;; SERVER: 172.30.0.100#53(172.30.0.100) (UDP)
+;; WHEN: Mon Nov 16 12:12:39 CST 2026
+;; MSG SIZE  rcvd: 91
