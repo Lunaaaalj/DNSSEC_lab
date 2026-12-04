@@ -1,0 +1,684 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T15:56:47-06:00",
+  "title": "Design System: zona·os — Ópalo Perla",
+  "extensions": {
+    "colorMeta": {
+      "pearl-ground": {
+        "role": "neutral",
+        "displayName": "Perla",
+        "canonical": "oklch(95.8% 0.003 106.4)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252524",
+          "#424240",
+          "#616160",
+          "#828281",
+          "#a5a5a3",
+          "#c9c9c7",
+          "#eeeeec"
+        ]
+      },
+      "orb-ash": {
+        "role": "neutral",
+        "displayName": "Ceniza",
+        "canonical": "oklch(87.5% 0.007 106.5)",
+        "tonalRamp": [
+          "#0b0b08",
+          "#252522",
+          "#42423e",
+          "#61615d",
+          "#83837e",
+          "#a5a5a1",
+          "#c9c9c4",
+          "#efefea"
+        ]
+      },
+      "orb-bone": {
+        "role": "neutral",
+        "displayName": "Hueso",
+        "canonical": "oklch(91.4% 0.012 84.6)",
+        "tonalRamp": [
+          "#0d0b06",
+          "#28251f",
+          "#45423b",
+          "#64615a",
+          "#85827b",
+          "#a8a59d",
+          "#cdc9c1",
+          "#f2eee6"
+        ]
+      },
+      "orb-silver": {
+        "role": "neutral",
+        "displayName": "Plata",
+        "canonical": "oklch(84.9% 0.009 247.9)",
+        "tonalRamp": [
+          "#080c0f",
+          "#222629",
+          "#3e4247",
+          "#5d6266",
+          "#7e8387",
+          "#a1a6aa",
+          "#c5cacf",
+          "#eaeff4"
+        ]
+      },
+      "orb-linen": {
+        "role": "neutral",
+        "displayName": "Lino",
+        "canonical": "oklch(88.1% 0.014 78.3)",
+        "tonalRamp": [
+          "#0e0a05",
+          "#29241e",
+          "#46413a",
+          "#666059",
+          "#878179",
+          "#aaa49c",
+          "#cec8bf",
+          "#f4eee4"
+        ]
+      },
+      "orb-mist": {
+        "role": "neutral",
+        "displayName": "Niebla",
+        "canonical": "oklch(87.0% 0.012 252.1)",
+        "tonalRamp": [
+          "#080c10",
+          "#21262b",
+          "#3e4348",
+          "#5d6268",
+          "#7d8389",
+          "#a0a6ac",
+          "#c4cad1",
+          "#e9eff6"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Tinta",
+        "canonical": "oklch(20.9% 0.006 271.1)",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#242528",
+          "#414245",
+          "#606165",
+          "#818286",
+          "#a3a5a9",
+          "#c7c9cd",
+          "#edeef3"
+        ]
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Grafito",
+        "canonical": "oklch(44.6% 0.010 271.2)",
+        "tonalRamp": [
+          "#0a0b10",
+          "#23252a",
+          "#404248",
+          "#5f6167",
+          "#808289",
+          "#a2a5ac",
+          "#c6c9d0",
+          "#eceef5"
+        ]
+      },
+      "cobalt": {
+        "role": "primary",
+        "displayName": "Cobalto de señal",
+        "canonical": "oklch(48.8% 0.217 264.4)",
+        "tonalRamp": [
+          "#020042",
+          "#010e72",
+          "#092fa6",
+          "#1e50da",
+          "#3d75ff",
+          "#679eff",
+          "#93c6ff",
+          "#c2edff"
+        ]
+      },
+      "secure": {
+        "role": "state",
+        "displayName": "Seguro",
+        "canonical": "oklch(51.4% 0.115 155.8)",
+        "tonalRamp": [
+          "#001300",
+          "#00310e",
+          "#005227",
+          "#107444",
+          "#3e9664",
+          "#66ba87",
+          "#95dcaf",
+          "#c4ffd8"
+        ]
+      },
+      "insecure": {
+        "role": "state",
+        "displayName": "Inseguro",
+        "canonical": "oklch(50.0% 0.102 76.3)",
+        "tonalRamp": [
+          "#1b0400",
+          "#3c1c00",
+          "#603800",
+          "#825803",
+          "#a57933",
+          "#c99c58",
+          "#eac288",
+          "#ffe9b8"
+        ]
+      },
+      "bogus": {
+        "role": "state",
+        "displayName": "Bogus",
+        "canonical": "oklch(50.4% 0.179 20.7)",
+        "tonalRamp": [
+          "#2c0000",
+          "#560003",
+          "#830018",
+          "#b01e32",
+          "#d94952",
+          "#fa7679",
+          "#ffa3a3",
+          "#ffd0ce"
+        ]
+      },
+      "dot-close": {
+        "role": "neutral",
+        "displayName": "Punto cerrar",
+        "canonical": "oklch(79.7% 0.092 19.3)",
+        "tonalRamp": [
+          "#200002",
+          "#441015",
+          "#6a2a2e",
+          "#8e4a4c",
+          "#b36b6c",
+          "#d98e8e",
+          "#f9b5b4",
+          "#ffdddc"
+        ]
+      },
+      "dot-min": {
+        "role": "neutral",
+        "displayName": "Punto minimizar",
+        "canonical": "oklch(88.2% 0.081 83.2)",
+        "tonalRamp": [
+          "#170700",
+          "#362000",
+          "#563d00",
+          "#775d25",
+          "#9a7e47",
+          "#bea169",
+          "#e0c693",
+          "#ffecc0"
+        ]
+      },
+      "dot-max": {
+        "role": "neutral",
+        "displayName": "Punto maximizar",
+        "canonical": "oklch(85.1% 0.066 161.1)",
+        "tonalRamp": [
+          "#001104",
+          "#002e1b",
+          "#1b4d36",
+          "#3c6d55",
+          "#5d8f75",
+          "#80b298",
+          "#a5d7bc",
+          "#cffbe3"
+        ]
+      },
+      "glass-fill": {
+        "role": "material",
+        "displayName": "Vidrio lechoso",
+        "canonical": "blanco al 56 %"
+      },
+      "glass-edge": {
+        "role": "material",
+        "displayName": "Canto de luz",
+        "canonical": "blanco al 85 %"
+      },
+      "bar-fill": {
+        "role": "material",
+        "displayName": "Vidrio de barra",
+        "canonical": "blanco al 45 %"
+      },
+      "row-fill": {
+        "role": "material",
+        "displayName": "Vidrio de fila",
+        "canonical": "blanco al 55 %"
+      },
+      "hairline": {
+        "role": "material",
+        "displayName": "Filete",
+        "canonical": "tinta al 10 %"
+      },
+      "cobalt-wash": {
+        "role": "material",
+        "displayName": "Lavado cobalto",
+        "canonical": "cobalto al 12 %"
+      },
+      "secure-wash": {
+        "role": "material",
+        "displayName": "Lavado seguro",
+        "canonical": "seguro al 12 %"
+      },
+      "insecure-wash": {
+        "role": "material",
+        "displayName": "Lavado inseguro",
+        "canonical": "inseguro al 12 %"
+      },
+      "bogus-wash": {
+        "role": "material",
+        "displayName": "Lavado bogus",
+        "canonical": "bogus al 12 %"
+      },
+      "letterbox": {
+        "role": "neutral",
+        "displayName": "Margen",
+        "canonical": "oklch(91.8% 0.004 106.5)",
+        "tonalRamp": [
+          "#0b0b09",
+          "#242422",
+          "#40403d",
+          "#5e5e5b",
+          "#7d7d7b",
+          "#9e9e9c",
+          "#c1c1be",
+          "#e5e5e2"
+        ]
+      },
+      "ghost-fill": {
+        "role": "neutral",
+        "displayName": "Silueta",
+        "canonical": "oklch(97.6% 0.003 106.4)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#242423",
+          "#40403e",
+          "#5e5e5c",
+          "#7d7d7b",
+          "#9e9e9d",
+          "#c1c1bf",
+          "#e5e5e3"
+        ]
+      },
+      "bogus-card": {
+        "role": "material",
+        "displayName": "Tarjeta bogus",
+        "canonical": "rosado al 78 % sobre vidrio (rgba(255,240,242,0.78))"
+      },
+      "sim-brand": {
+        "role": "simulation",
+        "displayName": "Marca simulada",
+        "canonical": "oklch(35.9% 0.080 268.3)",
+        "tonalRamp": [
+          "#02042c",
+          "#14204a",
+          "#2e3d6a",
+          "#4a5b8b",
+          "#697bae",
+          "#899dd1",
+          "#abc0f6",
+          "#cee3ff"
+        ]
+      },
+      "sim-warning": {
+        "role": "simulation",
+        "displayName": "Aviso simulado",
+        "canonical": "oklch(47.1% 0.096 75.2)",
+        "tonalRamp": [
+          "#200000",
+          "#3d1900",
+          "#5c3600",
+          "#7d550d",
+          "#9e7435",
+          "#c19657",
+          "#e5b879",
+          "#ffdc9c"
+        ]
+      },
+      "sim-warning-wash": {
+        "role": "simulation",
+        "displayName": "Lavado de aviso simulado",
+        "canonical": "oklch(96.7% 0.025 81.1)",
+        "tonalRamp": [
+          "#100a02",
+          "#2a2316",
+          "#473f31",
+          "#655c4e",
+          "#857c6d",
+          "#a69d8d",
+          "#c9c0af",
+          "#ede3d2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "hero": {
+        "displayName": "Portada",
+        "purpose": "«DNSSEC» en la portada; aparece una vez."
+      },
+      "display": {
+        "displayName": "Tesis",
+        "purpose": "La idea de cada escena en el panel de tesis, y el subtítulo de la portada."
+      },
+      "display-strong": {
+        "displayName": "Frase clave",
+        "purpose": "La parte de la tesis que se debe recordar."
+      },
+      "headline": {
+        "displayName": "Encabezado",
+        "purpose": "Notas altas, índice y páginas dentro del navegador."
+      },
+      "title": {
+        "displayName": "Título",
+        "purpose": "Nombres de zona en los nodos, títulos de nota y diálogos."
+      },
+      "lead": {
+        "displayName": "Entrada",
+        "purpose": "Cuerpo de notas altas, mensajes vacíos y la minicadena."
+      },
+      "body-large": {
+        "displayName": "Cuerpo grande",
+        "purpose": "Cuerpo de notas, correo y nombres del equipo."
+      },
+      "body": {
+        "displayName": "Cuerpo",
+        "purpose": "Capítulos de la barra lateral, listas y tarjetas de defensa."
+      },
+      "caption": {
+        "displayName": "Apunte",
+        "purpose": "Notas dentro de la terminal, etiquetas del diagrama, pie de portada."
+      },
+      "bar": {
+        "displayName": "Barra",
+        "purpose": "Barra superior y escenas del capítulo en la barra lateral."
+      },
+      "label": {
+        "displayName": "Píldora",
+        "purpose": "Estados de los nodos (seguro, inseguro, bogus, ancla, consulta)."
+      },
+      "mono": {
+        "displayName": "Terminal",
+        "purpose": "Salida real de herramientas; 15 o 14 px sólo en ventanas angostas."
+      },
+      "mono-code": {
+        "displayName": "Código",
+        "purpose": "Editor y Wireshark (lista y árbol de detalle)."
+      },
+      "mono-meta": {
+        "displayName": "Metadato",
+        "purpose": "Archivos de origen, IP, key tags, omisiones y bytes."
+      },
+      "mono-lens": {
+        "displayName": "Lente",
+        "purpose": "La línea de evidencia ampliada para la última fila."
+      }
+    },
+    "shadows": [
+      {
+        "name": "pane",
+        "value": "inset 0 1px 0 #fff, 0 24px 60px rgba(23,24,27,0.12)",
+        "purpose": "Ventanas, barra lateral y panel de tesis."
+      },
+      {
+        "name": "node",
+        "value": "0 10px 30px rgba(23,24,27,0.08)",
+        "purpose": "Tarjetas del árbol; con estado se suma un anillo de 4–5 px del lavado del estado."
+      },
+      {
+        "name": "floating",
+        "value": "0 20px 60px rgba(23,24,27,0.18)",
+        "purpose": "Tarjetas que cubren parte de una ventana: lente, lupa, defensa, diálogo."
+      }
+    ],
+    "materials": [
+      {
+        "name": "glass",
+        "value": "blur(16px) saturate(170%)",
+        "purpose": "backdrop-filter de ventanas, barra lateral y tesis; deja adivinar las siluetas del árbol."
+      },
+      {
+        "name": "node-glass",
+        "value": "blur(10px) saturate(160%)",
+        "purpose": "backdrop-filter de las tarjetas del árbol."
+      },
+      {
+        "name": "bar-glass",
+        "value": "blur(24px) saturate(180%)",
+        "purpose": "backdrop-filter de la barra superior."
+      },
+      {
+        "name": "orbs",
+        "value": "filter: blur(50px) sobre cinco manchas; paralaje del 6 % de la cámara",
+        "purpose": "El fondo que el vidrio desenfoca."
+      },
+      {
+        "name": "light-mode",
+        "value": "tecla L: sin desenfoques, vidrio al 94 %",
+        "purpose": "Computadoras lentas del salón."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Curva única del sistema (salida suave)."
+      },
+      {
+        "name": "camera",
+        "value": "transform del plano del árbol, 1.2 s",
+        "purpose": "Cambio de escena o de paso: la cámara se mueve sobre el mundo fijo."
+      },
+      {
+        "name": "window",
+        "value": "posición y tamaño 0.7 s; entrada 0.45 s (sube 12 px desde 98.5 %); salida 0.28 s",
+        "purpose": "Ventanas que se abren, se mueven y se cierran."
+      },
+      {
+        "name": "thesis",
+        "value": "desvanece 0.18 s y sube 6 px",
+        "purpose": "Cambio de tesis entre pasos."
+      },
+      {
+        "name": "chain",
+        "value": "estados de nodo escalonados cada 0.45 s; flechas que se dibujan en 1 s, cada 0.5 s",
+        "purpose": "La validación recorre la cadena en orden."
+      },
+      {
+        "name": "typing",
+        "value": "comandos letra por letra; otra pulsación termina la animación",
+        "purpose": "Demos reproducidas sin saltarse nada."
+      },
+      {
+        "name": "reduced",
+        "value": "prefers-reduced-motion y ?estatico: cortes en vez de recorridos",
+        "purpose": "Accesibilidad y capturas."
+      }
+    ],
+    "canvas": [
+      {
+        "name": "stage",
+        "value": "1600x900",
+        "purpose": "Escenario 16:9 escalado a la pantalla, con franja letterbox."
+      },
+      {
+        "name": "focus-zone",
+        "value": "x318 y64 1258x626",
+        "purpose": "Zona de ventanas; la tesis va en x318 y714 1258x162."
+      },
+      {
+        "name": "sidebar",
+        "value": "x24 y64 270x812 (600 expandida)",
+        "purpose": "Capítulos, escenas del capítulo y presentadora."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Ventana de vidrio",
+      "kind": "card",
+      "refersTo": "glass-pane",
+      "description": "Toda ventana del OS. La cabecera nombra el archivo real de donde sale lo que muestra.",
+      "html": "<div class=\"ds-stage\"><div class=\"ds-pane\"><div class=\"ds-wh\"><i style=\"background:#f2a5a5\"></i><i style=\"background:#f2d49b\"></i><i style=\"background:#a8dcc0\"></i><b>Terminal</b><span>lab/evidence/fig_delv.txt</span></div><p class=\"ds-pane-body\">Vidrio lechoso sobre perla.</p></div></div>",
+      "css": ".ds-stage{position:relative;padding:28px;border-radius:20px;overflow:hidden;background:#f1f1ef;background-image:radial-gradient(40% 60% at 15% 30%,#c9ced3,transparent 70%),radial-gradient(40% 60% at 85% 20%,#e6e2da,transparent 70%),radial-gradient(50% 50% at 60% 100%,#cfd5dc,transparent 70%);font-family:Urbanist,system-ui,sans-serif;color:#17181b}.ds-pane{background:rgba(255,255,255,.56);-webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%);border:1px solid rgba(255,255,255,.85);border-radius:28px;box-shadow:inset 0 1px 0 #fff,0 24px 60px rgba(23,24,27,.12);padding:0 0 22px}.ds-wh{display:flex;align-items:center;gap:8px;height:44px;padding:0 20px 0 22px;color:#52545a;font-size:14px}.ds-wh i{width:12px;height:12px;border-radius:50%}.ds-wh b{margin-left:10px;color:#17181b;font-weight:600}.ds-wh span{margin-left:auto;font:14px \"Red Hat Mono\",ui-monospace,monospace}.ds-pane-body{margin:8px 24px 0;font-size:17px}"
+    },
+    {
+      "name": "Barra superior",
+      "kind": "nav",
+      "refersTo": "menu-bar",
+      "description": "Barra de 40 px fija en todas las escenas: marca, app activa, menús, resolver y hora.",
+      "html": "<div class=\"ds-stage\" style=\"padding:0\"><nav class=\"ds-bar\"><b>Zona</b><span>Wireshark</span><span class=\"x\">Archivo</span><span class=\"x\">Ver</span><span class=\"r\"><code>resolver 172.30.0.200</code>10:42</span></nav><div style=\"height:60px\"></div></div>",
+      "css": ".ds-stage{position:relative;padding:28px;border-radius:20px;overflow:hidden;background:#f1f1ef;background-image:radial-gradient(40% 60% at 15% 30%,#c9ced3,transparent 70%),radial-gradient(40% 60% at 85% 20%,#e6e2da,transparent 70%),radial-gradient(50% 50% at 60% 100%,#cfd5dc,transparent 70%);font-family:Urbanist,system-ui,sans-serif;color:#17181b}.ds-bar{display:flex;align-items:center;gap:26px;height:40px;padding:0 26px;background:rgba(255,255,255,.45);-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);border-bottom:1px solid rgba(255,255,255,.8);font-size:15px;font-weight:600}.ds-bar .x{font-weight:400;color:#52545a}.ds-bar .r{margin-left:auto;display:flex;gap:22px;font-weight:400;color:#52545a}.ds-bar code{font:14px \"Red Hat Mono\",ui-monospace,monospace}"
+    },
+    {
+      "name": "Barra lateral de capítulos",
+      "kind": "nav",
+      "refersTo": "sidebar-item-active",
+      "description": "Sin rótulo encima: capítulos numerados; el activo en cobalto con sus escenas, la actual en tinta.",
+      "html": "<div class=\"ds-stage\"><nav class=\"ds-side\"><a href=\"#\" class=\"ds-it\"><span>3</span>Firmar</a><a href=\"#\" class=\"ds-it on\" aria-current=\"step\"><span>4</span><span class=\"n\">Validar<em>Mismo árbol, dos políticas</em><em class=\"act\">El bit AD en el cable</em><em>Alteramos la zona</em></span></a><a href=\"#\" class=\"ds-it\"><span>5</span>Ingeniería social</a></nav></div>",
+      "css": ".ds-stage{position:relative;padding:28px;border-radius:20px;overflow:hidden;background:#f1f1ef;background-image:radial-gradient(40% 60% at 15% 30%,#c9ced3,transparent 70%),radial-gradient(40% 60% at 85% 20%,#e6e2da,transparent 70%),radial-gradient(50% 50% at 60% 100%,#cfd5dc,transparent 70%);font-family:Urbanist,system-ui,sans-serif;color:#17181b}.ds-side{background:rgba(255,255,255,.56);-webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%);border:1px solid rgba(255,255,255,.85);border-radius:28px;box-shadow:inset 0 1px 0 #fff,0 24px 60px rgba(23,24,27,.12);padding:22px 14px;max-width:270px}.ds-it{display:grid;grid-template-columns:26px 1fr;align-items:baseline;padding:11px 12px;border-radius:14px;font-size:17px;color:#17181b;text-decoration:none;transition:background .2s}.ds-it>span:first-child{font:14px \"Red Hat Mono\",ui-monospace,monospace;color:#52545a}.ds-it:hover{background:rgba(23,24,27,.05)}.ds-it:focus-visible{outline:2px solid #1d4ed8;outline-offset:2px}.ds-it.on{background:rgba(29,78,216,.12);color:#1d4ed8;font-weight:600}.ds-it.on>span:first-child{color:#1d4ed8}.ds-it em{display:block;margin-top:9px;font-style:normal;font-size:15px;font-weight:400;color:#52545a}.ds-it em.act{color:#17181b;font-weight:600}"
+    },
+    {
+      "name": "Panel de tesis",
+      "kind": "custom",
+      "refersTo": "thesis-panel",
+      "description": "La idea de la escena, lo más grande en pantalla; sin rótulo encima.",
+      "html": "<div class=\"ds-stage\"><div class=\"ds-cap\"><p>El validante <b>prefiere no responder</b> a responder algo falso.</p></div></div>",
+      "css": ".ds-stage{position:relative;padding:28px;border-radius:20px;overflow:hidden;background:#f1f1ef;background-image:radial-gradient(40% 60% at 15% 30%,#c9ced3,transparent 70%),radial-gradient(40% 60% at 85% 20%,#e6e2da,transparent 70%),radial-gradient(50% 50% at 60% 100%,#cfd5dc,transparent 70%);font-family:Urbanist,system-ui,sans-serif;color:#17181b}.ds-cap{background:rgba(255,255,255,.56);-webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%);border:1px solid rgba(255,255,255,.85);border-radius:28px;box-shadow:inset 0 1px 0 #fff,0 24px 60px rgba(23,24,27,.12);display:flex;align-items:center;min-height:162px;padding:0 44px}.ds-cap p{margin:0;font-size:46px;line-height:1.12;font-weight:300;letter-spacing:-.015em;text-wrap:balance}.ds-cap b{font-weight:700}"
+    },
+    {
+      "name": "Nodo del árbol",
+      "kind": "card",
+      "refersTo": "tree-node",
+      "description": "Zona del laboratorio con sus llaves; píldora de estado en la esquina y enlace DS sobre la arista.",
+      "html": "<div class=\"ds-stage\"><div class=\"ds-tree\"><div class=\"ds-node ok\"><span class=\"ds-pill ok\">seguro</span><b>signed.</b><small>KSK 23779 · ZSK 41363</small></div><span class=\"ds-ds\">DS 4639</span><div class=\"ds-node bad\"><span class=\"ds-pill ba\">bogus</span><b>beta.signed.</b><small>KSK 4639 · ZSK 40382</small><small class=\"x\">RRSIG 40382 ≠ A .66</small></div></div></div>",
+      "css": ".ds-stage{position:relative;padding:28px;border-radius:20px;overflow:hidden;background:#f1f1ef;background-image:radial-gradient(40% 60% at 15% 30%,#c9ced3,transparent 70%),radial-gradient(40% 60% at 85% 20%,#e6e2da,transparent 70%),radial-gradient(50% 50% at 60% 100%,#cfd5dc,transparent 70%);font-family:Urbanist,system-ui,sans-serif;color:#17181b}.ds-tree{display:flex;flex-direction:column;align-items:flex-start;gap:14px}.ds-node{position:relative;min-width:206px;padding:11px 18px 13px;border-radius:16px;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.9);-webkit-backdrop-filter:blur(10px) saturate(160%);backdrop-filter:blur(10px) saturate(160%);box-shadow:0 10px 30px rgba(23,24,27,.08)}.ds-node b{display:block;font-size:22px;font-weight:600}.ds-node small{display:block;font:14px/1.45 \"Red Hat Mono\",ui-monospace,monospace;color:#52545a}.ds-node.ok{border-color:#1b7a4a;box-shadow:0 0 0 4px rgba(27,122,74,.12),0 10px 30px rgba(23,24,27,.08)}.ds-node.bad{border:1.5px solid #b42335;background:rgba(255,240,242,.78);box-shadow:0 0 0 5px rgba(180,35,53,.12),0 10px 30px rgba(23,24,27,.08)}.ds-node .x{color:#b42335;font-weight:600}.ds-pill{position:absolute;right:-12px;top:-15px;font:700 14px/1 Urbanist,sans-serif;padding:5px 11px;border-radius:999px;background:#fff}.ds-pill.ok{color:#1b7a4a;background:#e3f0e9}.ds-pill.ba{color:#b42335;background:#f8e4e7}.ds-ds{margin-left:40px;font:600 14px/1 \"Red Hat Mono\",ui-monospace,monospace;color:#1d4ed8;padding:6px 11px;border-radius:999px;background:#eff3fc;border:1px solid #c7d3f5}"
+    },
+    {
+      "name": "Píldoras de estado",
+      "kind": "chip",
+      "refersTo": "state-secure",
+      "description": "Seguro, inseguro, bogus y ancla; siempre con su palabra.",
+      "html": "<div class=\"ds-stage\"><span class=\"ds-pill ok\">ancla</span> <span class=\"ds-pill ok\">seguro</span> <span class=\"ds-pill wa\">inseguro</span> <span class=\"ds-pill ba\">bogus</span></div>",
+      "css": ".ds-stage{position:relative;padding:28px;border-radius:20px;overflow:hidden;background:#f1f1ef;background-image:radial-gradient(40% 60% at 15% 30%,#c9ced3,transparent 70%),radial-gradient(40% 60% at 85% 20%,#e6e2da,transparent 70%),radial-gradient(50% 50% at 60% 100%,#cfd5dc,transparent 70%);font-family:Urbanist,system-ui,sans-serif;color:#17181b}.ds-pill{display:inline-block;font:700 14px/1 Urbanist,sans-serif;letter-spacing:.02em;padding:5px 11px;border-radius:999px}.ds-pill.ok{color:#1b7a4a;background:rgba(27,122,74,.12)}.ds-pill.wa{color:#845a08;background:rgba(132,90,8,.12)}.ds-pill.ba{color:#b42335;background:rgba(180,35,53,.12)}"
+    },
+    {
+      "name": "Terminal",
+      "kind": "custom",
+      "refersTo": "terminal",
+      "description": "Salida real del lab; la línea que importa a todo lo ancho, omisiones siempre marcadas.",
+      "html": "<div class=\"ds-stage\"><pre class=\"ds-term\"><span class=\"p\">›</span> <b>dig @172.30.0.200 www.beta.signed A +dnssec</b>\n<span class=\"hl mal\">;; -&gt;&gt;HEADER&lt;&lt;- opcode: QUERY, status: SERVFAIL, id: 11474</span><span class=\"el\">⋯ 14 líneas omitidas</span><span class=\"p\">›</span> <b>dig @172.30.0.100 www.beta.signed A +dnssec</b>\n<span class=\"hl mal\">www.beta.signed.  86400 IN A  172.30.0.66</span><span class=\"hl sel\">ns.alpha.unsigned.  86400 IN A  172.30.0.30</span></pre></div>",
+      "css": ".ds-stage{position:relative;padding:28px;border-radius:20px;overflow:hidden;background:#f1f1ef;background-image:radial-gradient(40% 60% at 15% 30%,#c9ced3,transparent 70%),radial-gradient(40% 60% at 85% 20%,#e6e2da,transparent 70%),radial-gradient(50% 50% at 60% 100%,#cfd5dc,transparent 70%);font-family:Urbanist,system-ui,sans-serif;color:#17181b}.ds-term{background:rgba(255,255,255,.56);-webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%);border:1px solid rgba(255,255,255,.85);border-radius:28px;box-shadow:inset 0 1px 0 #fff,0 24px 60px rgba(23,24,27,.12);margin:0;padding:18px 24px;font:16px/1.6 \"Red Hat Mono\",ui-monospace,monospace;white-space:pre;overflow-x:auto}.ds-term .p{color:#1d4ed8;font-weight:600}.ds-term b{font-weight:600}.ds-term .hl{display:block;margin:0 -24px;padding:0 24px;font-weight:600}.ds-term .hl.mal{background:rgba(180,35,53,.12);color:#b42335}.ds-term .hl.sel{background:rgba(29,78,216,.12);color:#17181b}.ds-term .el{display:block;color:#52545a;opacity:.82;font-size:14px}"
+    },
+    {
+      "name": "Lente",
+      "kind": "custom",
+      "refersTo": "lens",
+      "description": "Amplía la línea de la que depende una demo: el bit AD de las dos capturas, en binario.",
+      "html": "<div class=\"ds-stage\"><div class=\"ds-lens\"><h4>Paquete 18 · Flags: 0x81a0</h4><pre>.... .... ..<i>1</i>. .... = Answer authenticated\ncon validación  81 a0 → 10<i>1</i>0 0000\n<span>sin validación  81 80 → 10<u>0</u>0 0000</span></pre><p>tshark · marco 18 (172.30.0.200) · marco 13 (172.30.0.100)</p></div></div>",
+      "css": ".ds-stage{position:relative;padding:28px;border-radius:20px;overflow:hidden;background:#f1f1ef;background-image:radial-gradient(40% 60% at 15% 30%,#c9ced3,transparent 70%),radial-gradient(40% 60% at 85% 20%,#e6e2da,transparent 70%),radial-gradient(50% 50% at 60% 100%,#cfd5dc,transparent 70%);font-family:Urbanist,system-ui,sans-serif;color:#17181b}.ds-lens{background:rgba(255,255,255,.56);-webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%);border:1px solid rgba(255,255,255,.85);border-radius:28px;box-shadow:inset 0 1px 0 #fff,0 24px 60px rgba(23,24,27,.12);padding:20px 26px 16px}.ds-lens h4{margin:0 0 8px;font-size:20px;font-weight:600}.ds-lens pre{margin:0;font:500 20px/1.55 \"Red Hat Mono\",ui-monospace,monospace;white-space:pre;overflow-x:auto}.ds-lens i{font-style:normal;background:rgba(27,122,74,.12);color:#1b7a4a;font-weight:700;border-radius:4px;padding:0 3px}.ds-lens span{color:#52545a}.ds-lens u{text-decoration:none;color:#17181b;font-weight:700}.ds-lens p{margin:10px 0 0;font:14px \"Red Hat Mono\",ui-monospace,monospace;color:#52545a}"
+    },
+    {
+      "name": "Propiedades de la captura",
+      "kind": "custom",
+      "refersTo": "capture-properties",
+      "description": "Comparación de capturas como tabla de Wireshark; la diferencia en cobalto. Nunca cifras gigantes.",
+      "html": "<div class=\"ds-stage\"><div class=\"ds-props\"><h4>Estadísticas › Propiedades de la captura</h4><table><thead><tr><th></th><th>con validación · .200</th><th>sin validación · .100</th><th>diferencia</th></tr></thead><tbody><tr><td>Paquetes</td><td>64</td><td>47</td><td class=\"d\">+17</td></tr><tr><td>Bytes</td><td>11 967</td><td>9 472</td><td class=\"d\">+26 %</td></tr></tbody></table></div></div>",
+      "css": ".ds-stage{position:relative;padding:28px;border-radius:20px;overflow:hidden;background:#f1f1ef;background-image:radial-gradient(40% 60% at 15% 30%,#c9ced3,transparent 70%),radial-gradient(40% 60% at 85% 20%,#e6e2da,transparent 70%),radial-gradient(50% 50% at 60% 100%,#cfd5dc,transparent 70%);font-family:Urbanist,system-ui,sans-serif;color:#17181b}.ds-props{padding:20px 26px 18px;border-radius:18px;background:rgba(255,255,255,.94);border:1px solid #fff;box-shadow:0 20px 60px rgba(23,24,27,.18)}.ds-props h4{margin:0 0 10px;font-size:22px;font-weight:600}.ds-props table{width:100%;border-collapse:collapse;font:17px/1.3 \"Red Hat Mono\",ui-monospace,monospace}.ds-props th{text-align:right;font:600 14px Urbanist,sans-serif;color:#52545a;padding:0 0 8px}.ds-props th:first-child,.ds-props td:first-child{text-align:left;font-family:Urbanist,sans-serif}.ds-props td{text-align:right;padding:8px 0;border-top:1px solid rgba(23,24,27,.1)}.ds-props td.d{color:#1d4ed8;font-weight:600}"
+    }
+  ],
+  "narrative": {
+    "northStar": "El vidrio de laboratorio",
+    "overview": "El deck final del reto DNSSEC es un sistema operativo inventado, **zona·os**, visto a través de vidrio esmerilado de laboratorio. Una sola persona lo presenta; cada demostración es una ventana de una app del sistema (terminal, editor, Wireshark, navegador) que reproduce salida real del laboratorio y nombra su archivo de origen. Detrás del vidrio vive el mundo persistente: un campo perla con cinco manchas y el árbol DNS del laboratorio, que una cámara recorre; en las escenas de ventanas el árbol espera completo, en siluetas, detrás de la ventana principal.",
+    "keyCharacteristics": [
+      "Vidrio lechoso (blanco al 56 %, desenfoque de 16 px, saturación 170 %) sobre un campo perla con manchas grises.",
+      "Un mundo fijo y una cámara: el árbol DNS es el fondo y se mueve con transformaciones, no con cortes.",
+      "Un solo color de marca: el cobalto marca lo activo y la línea que importa.",
+      "Tres colores de estado DNSSEC, siempre con su palabra: seguro, inseguro y bogus.",
+      "Urbanist ligera para las ideas; Red Hat Mono para todo lo que sale de una herramienta.",
+      "Barra lateral con el capítulo activo y sus escenas; la tesis es lo más grande y no lleva rótulo encima."
+    ],
+    "rules": [
+      {
+        "name": "The One Signal Rule",
+        "section": "colors",
+        "body": "El cobalto es el único color de marca y señala foco: lo activo, lo que se consulta y la línea que importa. Si todo es azul, nada señala."
+      },
+      {
+        "name": "The States Are Not Decoration Rule",
+        "section": "colors",
+        "body": "Verde, ocre y carmín significan seguro, inseguro y bogus, y nada más. Para resaltar una línea que no es un resultado de validación se usa el lavado cobalto. Única excepción: la barra de filtro de Wireshark se tiñe de verde al ser válida, como en la herramienta."
+      },
+      {
+        "name": "The Word Always Rule",
+        "section": "colors",
+        "body": "Ningún estado depende sólo del color: cada píldora o línea lleva su palabra o el texto real de la herramienta (SERVFAIL, fully validated, Answer authenticated)."
+      },
+      {
+        "name": "The Two Voices Rule",
+        "section": "typography",
+        "body": "Urbanist habla por el equipo; Red Hat Mono habla por las herramientas. Una idea nunca se escribe en mono y una salida de dig nunca se escribe en Urbanist."
+      },
+      {
+        "name": "The Light Thesis Rule",
+        "section": "typography",
+        "body": "La tesis va en 300 y sólo su frase clave en 700. Si toda la tesis va en negritas, no hay frase clave."
+      },
+      {
+        "name": "The Back Row Rule",
+        "section": "typography",
+        "body": "Nada proyectado baja de 14 px en el escenario de 1600 × 900; la línea de la que depende una demo se amplía en la lente a 20 px."
+      },
+      {
+        "name": "The One Focus Rule",
+        "section": "layout",
+        "body": "Cada escena tiene un solo protagonista (una idea, una terminal o el árbol). Las ventanas secundarias nunca compiten en tamaño con la principal, y no hay paneles de métricas alrededor."
+      },
+      {
+        "name": "The Fixed World Rule",
+        "section": "layout",
+        "body": "La barra superior, la barra lateral, el fondo y el árbol no se reemplazan entre escenas; cambian el encuadre de la cámara y las ventanas de la zona de foco."
+      },
+      {
+        "name": "The Whole Tree Rule",
+        "section": "layout",
+        "body": "El árbol se ve completo o no se ve: nunca a medias en el medianil entre dos ventanas. Ninguna arista se dibuja sin los nodos que une."
+      },
+      {
+        "name": "The Frosted Not Floating Rule",
+        "section": "elevation",
+        "body": "Un panel se distingue por lo que deja ver detrás, no por cuánto flota. Si una sombra se nota como sombra, es demasiado oscura."
+      },
+      {
+        "name": "The Light Mode Escape",
+        "section": "elevation",
+        "body": "La tecla L quita los desenfoques y sube el vidrio al 94 % para computadoras lentas; la jerarquía se sostiene igual."
+      }
+    ],
+    "dos": [
+      "Do poner cada ventana sobre el campo perla con sus cinco manchas; sin algo detrás que desenfocar, el vidrio no existe.",
+      "Do usar sólo salida real del laboratorio, con el archivo de origen en la cabecera, y decir en pantalla lo que es ilustrativo o simulado.",
+      "Do marcar cada omisión con «⋯ N líneas omitidas» y cortar las firmas con «…».",
+      "Do resaltar una sola línea que importa por ventana: cobalto si es un dato; verde, ocre o carmín sólo si es un estado.",
+      "Do escribir la tesis en Urbanist 300 a 46 px con sólo su frase clave en 700.",
+      "Do mover la cámara sobre el árbol en vez de cambiar de diapositiva, y encuadrar el árbol completo.",
+      "Do ampliar en una lente la línea de la que depende una demostración.",
+      "Do respetar «reducir movimiento»: las animaciones se vuelven cortes."
+    ],
+    "donts": [
+      "Don't agregar paneles de telemetría, métricas o bitácoras alrededor del contenido; el equipo los descartó por distraer.",
+      "Don't poner rótulos en mayúsculas espaciadas encima de un título o de una lista; el capítulo ya está en la barra lateral.",
+      "Don't usar bloques de cifras gigantes con etiquetas pequeñas; las comparaciones van en una tabla.",
+      "Don't usar verde neón sobre negro ni lluvia de código tipo «Matrix».",
+      "Don't convertir el deck en diapositivas planas dentro de una ventana (un PowerPoint con piel).",
+      "Don't usar el cobalto para estados, ni verde, ocre o carmín para decorar o para resaltar algo que no sea un estado.",
+      "Don't dejar fragmentos del árbol entre dos ventanas ni dibujar una arista sin sus nodos.",
+      "Don't proyectar texto por debajo de 14 px.",
+      "Don't usar bordes oscuros o sombras duras; los bordes de este sistema son luz.",
+      "Don't introducir una tercera familia tipográfica ni escribir ideas en mono."
+    ]
+  }
+}

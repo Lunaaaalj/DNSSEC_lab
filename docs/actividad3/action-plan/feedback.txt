@@ -1,0 +1,13 @@
+The activity is carried out is very well manner, however I have few comments.
+
+Show trust anchor generation/verification: full DS record output (dnssec-dsfromkey) and comparison with root KSK; currently only a truncated digest.
+
+Include named.conf snippet for recursive2: trust-anchors block, dnssec-validation yes, recursion settings are needed for reproducibility.
+
+Show actual NSEC3 proof for gamma.signed: the covering NSEC3 record + RRSIG from dig output; currently only claimed in Table 3.
+
+Address signature validity/rollover: 30-day validity noted as limitation but no discussion of re-signing strategy or key rollover.
+
+Figure references: Figures 2–7 are screenshots; consider adding a table of exact filter expressions used for each capture.
+
+Table 2 shows gamma.signed with no KSK/ZSK tags. clarify it is intentionally unsigned, not missing keys.

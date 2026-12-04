@@ -1,0 +1,7 @@
+{
+ "fuente": "docs/actividad2/main.typ, tabla tab:registros (captura_dns.pcapng) y sección «TTL on the recursive server»",
+ "primera": {"hora": "12:12:39", "ttl": 86400, "fuente": "docs/actividad2/10_Recursivo_resuelve_www_alpha.png"},
+ "repetida": {"paquete": 12, "hora": "13:02:14", "servidor": "Recursive .100", "nombre": "www.alpha.unsigned", "tipo": "A", "ttl": 83425, "seccion": "Answer", "datos": "172.30.0.30", "banderas": "AA=0, RA=1"},
+ "diferencia_s": 2975,
+ "diferencia_texto": "49 min 35 s"
+}

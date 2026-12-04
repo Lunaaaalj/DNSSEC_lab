@@ -1,0 +1,47 @@
+# fuente: docs/actividad2/13_Google_DNSKEY_DS_SOA.png
+# transcrito el 2026-12-03, texto exacto de la captura de pantalla
+# red 1 (máquina de Montserrat); las llaves y el DS se verificaron el 2026-12-03 contra dig @8.8.8.8 starcke.mx DNSKEY/DS: coinciden
+$ dig @8.8.8.8 starcke.mx DNSKEY +dnssec
+
+; <<>> DiG 9.20.30-1-Debian <<>> @8.8.8.8 starcke.mx DNSKEY +dnssec
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 14075
+;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 512
+;; QUESTION SECTION:
+;starcke.mx.			IN	DNSKEY
+
+;; ANSWER SECTION:
+starcke.mx.		7200	IN	DNSKEY	257 3 13 25Em8OSC7tay/BSVN5U2JGRuyl/5zN0rJOsf5XpcEqlSCWg6ftXagbj7 fZ6AoFz0Rlo9VX1NRtL9rldyoF8YHQ==
+starcke.mx.		7200	IN	DNSKEY	256 3 13 c/xIvJaNERYQ9cmMF+3siqO0f7P0HTPzPcvETMyvtenONaYkjRn3pRR5 vf3xQbAPIsNxJSOZZsoK0wJuK5lnMQ==
+
+;; Query time: 207 msec
+;; SERVER: 8.8.8.8#53(8.8.8.8) (UDP)
+;; WHEN: Mon Nov 16 13:06:29 CST 2026
+;; MSG SIZE  rcvd: 199
+
+$ dig @8.8.8.8 starcke.mx DS +dnssec
+
+; <<>> DiG 9.20.30-1-Debian <<>> @8.8.8.8 starcke.mx DS +dnssec
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 7338
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 512
+;; QUESTION SECTION:
+;starcke.mx.			IN	DS
+
+;; ANSWER SECTION:
+starcke.mx.		86400	IN	DS	25609 13 2 7888AD62C44AE0125BF57545059B59BD410644DB9A5338D564D91CF2 06E5DA78
+
+;; Query time: 11 msec
+;; SERVER: 8.8.8.8#53(8.8.8.8) (UDP)
+;; WHEN: Mon Nov 16 13:06:29 CST 2026
+;; MSG SIZE  rcvd: 87

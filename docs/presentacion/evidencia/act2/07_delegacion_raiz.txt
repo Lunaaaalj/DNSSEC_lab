@@ -1,0 +1,27 @@
+# fuente: docs/actividad2/07_Root_delegacion_a_unsigned.png
+# transcrito el 2026-12-03, texto exacto de la captura de pantalla
+$ dig @172.30.0.10 unsigned. NS +norecurse
+
+; <<>> DiG 9.20.30-1-Debian <<>> @172.30.0.10 unsigned. NS +norecurse
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 26897
+;; flags: qr; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 2
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 203b4e11a58b295d010000006afb46c8bf551ebfad23784b (good)
+;; QUESTION SECTION:
+;unsigned.			IN	NS
+
+;; AUTHORITY SECTION:
+unsigned.		86400	IN	NS	ns.unsigned.
+
+;; ADDITIONAL SECTION:
+ns.unsigned.		86400	IN	A	172.30.0.20
+
+;; Query time: 0 msec
+;; SERVER: 172.30.0.10#53(172.30.0.10) (UDP)
+;; WHEN: Mon Nov 16 12:09:12 CST 2026
+;; MSG SIZE  rcvd: 98
